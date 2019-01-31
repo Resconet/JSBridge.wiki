@@ -6,9 +6,9 @@ Choose one of the ready to use app-templates for Sales, FieldService, Inspection
 ## Mobile App
 To create an **app** you need to define a data-model, design the UI by combining components and services, configure business logic rules (formulas), optionally add custom html+javascript code.
 ### Data Model
-The app data-model is defined through importing the cloud-service structure aka “metadata”. Modern cloud-service is described as a set of entities (objects, roughly equivalent to database tables). 
+The app [data-model](https://github.com/Resconet/JSBridge/wiki/Data-Model) is defined through importing the cloud-service structure aka “metadata”. Modern cloud-service is described as a set of entities (objects, roughly equivalent to database tables). 
 
-**Entity** is a set of **fields**, for example: Contact & First-name, Last-name. A special type of entity field, called the **lookup**, represents a relationship between entities, for example Contact’s Parent-customer.
+[Entity](https://github.com/Resconet/JSBridge/wiki/Data-Model#Entity) is a set of [fields](https://github.com/Resconet/JSBridge/wiki/Data-Model#Field), for example: Contact & First-name, Last-name. A special type of entity field, called the [lookup](https://github.com/Resconet/JSBridge/wiki/Data-Model#lookup-reference), represents a relationship between entities, for example Contact’s Parent-customer.
 
 App data-model is created by selecting a subset of cloud metadata (in the future enhanced by adding mobile only entities). 
 
@@ -43,4 +43,3 @@ To design the UI components like views, forms and home-menu, simply use the prov
 Finally publish the app. The published project is a data-package that the app downloads and reads to configure itself. 
 
 Your users can now download the Resco Mobile CRM, enter your cloud-service login and enjoy the app you have just created.
-
