@@ -6,9 +6,9 @@ Choose one of the ready to use app-templates for Sales, FieldService, Inspection
 ## Mobile App
 To create an **app** you need to define a data-model, design the UI by combining components and services, configure business logic rules (formulas), optionally add custom html+javascript code.
 ### Data Model
-The app [data-model](https://github.com/Resconet/JSBridge/wiki/Data-Model) is defined through importing the cloud-service structure aka “metadata”. Modern cloud-service is described as a set of entities (objects, roughly equivalent to database tables). 
+The app [data-model](Data-Model) is defined through importing the cloud-service structure aka “metadata”. Modern cloud-service is described as a set of entities (objects, roughly equivalent to database tables). 
 
-[Entity](https://github.com/Resconet/JSBridge/wiki/Data-Model#Entity) is a set of [fields](https://github.com/Resconet/JSBridge/wiki/Data-Model#Field), for example: Contact & First-name, Last-name. A special type of entity field, called the [lookup](https://github.com/Resconet/JSBridge/wiki/Data-Model#lookup-reference), represents a relationship between entities, for example Contact’s Parent-customer.
+[Entity](Data-Model#Entity) is a set of [fields](Data-Model#Field), for example: Contact & First-name, Last-name. A special type of entity field, called the [lookup](Data-Model#lookup-reference), represents a relationship between entities, for example Contact’s Parent-customer.
 
 App data-model is created by selecting a subset of cloud metadata (in the future enhanced by adding mobile only entities). 
 
