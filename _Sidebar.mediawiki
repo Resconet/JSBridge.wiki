@@ -1,3 +1,4 @@
 Links:
 * [[Home]]
+* [[_pages|Pages]]
 * [[_history|Recent changes]]
