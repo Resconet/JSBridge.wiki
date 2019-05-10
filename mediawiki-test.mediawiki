@@ -141,12 +141,18 @@ Hello
 | style="height:100px; width:100px; text-align:right;" | I
 |}
 
-== Text colors don't seem to work :( ==
-Set text color by using <span style="color:#009000"> TEXT </span>
+== Text manipulation ==
 
-Set background color by using <span style="background:#00FF00"> TEXT </span>
+* Set text color by using <span style="color:#009000"> TEXT </span>
+* Set background color by using <span style="background:#00FF00"> TEXT </span>
+* Set both by using <span style="color:#FFFFFF; background:#FF69B4"> TEXT </span> 
 
-Set both by using <span style="color:#FFFFFF; background:#FF69B4"> TEXT </span> 
+HTML font color tag:
+* <font color="red">This is red text!</font> - nope
+* <font color="#ff0000">This is #ff0000 text!</font> - nope
+* <font color="rgb(255,0,0)">This is rgb(255,0,0) text!</font> - nope
+
+<big>BIG tag</big>, <sup>superscript</sup>, <sub>subscript</sub>, <strike>strike</strike>
 
 == Obscure stuff ==
 * Math: {{#expr:-trunc(-2^63)}}
