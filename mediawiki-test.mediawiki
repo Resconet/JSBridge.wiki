@@ -1,0 +1,81 @@
+Intro
+= Big =
+This is main section.
+
+== Not so big ==
+Lala
+
+=== Smaller ===
+
+==== Small-- can this have more than three header levels ====
+Yes.
+
+=== Bullets and Indentation ===
+# First
+# Second
+
+* Bullet 1
+* Bullet 2
+** Subbullet 1
+** Subbullet 2
+* Bullet 3
+
+== How to create a hub ==
+# '''Add Group''' – You can have one or more groups in a Hub. The purpose of the group is to have entities of a similar type together. It allows users to filter the Group sections in Hub’s view more easily.
+# '''Add Merged''' – Here you can specify a section, which will combine the views and display resulting records. Only records from one merged section can be displayed at once.
+# '''Add View''' – Add the views to be used for the selected Merged section.
+
+== Flexible Forms - nested bullets/numbered lists ==
+Flexible Forms are a replacement of tabs. You can put record fields, associated views and other items into one screen, so the users get a perfect overview of any record at glance. 
+
+# In project’s Configuration section, you need to enable the use of Flexible Forms (if it is not enabled, the old UI using tabs is applied). In this section, you can also set how the form will be displayed by default (whether it should be opened in full screen or in one column). This is a tablet only option, the form is always displayed in one column on phones.
+# For each entity form, you can set its specific layout: 
+## Flexible Form option
+*** Project Default – Form is displayed in old or new UI, depending on Flexible Form option in project’s Configuration.
+*** Enable – Enables the New UI Form.
+*** Disable – Form with tabs will be used.
+## Layout (Applicable for tablet devices, when form is in full screen)
+*** Single Panel – Form is displayed in one column, all items are below each other, like on phone devices.
+*** 2 Panel Auto – Right or left panel covers more space (depending on the content – which panel has more items on it).
+*** 2 Panel Left – Left panel is larger.
+*** 2 Panel Right – Right panel is larger.
+## Full Screen
+*** Project Default – Form follows the project’s settings.
+*** Enable – Form is opened in full screen.
+*** Disable – Form is opened in collapsed mode (like in old UI).
+## User Resize
+*** Project Default – Form follows project’s settings.
+*** Enable – User can resize the form (switch to full screen or to collapsed mode).
+*** Disable – User cannot resize the form.
+# Each form item can be further configured:
+** Side – To set whether the item should be displayed on the left or right side. By default, the detail item (where you can add entity fields) is set to be on the left side and associated or unrelated list is on the right. Users can rearrange it as they wish.
+** Header – What to show on the item’s header. Options are:
+*** Hidden – Item won’t have a header.
+*** Icon & Label – Both, the icon and the label (name of the item), will be shown.
+*** Label – Only the item name will be shown.
+** Width – User can set the item’s width for one (small) or two (large) columns.
+** Height – User can set the number of lines per each item. Only this number of records will be seen at first, the rest will be reachable by scrolling within the list. Or it is possible to set the height in pixels. To learn more about it, please check this [https://youtu.be/B5mMIqJYy-Y?t=23m18s WEBINAR].
+
+== Multi-column bulleted list ==
+
+<div style="column-count:2;-moz-column-count:2;-webkit-column-count:2">
+* apple
+* carpet
+* geography
+* mountain
+* nowhere
+* postage
+* ragged
+* toast
+</div>
+
+
+=== Tables ===
+{|
+|-
+| align=right |  9.|| Amsterdam
+|-
+| align=right | 10.|| Rotterdam
+|-
+| align=right | 11.|| The Hague
+|}
