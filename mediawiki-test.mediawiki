@@ -69,8 +69,7 @@ Flexible Forms are a replacement of tabs. You can put record fields, associated 
 * toast
 </div>
 
-
-=== Tables ===
+== Tables ==
 {|
 |-
 | align=right |  9.|| Amsterdam
@@ -79,3 +78,82 @@ Flexible Forms are a replacement of tabs. You can put record fields, associated 
 |-
 | align=right | 11.|| The Hague
 |}
+
+{| class="wikitable"
+|+Food complements
+|-
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
+
+{| class="wikitable"
+!colspan="6"|Shopping List
+|-
+|rowspan="2"|Bread & Butter
+|Pie
+|Buns
+|Danish
+|colspan="2"|Croissant
+|-
+|Cheese
+|colspan="2"|Ice cream
+|Butter
+|Yogurt
+|}
+
+{| class="wikitable" style="text-align: center; color: green;"
+|Orange
+|Apple
+|12,333.00
+|-
+|Bread
+|Pie
+|500.00
+|-
+|Butter
+|Ice cream
+|1.00
+|}
+
+{|style="border-style: solid; border-width: 20px"
+|
+Hello
+|}
+
+{| class="wikitable"
+|- style="vertical-align:top;"
+| style="height:100px; width:100px; text-align:left;" | A
+| style="height:100px; width:100px; text-align:center;" | B
+| style="height:100px; width:100px; text-align:right;" | C
+|- style="vertical-align:middle;"
+| style="height:100px; width:100px; text-align:left;" | D
+| style="height:100px; width:100px; text-align:center;" | E
+| style="height:100px; width:100px; text-align:right;" | F
+|- style="vertical-align:bottom;"
+| style="height:100px; width:100px; text-align:left;" | G
+| style="height:100px; width:100px; text-align:center;" | H
+| style="height:100px; width:100px; text-align:right;" | I
+|}
+
+== Text colors don't seem to work :( ==
+Set text color by using <span style="color:#009000"> TEXT </span>
+
+Set background color by using <span style="background:#00FF00"> TEXT </span>
+
+Set both by using <span style="color:#FFFFFF; background:#FF69B4"> TEXT </span> 
+
+== Obscure stuff ==
+* Math: {{#expr:-trunc(-2^63)}}
+* {{#ifeq:3|3.0|1|0}}
+
+* {{#expr: 1 and -1 }} → 1
+* {{#expr: 1 and 0 }} → 0
+* {{#expr: 1 or -1 }} → 1
+* {{#expr: -1 or 0 }} → 1
+* {{#expr: 0 or 0 }} → 0
