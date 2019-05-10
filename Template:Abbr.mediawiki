@@ -1,0 +1,12 @@
+<noinclude>
+== USAGE ==
+<nowiki> {{ abbr | text | text 2 }} </nowiki>
+
+== EXAMPLES ==
+* {{abbr | lala | lalalala }}
+
+== CATEGORIZATION ==
+[[Category:Templates]]
+
+== CODE ==
+</noinclude><onlyinclude><abbr title="{{{a|{{{1|This is a test}}}}}}">{{{d|{{{2|Tiat}}}}}}</abbr>
