@@ -157,3 +157,11 @@ Set both by using <span style="color:#FFFFFF; background:#FF69B4"> TEXT </span>
 * {{#expr: 1 or -1 }} → 1
 * {{#expr: -1 or 0 }} → 1
 * {{#expr: 0 or 0 }} → 0
+
+== Magic words ==
+* {{FULLPAGENAME}}, {{SITENAME}}, {{CURRENTVERSION}}, {{PAGEID}}, {{REVISIONID}}, {{NUMBEROFPAGES}}, {{NAMESPACE}}
+Magic words/statistics don't work.
+
+What about string manipulation, that seems to work
+* {{lcfirst:DATA center}} → dATA center 
+* {{lc:DATA CENTER}} → data center 
