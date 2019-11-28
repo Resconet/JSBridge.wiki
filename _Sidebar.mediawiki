@@ -1,4 +1,7 @@
 Links:
-* [[Home]]
-* [[_pages|Pages]]
-* [[_history|Recent changes]]
+[[Home|MobileCRM]]
+[[FetchXml|FetchXml]]
+[[UI|UI]]
+[[UI.DetailViewItems|UI.DetailViewItems]]
+[[Services|Services]]
+[[Services.Workflow|Services.Workflow]]

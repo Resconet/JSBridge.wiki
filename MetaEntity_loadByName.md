@@ -1,0 +1,22 @@
+This example demonstrates how to get the <see cref="MobileCRM.MetaEntity">MobileCRM.MetaEntity </see> object.
+
+```javascript
+MobileCRM.Metadata.requestObject(
+	function (metaData) {
+		// Request MetaEntity object by its name.
+		MobileCRM.MetaEntity.loadByName(
+			"account",
+			function (metaEntity) {
+				/// <param name="metaEntity" type="MobileCRM.MetaEntity"/>;
+				var metaProperties = "MetaEntity properties \n";
+				metaProperties += "can account append to contact : " + metaEntity.canAppendTo("contact") + "\n";
+				metaProperties += "account C-R-W-D : " + metaEntity.canCreate(); + "-" + metaEntity.canRead(); +
+				"-" + metaEntity.canWrite(); + "-" + metaEntity.canDelete();
+				MobileCRM.bridge.alert(metaProperties);
+			}, MobileCRM.bridge.alert,
+			null
+		);
+	},
+	MobileCRM.bridge.alert
+);
+```

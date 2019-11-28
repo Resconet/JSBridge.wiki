@@ -1,0 +1,41 @@
+# MobileCRM.DynamicEntity Object
+
+Represents a CRM entity, with only a subset of properties loaded.
+
+### Properties
+
+**Property** | **Type** | Description
+---|---|---
+**entityName** | **String** | The logical name of the entity, e.g. "account".
+**id** | **String** | GUID of the existing entity or null for new one.
+**isNew** | **Boolean** | Indicates whether the entity is newly created.
+**isOnline** | **Boolean** | Indicates whether the entity was created by online request or from local data.
+**forceDirty** | **Boolean** | Indicates whether to force save the provided properties even if not modified. Default behavior is to save only properties that were modified.
+**primaryName** | **String** | The human readable name of the entity, e.g. "Alexandro".
+**properties** | **Object** | An object with entity properties, e.g. {firstname:"Alexandro", lastname:"Puccini"}.
+### Methods
+
+**Method** | Description
+---|---
+**constructor** | Represents a CRM entity, with only a subset of properties loaded.
+**[save](DynamicEntity_save)** | Performs the asynchronous CRM create/modify entity command.
+**[save](DynamicEntity_save)** | Performs the asynchronous CRM create/modify entity command.
+**[saveAsync](DynamicEntity_saveAsync)** | Performs the asynchronous CRM create/modify entity command.
+### Functions
+
+**Function** | Description
+---|---
+**createNew** | Creates the MobileCRM.DynamicEntity object representing new entity.
+**[deleteAsync](DynamicEntity_deleteAsync)** | Asynchronously deletes the CRM entity.
+**[deleteById](DynamicEntity_deleteById)** | Asynchronously deletes the CRM entity.
+**deleteMultiple** | Saves an entity instance to storage.Where the entity is stored is determined by how it was loaded: online / offline.
+**[downloadAttachment](DynamicEntity_downloadAttachment)** | [v9.1] Initiates the attachment download for specified entity.
+**[downloadAttachmentAsync](DynamicEntity_downloadAttachmentAsync)** | [v9.1] Initiates the attachment download for specified entity.
+**[loadAsync](DynamicEntity_loadAsync)** | Asynchronously loads the CRM entity properties.
+**[loadById](DynamicEntity_loadById)** | Asynchronously loads the CRM entity properties.
+**[loadDocumentBody](DynamicEntity_loadDocumentBody)** | Asynchronously loads the document body for specified entity.
+**[loadDocumentBodyAsync](DynamicEntity_loadDocumentBodyAsync)** | Asynchronously loads the document body for specified entity.
+**[saveDocumentBody](DynamicEntity_saveDocumentBody)** | [v10.0]Asynchronously saves the document body for specified entity.
+**[saveDocumentBodyAsync](DynamicEntity_saveDocumentBodyAsync)** | [v10.0]Asynchronously saves the document body for specified entity.
+**saveMultiple** | Saves an entities instances to storage.Where the entity is stored is determined by how it was loaded: online / offline.
+**unzipDocumentBody** | [v9.1] Asynchronously unpacks the document body (assumes it's a zip file) for specified entity.

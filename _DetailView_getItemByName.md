@@ -1,0 +1,11 @@
+This example demonstrates how to get specific detail item object. In our case it takes the one with name "SaveLink"
+
+```javascript
+MobileCRM.UI.EntityForm.requestObject(
+function (entityForm) {
+	/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
+	var detailView = entityForm.getDetailView("General");
+	var linkItem = detailView.getItemByName("SaveLink");
+	// ...
+}, MobileCRM.bridge.alert, null);
+```

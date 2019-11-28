@@ -1,0 +1,9 @@
+This example demonstrates how to raise a custom global event. Other iFrame can register the callback which will be then called with specified parameters. See <a href='#MobileCRM.Bridge.onGlobalEvent'>onGlobalEvent</a> for example of registering such an event.
+
+```javascript
+MobileCRM.bridge.raiseGlobalEvent("MyCustomEvent", {
+	testTitle: "My Title",
+	testData: { aaa: 1, bbb: 2 },
+	testDirectVal: 666
+});
+```
