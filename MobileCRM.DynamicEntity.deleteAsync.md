@@ -1,0 +1,22 @@
+## Arguments
+
+**Argument** | **Type** | Description
+---|---|---
+**entityName** | **String** | The logical name of the entity, e.g. "account".
+**id** | **String** | GUID of the existing entity or null for new one.
+
+This example demonstrates how to delete an account with given id.
+
+```javascript
+// WARNING: async/await pattern requires ECMAScript 6 and it's not supported on Internet Explorer.
+// It's supported by all modern browsers including mobile version of Chrome and Safari (requires Android 5+ and iOS 10+).
+async function deleteAccount(accountId) {
+	try {
+		await MobileCRM.DynamicEntity.deleteAsync("account", accountid);
+		onAccountDeleted(accountid);
+	}
+	catch (error) {
+		MobileCRM.bridge.alert("An error occurred: " + error);
+	}
+}
+```
