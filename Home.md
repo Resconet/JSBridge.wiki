@@ -1,4 +1,4 @@
-* JavascriptBridgeReference *
+*JavascriptBridgeReference*
 
 The **MobileCRM** namespace encapsulates all the functionality of the Resco MobileCRM Javascript Bridge (later JSBridge)
 
