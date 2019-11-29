@@ -14,11 +14,11 @@ Represents an entity reference which provides the minimum information about an e
 
 **Method** | Description
 ---|---
-**constructor** | Represents an entity reference which provides the minimum information about an entity.
-**toString** | Prints the reference primary name into string.
+**[constructor](MobileCRM.Reference.constructor)** | Represents an entity reference which provides the minimum information about an entity.
+**[toString](MobileCRM.Reference.toString)** | Prints the reference primary name into string.
 ### Functions
 
 **Function** | Description
 ---|---
-**loadAsync** | Asynchronously loads the CRM reference.
-**loadById** | Asynchronously loads the CRM reference.
+**[loadAsync](MobileCRM.Reference.loadAsync)** | Asynchronously loads the CRM reference.
+**[loadById](MobileCRM.Reference.loadById)** | Asynchronously loads the CRM reference.

@@ -14,7 +14,7 @@ This object allows the user to show a popup window and choose one of the actions
 
 **Method** | Description
 ---|---
-**constructor** | This object allows the user to show a popup window and choose one of the actions.
+**[constructor](MobileCRM.UI.MessageBox.constructor)** | This object allows the user to show a popup window and choose one of the actions.
 **[show](MobileCRM.UI.MessageBox.show)** | Shows a popup window which allows the user to choose one of the actions.
 **[showAsync](MobileCRM.UI.MessageBox.showAsync)** | Shows a popup window allowing user to choose one of actions.
 ### Functions

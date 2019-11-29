@@ -10,9 +10,9 @@
 
 **Method** | Description
 ---|---
-**getRecordBase64** | [v10.0] Returns recorded audio from microphone as base64 string
-**getRecordFilePath** | [v10.0] Returns absolute path to the file containing the record
-**stopRecording** | [v10.0] Stops recording audio from microphone
+**[getRecordBase64](MobileCRM.Services.AudioRecorder.getRecordBase64)** | [v10.0] Returns recorded audio from microphone as base64 string
+**[getRecordFilePath](MobileCRM.Services.AudioRecorder.getRecordFilePath)** | [v10.0] Returns absolute path to the file containing the record
+**[stopRecording](MobileCRM.Services.AudioRecorder.stopRecording)** | [v10.0] Stops recording audio from microphone
 ### Functions
 
 **Function** | Description

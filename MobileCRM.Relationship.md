@@ -14,4 +14,4 @@ Represents a relationship between two entities.
 
 **Method** | Description
 ---|---
-**constructor** | Represents a relationship between two entities.
+**[constructor](MobileCRM.Relationship.constructor)** | Represents a relationship between two entities.

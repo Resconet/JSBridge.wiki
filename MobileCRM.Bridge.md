@@ -12,14 +12,14 @@ Provides the management of the Javascript/native code cross-calls. Its only inst
 
 **Method** | Description
 ---|---
-**alert** | Shows a message asynchronously and calls the callback after it is closed by user.
+**[alert](MobileCRM.Bridge.alert)** | Shows a message asynchronously and calls the callback after it is closed by user.
 **[closeForm](MobileCRM.Bridge.closeForm)** | Closes a form containing this HTML document.
 **[enableDebug](MobileCRM.Bridge.enableDebug)** | Enables platform-specific features for debugging the web page.
 **[enableZoom](MobileCRM.Bridge.enableZoom)** | Enables platform-specific pinch zoom gesture.
 **[getWindowSize](MobileCRM.Bridge.getWindowSize)** | [v8.0] Returns the size of the window in logical pixels without any scaling and viewport calculations..
-**invokeCommandPromise** | 
-**invokeMethodPromise** | Invokes a method on exposed managed object asynchronously as a Promise.
-**invokeStaticMethodPromise** | Invokes a static method on specified type asynchronously as a Promise.
+**[invokeCommandPromise](MobileCRM.Bridge.invokeCommandPromise)** | 
+**[invokeMethodPromise](MobileCRM.Bridge.invokeMethodPromise)** | Invokes a method on exposed managed object asynchronously as a Promise.
+**[invokeStaticMethodPromise](MobileCRM.Bridge.invokeStaticMethodPromise)** | Invokes a static method on specified type asynchronously as a Promise.
 **[log](MobileCRM.Bridge.log)** | [v8.0] Appends a message into the JSBridge log.
 **[onGlobalEvent](MobileCRM.Bridge.onGlobalEvent)** | [v9.0] Binds or unbinds the handler for global event.
 **[onGlobalEvent](MobileCRM.Bridge.onGlobalEvent)** | [v9.0] Binds or unbinds the handler for global event.

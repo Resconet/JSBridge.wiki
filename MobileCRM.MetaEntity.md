@@ -20,13 +20,13 @@ Represents an entity metadata.
 
 **Method** | Description
 ---|---
-**canAppendTo** | Checks whether the user has permission to append a child <b>To</b> a this parent entity.
-**canCreate** | Checks whether the current user has create permission on the entity type.
-**canDelete** | Checks whether the current user has create permission on the entity type.
-**canRead** | Checks whether the current user has read permission on the entity type.
-**canWrite** | Checks whether the current user has write permission on the entity type.
-**getDepth** | Gets the permission depth.
-**getProperty** | Gets the MetaProperty object describing the CRM attribute (field) properties.
+**[canAppendTo](MobileCRM.MetaEntity.canAppendTo)** | Checks whether the user has permission to append a child <b>To</b> a this parent entity.
+**[canCreate](MobileCRM.MetaEntity.canCreate)** | Checks whether the current user has create permission on the entity type.
+**[canDelete](MobileCRM.MetaEntity.canDelete)** | Checks whether the current user has create permission on the entity type.
+**[canRead](MobileCRM.MetaEntity.canRead)** | Checks whether the current user has read permission on the entity type.
+**[canWrite](MobileCRM.MetaEntity.canWrite)** | Checks whether the current user has write permission on the entity type.
+**[getDepth](MobileCRM.MetaEntity.getDepth)** | Gets the permission depth.
+**[getProperty](MobileCRM.MetaEntity.getProperty)** | Gets the MetaProperty object describing the CRM attribute (field) properties.
 ### Functions
 
 **Function** | Description

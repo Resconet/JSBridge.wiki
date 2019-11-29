@@ -15,14 +15,14 @@
 
 **Method** | Description
 ---|---
-**suspendSave** | [v10.0] Suspends current &quot;onSave&quot; process and allows performing asynchronous tasks to save the data.
+**[suspendSave](MobileCRM.UI.IFrameForm.suspendSave)** | [v10.0] Suspends current &quot;onSave&quot; process and allows performing asynchronous tasks to save the data.
 ### Functions
 
 **Function** | Description
 ---|---
-**onSave** | [v10.0] Binds or unbinds the handler for saving content of this iFrame.
-**preventClose** | [v10.0] Sets the warning message that should be shown when user tries to close the form.
+**[onSave](MobileCRM.UI.IFrameForm.onSave)** | [v10.0] Binds or unbinds the handler for saving content of this iFrame.
+**[preventClose](MobileCRM.UI.IFrameForm.preventClose)** | [v10.0] Sets the warning message that should be shown when user tries to close the form.
 **[requestObject](MobileCRM.UI.IFrameForm.requestObject)** | [v9.0] Asynchronously requests the IFrameForm object.
-**setDirty** | [v10.0] Sets the dirty flag which prevents the form being closed. App asks to save the form before saving and if user chooses to save it, it calls the save routine defined in <see cref="MobileCRM.UI.IFrameForm.saveCommand">IFrameForm.saveCommand</see>.
+**[setDirty](MobileCRM.UI.IFrameForm.setDirty)** | [v10.0] Sets the dirty flag which prevents the form being closed. App asks to save the form before saving and if user chooses to save it, it calls the save routine defined in <see cref="MobileCRM.UI.IFrameForm.saveCommand">IFrameForm.saveCommand</see>.
 **[show](MobileCRM.UI.IFrameForm.show)** | Shows a new iFrame form.
 **[showModal](MobileCRM.UI.IFrameForm.showModal)** | Shows a new iFrame form in modal window.

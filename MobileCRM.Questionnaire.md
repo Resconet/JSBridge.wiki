@@ -10,6 +10,6 @@ Provides a functionality for questionnaires.
 
 **Function** | Description
 ---|---
-**getGroupName** | Generates the real name of repeatable question group.
-**getQuestionName** | Generates the real name of question from repeatable group.
-**showForm** | [v10.2] Shows the questionnaire form.
+**[getGroupName](MobileCRM.Questionnaire.getGroupName)** | Generates the real name of repeatable question group.
+**[getQuestionName](MobileCRM.Questionnaire.getQuestionName)** | Generates the real name of question from repeatable group.
+**[showForm](MobileCRM.Questionnaire.showForm)** | [v10.2] Shows the questionnaire form.

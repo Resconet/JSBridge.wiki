@@ -18,7 +18,7 @@
 
 **Method** | Description
 ---|---
-**send** | [v11.0] Allow to send http web request against an HTTP server.
-**setBody** | [v11.0] Set content body of http web request.
-**setCredentials** | [v10.4] Set Network credentials information.
-**setResponseEncoding** | [v11.0] Set encoding for content type of http web response.
+**[send](MobileCRM.Services.HttpWebRequest.send)** | [v11.0] Allow to send http web request against an HTTP server.
+**[setBody](MobileCRM.Services.HttpWebRequest.setBody)** | [v11.0] Set content body of http web request.
+**[setCredentials](MobileCRM.Services.HttpWebRequest.setCredentials)** | [v10.4] Set Network credentials information.
+**[setResponseEncoding](MobileCRM.Services.HttpWebRequest.setResponseEncoding)** | [v11.0] Set encoding for content type of http web response.

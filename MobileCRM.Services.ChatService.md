@@ -13,11 +13,11 @@
 
 **Method** | Description
 ---|---
-**attachNoteToPost** | Creates a note (annotation) entity with the file attachment related to specified post.
-**postMessage** | Submits a new post into the channel defines by related entity reference.
+**[attachNoteToPost](MobileCRM.Services.ChatService.attachNoteToPost)** | Creates a note (annotation) entity with the file attachment related to specified post.
+**[postMessage](MobileCRM.Services.ChatService.postMessage)** | Submits a new post into the channel defines by related entity reference.
 **[subscribeToEntityChannel](MobileCRM.Services.ChatService.subscribeToEntityChannel)** | Subscribes current user to a channel specified by related entity.
 ### Functions
 
 **Function** | Description
 ---|---
-**getService** | Asynchronously creates the new instance of the ChatService.
+**[getService](MobileCRM.Services.ChatService.getService)** | Asynchronously creates the new instance of the ChatService.

@@ -14,4 +14,4 @@ Represents a FetchXml query linked entity.
 
 **Method** | Description
 ---|---
-**constructor** | Represents a FetchXml query linked entity.
+**[constructor](MobileCRM.FetchXml.LinkEntity.constructor)** | Represents a FetchXml query linked entity.

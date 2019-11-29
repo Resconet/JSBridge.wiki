@@ -16,7 +16,7 @@ This object allows user to select an entity from a configurable list of entity t
 
 **Method** | Description
 ---|---
-**addEntityFilter** | Defines a fetch XML filter for entity records.
+**[addEntityFilter](MobileCRM.UI.LookupForm.addEntityFilter)** | Defines a fetch XML filter for entity records.
 **[addView](MobileCRM.UI.LookupForm.addView)** | Appends an entity view to the list of allowed views.
 **[show](MobileCRM.UI.LookupForm.show)** | Shows a dialog which allows the user to select an entity from a configurable list of entity types.
 **[showAsync](MobileCRM.UI.LookupForm.showAsync)** | Shows a dialog which allows the user to select an entity from a configurable list of entity types.

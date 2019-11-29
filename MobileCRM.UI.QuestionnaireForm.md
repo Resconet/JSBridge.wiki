@@ -14,28 +14,28 @@
 
 **Method** | Description
 ---|---
-**cancelValidation** | Stops the onSave validation and optionally causes an error message to be displayed.
-**findGroupById** | Returns the question group with given id.
-**findGroupByName** | Returns the question group with given name.
-**findQuestionById** | Returns the question item with given id.
-**findQuestionByName** | Returns the question item with given name.
-**suspendPostSave** | Suspends current &quot;onPostSave&quot; operations and allows performing another asynchronous tasks before the form is closed.
-**suspendSave** | Suspends current &quot;onSave&quot; validation and allows performing another asynchronous tasks to determine the validation result
+**[cancelValidation](MobileCRM.UI.QuestionnaireForm.cancelValidation)** | Stops the onSave validation and optionally causes an error message to be displayed.
+**[findGroupById](MobileCRM.UI.QuestionnaireForm.findGroupById)** | Returns the question group with given id.
+**[findGroupByName](MobileCRM.UI.QuestionnaireForm.findGroupByName)** | Returns the question group with given name.
+**[findQuestionById](MobileCRM.UI.QuestionnaireForm.findQuestionById)** | Returns the question item with given id.
+**[findQuestionByName](MobileCRM.UI.QuestionnaireForm.findQuestionByName)** | Returns the question item with given name.
+**[suspendPostSave](MobileCRM.UI.QuestionnaireForm.suspendPostSave)** | Suspends current &quot;onPostSave&quot; operations and allows performing another asynchronous tasks before the form is closed.
+**[suspendSave](MobileCRM.UI.QuestionnaireForm.suspendSave)** | Suspends current &quot;onSave&quot; validation and allows performing another asynchronous tasks to determine the validation result
 ### Functions
 
 **Function** | Description
 ---|---
-**changeLookupQuestionSetup** | Sets the views and filters for specified lookup question.
-**deleteGroup** | Deletes an instance of repeatable group with all its questions and adjusts the repeatIndex for all instances of the same template group with higher index.
-**focusQuestion** | Asynchronously sets the focus on given question.
-**getQuestionnaireEntity** | Requests the Questionnaire entity.
-**onAnswerChanged** | [v11.2] Binds or unbinds the handler for specific question change event on QuestionnaireForm.
-**onChange** | Binds or unbinds the handler for onChange event on QuestionnaireForm.
-**onDeleteGroup** | Binds or unbinds the handler for onDeleteGroup event on QuestionnaireForm.
-**onPostSave** | Binds or unbinds the handler for onPostSave event on QuestionnaireForm.
-**onRepeatGroup** | Binds or unbinds the handler for onRepeatGroup event on QuestionnaireForm.
-**onSave** | Binds or unbinds the handler for onSave event on QuestionnaireForm.
-**overridePicklistOptions** | Overrides the list of options for given picklist question.
-**repeatGroup** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
-**requestObject** | Requests the managed QuestionnaireForm object.
-**trySetAnswer** | Asynchronously sets the answer value for given question.
+**[changeLookupQuestionSetup](MobileCRM.UI.QuestionnaireForm.changeLookupQuestionSetup)** | Sets the views and filters for specified lookup question.
+**[deleteGroup](MobileCRM.UI.QuestionnaireForm.deleteGroup)** | Deletes an instance of repeatable group with all its questions and adjusts the repeatIndex for all instances of the same template group with higher index.
+**[focusQuestion](MobileCRM.UI.QuestionnaireForm.focusQuestion)** | Asynchronously sets the focus on given question.
+**[getQuestionnaireEntity](MobileCRM.UI.QuestionnaireForm.getQuestionnaireEntity)** | Requests the Questionnaire entity.
+**[onAnswerChanged](MobileCRM.UI.QuestionnaireForm.onAnswerChanged)** | [v11.2] Binds or unbinds the handler for specific question change event on QuestionnaireForm.
+**[onChange](MobileCRM.UI.QuestionnaireForm.onChange)** | Binds or unbinds the handler for onChange event on QuestionnaireForm.
+**[onDeleteGroup](MobileCRM.UI.QuestionnaireForm.onDeleteGroup)** | Binds or unbinds the handler for onDeleteGroup event on QuestionnaireForm.
+**[onPostSave](MobileCRM.UI.QuestionnaireForm.onPostSave)** | Binds or unbinds the handler for onPostSave event on QuestionnaireForm.
+**[onRepeatGroup](MobileCRM.UI.QuestionnaireForm.onRepeatGroup)** | Binds or unbinds the handler for onRepeatGroup event on QuestionnaireForm.
+**[onSave](MobileCRM.UI.QuestionnaireForm.onSave)** | Binds or unbinds the handler for onSave event on QuestionnaireForm.
+**[overridePicklistOptions](MobileCRM.UI.QuestionnaireForm.overridePicklistOptions)** | Overrides the list of options for given picklist question.
+**[repeatGroup](MobileCRM.UI.QuestionnaireForm.repeatGroup)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
+**[requestObject](MobileCRM.UI.QuestionnaireForm.requestObject)** | Requests the managed QuestionnaireForm object.
+**[trySetAnswer](MobileCRM.UI.QuestionnaireForm.trySetAnswer)** | Asynchronously sets the answer value for given question.

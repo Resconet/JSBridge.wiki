@@ -16,9 +16,9 @@ Represents the Javascript equivalent of detail view with set of items responsibl
 **Method** | Description
 ---|---
 **[getItemByName](MobileCRM.UI._DetailView.getItemByName)** | Returns the <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or "null".
-**getItemIndex** | Returns index of <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or -1.
+**[getItemIndex](MobileCRM.UI._DetailView.getItemIndex)** | Returns index of <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or -1.
 **[insertItem](MobileCRM.UI._DetailView.insertItem)** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.
-**insertItems** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.
+**[insertItems](MobileCRM.UI._DetailView.insertItems)** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.
 **[registerClickHandler](MobileCRM.UI._DetailView.registerClickHandler)** | [v8.0] Installs the handler which has to be called when user clicks on the link item.
 **[removeItem](MobileCRM.UI._DetailView.removeItem)** | [v8.0] Removes the item from this detailed view.
 **[removeItems](MobileCRM.UI._DetailView.removeItems)** | [v8.0] Removes all items from this detailed view.

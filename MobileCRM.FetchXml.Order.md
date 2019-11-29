@@ -13,4 +13,4 @@ Represents a FetchXml order statement.
 
 **Method** | Description
 ---|---
-**constructor** | Represents a FetchXml order statement.
+**[constructor](MobileCRM.FetchXml.Order.constructor)** | Represents a FetchXml order statement.

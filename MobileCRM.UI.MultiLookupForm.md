@@ -16,7 +16,7 @@
 
 **Method** | Description
 ---|---
-**addEntityFilter** | Defines a fetch XML filter for entity records.
-**addView** | Appends an entity view to the list of allowed views.
+**[addEntityFilter](MobileCRM.UI.MultiLookupForm.addEntityFilter)** | Defines a fetch XML filter for entity records.
+**[addView](MobileCRM.UI.MultiLookupForm.addView)** | Appends an entity view to the list of allowed views.
 **[show](MobileCRM.UI.MultiLookupForm.show)** | Shows a dialog which allows the user to select a list of entities from a configurable list of entity types.
 **[showAsync](MobileCRM.UI.MultiLookupForm.showAsync)** | Shows a dialog which allows the user to select a list of entities from a configurable list of entity types.

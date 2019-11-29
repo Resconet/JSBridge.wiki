@@ -10,7 +10,7 @@
 
 **Method** | Description
 ---|---
-**getContact** | [v9.1] Gets an address book contact by its ID.
+**[getContact](MobileCRM.Services.AddressBookService.getContact)** | [v9.1] Gets an address book contact by its ID.
 ### Functions
 
 **Function** | Description

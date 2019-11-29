@@ -20,4 +20,4 @@
 
 **Method** | Description
 ---|---
-**constructor** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> item.
+**[constructor](MobileCRM.UI.DetailViewItems.Item.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> item.

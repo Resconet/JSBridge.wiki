@@ -10,4 +10,4 @@
 
 **Function** | Description
 ---|---
-**execute** | [v11.2] Asynchronously executes custom workfow action on the server.
+**[execute](MobileCRM.Services.Workflow.Action.execute)** | [v11.2] Asynchronously executes custom workfow action on the server.

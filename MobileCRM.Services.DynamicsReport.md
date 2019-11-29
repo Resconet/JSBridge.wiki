@@ -10,5 +10,5 @@
 
 **Method** | Description
 ---|---
-**constructor** | [v10.0] Represents a service for downloading MS Dynamics reports.
-**download** | Downloads the MS Dynamics report into a file.
+**[constructor](MobileCRM.Services.DynamicsReport.constructor)** | [v10.0] Represents a service for downloading MS Dynamics reports.
+**[download](MobileCRM.Services.DynamicsReport.download)** | Downloads the MS Dynamics report into a file.

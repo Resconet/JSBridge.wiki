@@ -10,7 +10,7 @@ Represents a generic object which is monitoring the changes of its properties.
 
 **Method** | Description
 ---|---
-**constructor** | Represents a generic object which is monitoring the changes of its properties.
-**addProp** | Creates a new observable property for this object
-**getChanged** | Creates a clone of this object containing all properties that were changed since object construction.
+**[constructor](MobileCRM.ObservableObject.constructor)** | Represents a generic object which is monitoring the changes of its properties.
+**[addProp](MobileCRM.ObservableObject.addProp)** | Creates a new observable property for this object
+**[getChanged](MobileCRM.ObservableObject.getChanged)** | Creates a clone of this object containing all properties that were changed since object construction.
 **[setTypedValue](MobileCRM.ObservableObject.setTypedValue)** | [v8.0] Sets the explicitly typed value for specified property.

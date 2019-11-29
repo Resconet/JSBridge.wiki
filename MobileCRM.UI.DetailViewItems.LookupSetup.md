@@ -10,5 +10,5 @@ Represents a configuration for lookup and inline lookup.
 
 **Method** | Description
 ---|---
-**addFilter** | Defines a fetch XML filter for entity records.
-**addView** | Appends an entity view to the list of allowed views.
+**[addFilter](MobileCRM.UI.DetailViewItems.LookupSetup.addFilter)** | Defines a fetch XML filter for entity records.
+**[addView](MobileCRM.UI.DetailViewItems.LookupSetup.addView)** | Appends an entity view to the list of allowed views.

@@ -20,8 +20,8 @@
 **[print](MobileCRM.Services.DocumentService.print)** | [v9.1] Prints the document defined by file path.
 **[recordAudio](MobileCRM.Services.DocumentService.recordAudio)** | Asks the user to record an audio note and calls the async callback with file info.
 **[recordVideo](MobileCRM.Services.DocumentService.recordVideo)** | Asks the user to record an video and calls the async callback with file info.
-**resizeImage** | [v11.1] Resize image defined by file path.
-**saveFileDialog** | [v11.2] Ask to user to choose a location and saves the passed data as a file at that location.
+**[resizeImage](MobileCRM.Services.DocumentService.resizeImage)** | [v11.1] Resize image defined by file path.
+**[saveFileDialog](MobileCRM.Services.DocumentService.saveFileDialog)** | [v11.2] Ask to user to choose a location and saves the passed data as a file at that location.
 **[selectFile](MobileCRM.Services.DocumentService.selectFile)** | Asks the user to choose a file and calls the async callback with file info.
-**selectMultiplePhotos** | [v11.2.3] Asks the user to choose multiple photos and calls the async callback with linked list of file infos (see <see cref="MobileCRM.Services.FileInfo">FileInfo.nextInfo</see>).
+**[selectMultiplePhotos](MobileCRM.Services.DocumentService.selectMultiplePhotos)** | [v11.2.3] Asks the user to choose multiple photos and calls the async callback with linked list of file infos (see <see cref="MobileCRM.Services.FileInfo">FileInfo.nextInfo</see>).
 **[selectPhoto](MobileCRM.Services.DocumentService.selectPhoto)** | Asks the user to choose a media (image, video, depending on the value of allowChooseVideo property) and calls the async callback with file info.

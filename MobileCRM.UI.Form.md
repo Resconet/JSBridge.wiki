@@ -18,5 +18,5 @@
 **Function** | Description
 ---|---
 **[requestObject](MobileCRM.UI.Form.requestObject)** | [v8.0] Requests the currently opened Form object.
-**showPleaseWait** | Shows a please wait message, disabling the form except for the close command.
+**[showPleaseWait](MobileCRM.UI.Form.showPleaseWait)** | Shows a please wait message, disabling the form except for the close command.
 **[showToast](MobileCRM.UI.Form.showToast)** | Shows a toast window over the app window which is dismissed after a few seconds.

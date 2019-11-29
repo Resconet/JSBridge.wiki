@@ -18,14 +18,14 @@
 **Function** | Description
 ---|---
 **[formatDate](MobileCRM.CultureInfo.formatDate)** | [v10.2] Returns the formatted date/time string that matches current device culture.
-**fullDateTimeString** | [v10.2] Returns the date and time string that matches current device culture.
+**[fullDateTimeString](MobileCRM.CultureInfo.fullDateTimeString)** | [v10.2] Returns the date and time string that matches current device culture.
 **[initialize](MobileCRM.CultureInfo.initialize)** | [v10.2] Initializes the CultureInfo object.
-**initializeAsync** | [v10.2] Initializes the CultureInfo object.
+**[initializeAsync](MobileCRM.CultureInfo.initializeAsync)** | [v10.2] Initializes the CultureInfo object.
 **[load](MobileCRM.CultureInfo.load)** | [v10.2] Asynchronously gets the CultureInfo object for specified language/country.
-**loadAsync** | [v10.2] Asynchronously gets the CultureInfo object for specified language/country.
-**longDateString** | [v10.2] Returns the long date string that matches current device culture.
-**longTimeString** | [v10.2] Returns the long time string that matches current device culture.
-**monthDayString** | [v10.2] Returns the month and day string that matches current device culture.
-**shortDateString** | [v10.2] Returns the short date string that matches current device culture.
-**shortTimeString** | [v10.2] Returns the short time string that matches current device culture.
-**yearMonthString** | [v10.2] Returns the year and month string that matches current device culture.
+**[loadAsync](MobileCRM.CultureInfo.loadAsync)** | [v10.2] Asynchronously gets the CultureInfo object for specified language/country.
+**[longDateString](MobileCRM.CultureInfo.longDateString)** | [v10.2] Returns the long date string that matches current device culture.
+**[longTimeString](MobileCRM.CultureInfo.longTimeString)** | [v10.2] Returns the long time string that matches current device culture.
+**[monthDayString](MobileCRM.CultureInfo.monthDayString)** | [v10.2] Returns the month and day string that matches current device culture.
+**[shortDateString](MobileCRM.CultureInfo.shortDateString)** | [v10.2] Returns the short date string that matches current device culture.
+**[shortTimeString](MobileCRM.CultureInfo.shortTimeString)** | [v10.2] Returns the short time string that matches current device culture.
+**[yearMonthString](MobileCRM.CultureInfo.yearMonthString)** | [v10.2] Returns the year and month string that matches current device culture.

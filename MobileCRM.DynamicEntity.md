@@ -17,7 +17,7 @@ Represents a CRM entity, with only a subset of properties loaded.
 
 **Method** | Description
 ---|---
-**constructor** | Represents a CRM entity, with only a subset of properties loaded.
+**[constructor](MobileCRM.DynamicEntity.constructor)** | Represents a CRM entity, with only a subset of properties loaded.
 **[save](MobileCRM.DynamicEntity.save)** | Performs the asynchronous CRM create/modify entity command.
 **[save](MobileCRM.DynamicEntity.save)** | Performs the asynchronous CRM create/modify entity command.
 **[saveAsync](MobileCRM.DynamicEntity.saveAsync)** | Performs the asynchronous CRM create/modify entity command.
@@ -25,10 +25,10 @@ Represents a CRM entity, with only a subset of properties loaded.
 
 **Function** | Description
 ---|---
-**createNew** | Creates the MobileCRM.DynamicEntity object representing new entity.
+**[createNew](MobileCRM.DynamicEntity.createNew)** | Creates the MobileCRM.DynamicEntity object representing new entity.
 **[deleteAsync](MobileCRM.DynamicEntity.deleteAsync)** | Asynchronously deletes the CRM entity.
 **[deleteById](MobileCRM.DynamicEntity.deleteById)** | Asynchronously deletes the CRM entity.
-**deleteMultiple** | Saves an entity instance to storage.Where the entity is stored is determined by how it was loaded: online / offline.
+**[deleteMultiple](MobileCRM.DynamicEntity.deleteMultiple)** | Saves an entity instance to storage.Where the entity is stored is determined by how it was loaded: online / offline.
 **[downloadAttachment](MobileCRM.DynamicEntity.downloadAttachment)** | [v9.1] Initiates the attachment download for specified entity.
 **[downloadAttachmentAsync](MobileCRM.DynamicEntity.downloadAttachmentAsync)** | [v9.1] Initiates the attachment download for specified entity.
 **[loadAsync](MobileCRM.DynamicEntity.loadAsync)** | Asynchronously loads the CRM entity properties.
@@ -37,5 +37,5 @@ Represents a CRM entity, with only a subset of properties loaded.
 **[loadDocumentBodyAsync](MobileCRM.DynamicEntity.loadDocumentBodyAsync)** | Asynchronously loads the document body for specified entity.
 **[saveDocumentBody](MobileCRM.DynamicEntity.saveDocumentBody)** | [v10.0]Asynchronously saves the document body for specified entity.
 **[saveDocumentBodyAsync](MobileCRM.DynamicEntity.saveDocumentBodyAsync)** | [v10.0]Asynchronously saves the document body for specified entity.
-**saveMultiple** | Saves an entities instances to storage.Where the entity is stored is determined by how it was loaded: online / offline.
-**unzipDocumentBody** | [v9.1] Asynchronously unpacks the document body (assumes it's a zip file) for specified entity.
+**[saveMultiple](MobileCRM.DynamicEntity.saveMultiple)** | Saves an entities instances to storage.Where the entity is stored is determined by how it was loaded: online / offline.
+**[unzipDocumentBody](MobileCRM.DynamicEntity.unzipDocumentBody)** | [v9.1] Asynchronously unpacks the document body (assumes it's a zip file) for specified entity.

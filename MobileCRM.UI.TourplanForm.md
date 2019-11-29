@@ -14,6 +14,6 @@ Represents the Javascript equivalent tourplan form object.
 **Function** | Description
 ---|---
 **[onCreateNew](MobileCRM.UI.TourplanForm.onCreateNew)** | [v11.3] Binds or unbinds the handler for creating new appointment after long-pressing on calendar.
-**requestObject** | Requests the managed TourplanForm object.
-**setDate** | Sets the current date in calendar view (Tourplan).
-**setMode** | Sets the calendar view (Tourplan) mode.
+**[requestObject](MobileCRM.UI.TourplanForm.requestObject)** | Requests the managed TourplanForm object.
+**[setDate](MobileCRM.UI.TourplanForm.setDate)** | Sets the current date in calendar view (Tourplan).
+**[setMode](MobileCRM.UI.TourplanForm.setMode)** | Sets the calendar view (Tourplan) mode.

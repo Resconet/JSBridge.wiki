@@ -33,12 +33,12 @@
 
 **Method** | Description
 ---|---
-**suspendSave** | [v10.0] Suspends current &quot;onSave&quot; validation and allows performing another asynchronous tasks to determine the validation result
+**[suspendSave](MobileCRM.UI.EntityList.suspendSave)** | [v10.0] Suspends current &quot;onSave&quot; validation and allows performing another asynchronous tasks to determine the validation result
 ### Functions
 
 **Function** | Description
 ---|---
-**clickCell** | 
+**[clickCell](MobileCRM.UI.EntityList.clickCell)** | 
 **[onChange](MobileCRM.UI.EntityList.onChange)** | [v10.0] Binds or unbinds the handler for onChange event on EntityList.
 **[onClick](MobileCRM.UI.EntityList.onClick)** | [v10.1] Binds or unbinds the handler for onClick event on EntityList.
 **[onCommand](MobileCRM.UI.EntityList.onCommand)** | Binds or unbinds the handler for EntityList command.
@@ -46,10 +46,10 @@
 **[reload](MobileCRM.UI.EntityList.reload)** | Initiates asynchronous entity list reload.
 **[requestEditedEntities](MobileCRM.UI.EntityList.requestEditedEntities)** | [v10.0] Asynchronously gets the list of entities that were changed on the list.
 **[requestObject](MobileCRM.UI.EntityList.requestObject)** | Requests the EntityList object.
-**runCommand** | Executes the list/button command attached to this entity list.
+**[runCommand](MobileCRM.UI.EntityList.runCommand)** | Executes the list/button command attached to this entity list.
 **[selectView](MobileCRM.UI.EntityList.selectView)** | Selects specified EntityList view.
 **[setDataSource](MobileCRM.UI.EntityList.setDataSource)** | Sets the entity list data source replacement.
-**setDataSourceFactory** | [v11.0.2] Sets the entity list data source replacement factory.
-**setEntityProperty** | [v10.1] Sets the value of the entity property.
-**setPrimaryCommand** | Overrides the entity list&apos;s primary command button.
-**startEditCell** | 
+**[setDataSourceFactory](MobileCRM.UI.EntityList.setDataSourceFactory)** | [v11.0.2] Sets the entity list data source replacement factory.
+**[setEntityProperty](MobileCRM.UI.EntityList.setEntityProperty)** | [v10.1] Sets the value of the entity property.
+**[setPrimaryCommand](MobileCRM.UI.EntityList.setPrimaryCommand)** | Overrides the entity list&apos;s primary command button.
+**[startEditCell](MobileCRM.UI.EntityList.startEditCell)** | 
