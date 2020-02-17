@@ -16,12 +16,12 @@ function updateGPS(accountid, latitude, longitude) {
 	props.address1_longitude = longitude;
 	account.saveAsync()
 		.then(function (savedEntity) {
-			// Promise was fulfilled and we obtained full MobileCRM.DynamicEntity object with all its fields (including primary name)
-			logModification(savedEntity.id, savedEntity.primaryName);
-		})
+		// Promise was fulfilled and we obtained full MobileCRM.DynamicEntity object with all its fields (including primary name)
+		logModification(savedEntity.id, savedEntity.primaryName);
+	})
 		.catch(function (error) {
-			// Promise was rejected with error
-			MobileCRM.bridge.alert("An error occurred: " + error);
-		});
+		// Promise was rejected with error
+		MobileCRM.bridge.alert("An error occurred: " + error);
+	});
 }
 ```

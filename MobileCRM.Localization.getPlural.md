@@ -8,7 +8,6 @@ This example demonstrates how to get the localized plural for the name of Accoun
 
 ```javascript
 MobileCRM.Localization.initialize(startPointFn, MobileCRM.bridge.alert);
-
 function startPointFn(localization) {
 	// returns the localized plural for entity "account" ("Accounts" for English).
 	var accountsLabel = MobileCRM.Localization.getPlural("account");

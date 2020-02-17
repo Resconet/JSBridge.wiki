@@ -7,12 +7,13 @@
 **bind** | **Boolean** | Determines whether to bind or unbind the handler.
 **scope** | **Object** | The scope for handler calls.
 
-This example demonstrates how to use global event listener to handle the EntityFormClosed event for refreshing the product list on Order form after editing one of its product details.
+This example demonstrates how to register custom global event. Other iFrame can raise the event and provide the parameters. See <a href='#MobileCRM.Bridge.raiseGlobalEvent'>raiseGlobalEvent</a> for example of raising such an event.
 
 ```javascript
-MobileCRM.bridge.onGlobalEvent("EntityFormClosed", function (closedEntityForm) {
-	/// <param name='closedEntityForm' type='MobileCRM.UI.EntityForm'>An EntityForm object representing the form that was closed.</param>
-	if (closedEntityForm.entity.entityName == "salesorderdetail")
+MobileCRM.bridge.onGlobalEvent("MyCustomEvent", function (args) {
+	MobileCRM.bridge.alert("Retreived arguments from raised event 'MyCustomEvent' " + JSON.stringify(args));
+}, true);
+```Form.entity.entityName == "salesorderdetail")
 		onProductChanged(closedEntityForm.entity.id);
 }, true);
 ```

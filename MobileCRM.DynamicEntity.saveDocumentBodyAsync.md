@@ -13,16 +13,18 @@ This example demonstrates how to save the document body (e.g. attached image) fo
 ```javascript
 // WARNING: async/await pattern requires ECMAScript 6 and it's not supported on Internet Explorer.
 // It's supported by all modern browsers including mobile version of Chrome and Safari (requires Android 5+ and iOS 10+).
-async function saveAnnotation(filePath, accountReference) {
-	///<param name='filePath' type='String'>path to file for annotation attachment.</param>
-	///<param name='accountReference' type='MobileCRM.Reference'>Reference to account.</param>
-	try{
-		var relationship = new MobileCRM.Relationship("objectid", accountReference);
-		var annotation = await MobileCRM.DynamicEntity.saveDocumentBody(null, null, relationship, filePath, null);
-		MobileCRM.bridge.alert(annotation.entityName + " '" + annotation.primaryName + "' successfully saved.");
-	}
-	catch (error) {
-		MobileCRM.bridge.alert("An error occurred: " + error);
-	}
+function saveAnnotation(filePath, accountReference) {
+	return __awaiter(this, void 0, void 0, function* () {
+		///<param name='filePath' type='String'>path to file for annotation attachment.</param>
+		///<param name='accountReference' type='MobileCRM.Reference'>Reference to account.</param>
+		try {
+			var relationship = new MobileCRM.Relationship("objectid", accountReference);
+			var annotation = yield MobileCRM.DynamicEntity.saveDocumentBody(null, null, relationship, filePath, null);
+			MobileCRM.bridge.alert(annotation.entityName + " '" + annotation.primaryName + "' successfully saved.");
+		}
+		catch (error) {
+			MobileCRM.bridge.alert("An error occurred: " + error);
+		}
+	});
 }
 ```

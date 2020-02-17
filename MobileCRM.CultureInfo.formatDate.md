@@ -11,10 +11,8 @@ This example demonstrates how to format current date to a string having pre-defi
 MobileCRM.CultureInfo.initialize(function (currentCulture) {
 	///<param name='currentCulture' type='MobileCRM.CultureInfo' />
 	var formatDate = new Date();
-
 	var monthDayPattern = "MM-MMMM, ddd-dddd";
 	var customDate = MobileCRM.CultureInfo.formatDate(formatDate, monthDayPattern);
-
 	var fullDateTime = MobileCRM.CultureInfo.fullDateTimeString(formatDate);
 	var longDate = MobileCRM.CultureInfo.longDateString(formatDate);
 	var longTime = MobileCRM.CultureInfo.longTimeString(formatDate);
@@ -22,9 +20,7 @@ MobileCRM.CultureInfo.initialize(function (currentCulture) {
 	var shortTime = MobileCRM.CultureInfo.shortTimeString(formatDate);
 	var mothDay = MobileCRM.CultureInfo.monthDayString(formatDate);
 	var yearMonth = MobileCRM.CultureInfo.yearMonthString(formatDate);
-
-	var result =
-		monthDayPattern + ": " + customDate + "\n" +
+	var result = monthDayPattern + ": " + customDate + "\n" +
 		"full date time : " + fullDateTime + "\n" +
 		"long date : " + longDate + "\n" +
 		"short date : " + shortDate + "\n" +
@@ -32,7 +28,6 @@ MobileCRM.CultureInfo.initialize(function (currentCulture) {
 		"short time : " + shortTime + "\n" +
 		"day of month : " + mothDay + "\n" +
 		"year of month : " + yearMonth + "\n";
-
 	MobileCRM.bridge.alert(result);
 }, MobileCRM.bridge.alert, null);
 ```

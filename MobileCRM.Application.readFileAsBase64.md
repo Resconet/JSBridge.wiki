@@ -20,6 +20,6 @@ MobileCRM.Application.fileExists(imagePath, function (exists) {
 		}, MobileCRM.bridge.alert);
 	}
 	else
-		MobileCRM.bridge.alert("File '"+ imagePath +"' doesnt'exist");
+		MobileCRM.bridge.alert("File '" + imagePath + "' doesnt'exist");
 });
 ```

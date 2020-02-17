@@ -14,7 +14,7 @@ Represents an entity reference which provides the minimum information about an e
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.Reference.constructor)** | Represents an entity reference which provides the minimum information about an entity.
+**[constructor](MobileCRM.Reference.constructor)** | Constructs an instance of <see cref="MobileCRM.Reference">MobileCRM.Reference</see> object.
 **[toString](MobileCRM.Reference.toString)** | Prints the reference primary name into string.
 ### Functions
 
