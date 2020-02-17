@@ -6,15 +6,14 @@
 **failed** | **function(errorMsg)** | The errorCallback which is called asynchronously in case of error.
 **scope** | **Object** | The scope for callbacks.
 
-This example demonstrates how to implement custom command for opening specific set of reports for current entity.
+This example demonstrates how to open the report form with reports in specified languages and pre-select one of them.
 
 ```javascript
-// Register command handler for custom command which was appended to form in Woodford
-MobileCRM.UI.EntityForm.onCommand("custom_PrintReport", function (entityForm) {
-	fetchReports(3); // 3 is object type code for Opportunity entity (for demonstration)
-}, true);
-function fetchReports(objectTypeCode) {
-	// fetch desired reports - Requires "Report" entity being enabled in Woodford!!!
+var reportForm = new MobileCRM.UI.ReportForm();
+reportForm.allowedLanguages = [-1, 1033, 1031]; // Allow "Any language", English and German reports only
+reportForm.defaultReport = "Default"; // Pre-select the report with the name "Default"
+reportForm.show(null, MobileCRM.bridge.alert); // Do nothing on success, say error on failure
+```"Report" entity being enabled in Woodford!!!
 	var entity = new MobileCRM.FetchXml.Entity("report");
 	entity.addAttribute("reportid");
 	var filter = entity.addFilter();
