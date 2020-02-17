@@ -16,8 +16,8 @@ MobileCRM.UI.EntityList.requestObject(function (entityList) {
 	listView.selectedIndex = 0;
 	// Take the first button (if any).
 	var button = entityList.listButtons[0];
-	if (button){
-		MobileCRM.bridge.alert("button '" + button + "' was clicked.")
+	if (button) {
+		MobileCRM.bridge.alert("button '" + button + "' was clicked.");
 		MobileCRM.UI.EntityList.runCommand(button); // Run its command.
 	}
 }, MobileCRM.bridge.alert, null);

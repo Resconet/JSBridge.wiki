@@ -13,4 +13,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.DateTimeItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> date/time item.
+**[constructor](MobileCRM.UI.DetailViewItems.DateTimeItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.DateTimeItem">MobileCRM.UI.DetailViewItems.DateTimeItem</see> object.

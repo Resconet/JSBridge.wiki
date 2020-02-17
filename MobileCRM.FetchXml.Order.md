@@ -13,4 +13,4 @@ Represents a FetchXml order statement.
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.FetchXml.Order.constructor)** | Represents a FetchXml order statement.
+**[constructor](MobileCRM.FetchXml.Order.constructor)** | Constructs an instance of <see cref="MobileCRM.FetchXml.Order">MobileCRM.FetchXml.Order</see> object.

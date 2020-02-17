@@ -19,18 +19,16 @@ MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 	inlineSetup.addView("account", "ContactParents", true);
 	// Alternatively, specify the explicit fetch XML filter for inline lookup 
 	// inlineSetup.addFilter("account", '<fetch version="1.0"><entity name="account">...</entity></fetch>');
-
 	var dialogSetup = new MobileCRM.UI.DetailViewItems.LookupSetup();
 	// Set "Default" view for expanded lookup form
 	dialogSetup.addView("account", "Default", true);
 	//dialogSetup.addFilter("account", '<fetch version="1.0"><entity name="account">...</entity></fetch>');
-
 	var dialogOnly = false; // Allow both inline lookup and expanded lookup dialog
 	dv.updateLinkItemViews(0, dialogSetup, inlineSetup, dialogOnly);
 }, onError, null);
-
 function onError(error) {
 	/// <param name="error" type="String"/>
-	if (error) MobileCRM.bridge.alert(error);
+	if (error)
+		MobileCRM.bridge.alert(error);
 }
 ```

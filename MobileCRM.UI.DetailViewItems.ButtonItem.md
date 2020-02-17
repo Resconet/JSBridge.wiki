@@ -10,4 +10,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.ButtonItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> duration item.
+**[constructor](MobileCRM.UI.DetailViewItems.ButtonItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.ButtonItem">MobileCRM.UI.DetailViewItems.ButtonItem</see> object.

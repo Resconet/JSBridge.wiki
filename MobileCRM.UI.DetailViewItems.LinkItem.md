@@ -11,4 +11,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.LinkItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> link item.
+**[constructor](MobileCRM.UI.DetailViewItems.LinkItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.LinkItem">MobileCRM.UI.DetailViewItems.LinkItem</see> object.

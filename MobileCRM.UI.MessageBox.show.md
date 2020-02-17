@@ -14,13 +14,11 @@ var popup = new MobileCRM.UI.MessageBox("title");
 popup.items = ["Yes", "No"];
 /// If title is too long set the 'multi-line' to true
 popup.multiLine = true;
-popup.show(
-	function (button) {
-		if (button == "Yes")
-			MobileCRM.bridge.alert("You taped on 'Yes' button");
-		else
-			MobileCRM.bridge.alert("You taped on 'NO' button");
-		return;
-	}
-);
+popup.show(function (button) {
+	if (button == "Yes")
+		MobileCRM.bridge.alert("You taped on 'Yes' button");
+	else
+		MobileCRM.bridge.alert("You taped on 'NO' button");
+	return;
+});
 ```

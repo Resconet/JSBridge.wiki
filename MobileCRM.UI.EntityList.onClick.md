@@ -15,7 +15,6 @@ MobileCRM.UI.EntityList.onClick(function (entityList) {
 	var eventInfo = JSON.stringify(context.event);
 	var entity = context.entities.toString();
 	var property = context.propertyName;
-
 	MobileCRM.bridge.alert("Entity: " + entity + " property: " + property + " was clicked.\nEvent info: " + eventInfo);
 }, true);
 ```

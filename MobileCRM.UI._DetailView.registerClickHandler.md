@@ -9,9 +9,8 @@
 This example demonstrates how to register the event handler on the detail link item.
 
 ```javascript
-function registerEvent(itemName){
-	MobileCRM.UI.EntityForm.requestObject(
-	function (entityForm) {
+function registerEvent(itemName) {
+	MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 		var detailView = entityForm.getDetailView("General");
 		var linkItem = detailView.getItemByName(itemName);
 		if (linkItem) {
@@ -26,9 +25,7 @@ function registerEvent(itemName){
 			detailView.registerClickHandler(linkItem, onLinkItemClick);
 			detailView.insertItem(linkItem, -1); // Place the item as the last one.
 		}
-	},
-	MobileCRM.bridge.alert
-);
+	}, MobileCRM.bridge.alert);
 }
 function onLinkItemClick(itemName, detailViewName) {
 	/// <param name="itemName" type="String">The name of detail view item which has been clicked.</params>

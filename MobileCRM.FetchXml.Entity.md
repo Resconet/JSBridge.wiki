@@ -15,7 +15,7 @@ Represents a FetchXml query root entity.
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.FetchXml.Entity.constructor)** | Represents a FetchXml query root entity.
+**[constructor](MobileCRM.FetchXml.Entity.constructor)** | Constructs an instance of <see cref="MobileCRM.FetchXml.Entity">MobileCRM.FetchXml.Entity</see> object.
 **[addAttribute](MobileCRM.FetchXml.Entity.addAttribute)** | Adds an entity attribute to the fetch query.
 **[addAttributes](MobileCRM.FetchXml.Entity.addAttributes)** | Adds all entity attributes to the fetch query.
 **[addFilter](MobileCRM.FetchXml.Entity.addFilter)** | Adds a filter for this fetch entity.

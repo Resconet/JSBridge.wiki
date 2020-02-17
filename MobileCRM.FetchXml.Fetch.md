@@ -14,7 +14,7 @@ Represents a FetchXml query object.
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.FetchXml.Fetch.constructor)** | Represents a FetchXml query object.
+**[constructor](MobileCRM.FetchXml.Fetch.constructor)** | Constructs an instance of <see cref="MobileCRM.FetchXml.Fetch">MobileCRM.FetchXml.Fetch</see> object.
 **[execute](MobileCRM.FetchXml.Fetch.execute)** | Performs the asynchronous CRM Fetch request.
 **[executeAsync](MobileCRM.FetchXml.Fetch.executeAsync)** | Performs the asynchronous CRM Fetch request.
 **[executeOffline](MobileCRM.FetchXml.Fetch.executeOffline)** | [v8.0] Performs the offline CRM Fetch request regardless of the app online/offline mode.

@@ -9,16 +9,16 @@ This example demonstrates how to retrieve data from existing media tab (in our c
 ```javascript
 // WARNING: async/await pattern requires ECMAScript 6 and it's not supported on Internet Explorer.
 // It's supported by all modern browsers including mobile version of Chrome and Safari (requires Android 5+ and iOS 10+).
-MobileCRM.UI.EntityForm.requestObject(
-	async function (entityForm) {
+MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
+	return __awaiter(this, void 0, void 0, function* () {
 		// get media tab by its name 
 		var media = entityForm.getMediaTab("DocumentAction");
-		var base64String = await media.getData();
+		var base64String = yield media.getData();
 		MobileCRM.bridge.alert("base64String from media tab:\n" + base64String);
 		var img = document.getElementById("imgTarget");
 		if (img)
 			// Construct data URL from base64 data and set it as a source to <img> element.
 			img.src = "data:;base64," + base64String;
-	}
-);
+	});
+});
 ```

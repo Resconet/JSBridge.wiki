@@ -18,7 +18,6 @@ function getDetails() {
 		openDetail(details[0]);
 	}, MobileCRM.bridge.alert, null);
 }
-
 function openDetail(detail) {
 	/// <param name='detail' type='MobileCRM.DynamicEntity'/>
 	/// open sales order detail

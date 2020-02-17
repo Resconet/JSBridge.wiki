@@ -10,5 +10,5 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.Services.DynamicsReport.constructor)** | [v10.0] Represents a service for downloading MS Dynamics reports.
+**[constructor](MobileCRM.Services.DynamicsReport.constructor)** | Constructs an instance of <see cref="MobileCRM.Services.DynamicsReport">MobileCRM.Services.DynamicsReport</see> object.
 **[download](MobileCRM.Services.DynamicsReport.download)** | Downloads the MS Dynamics report into a file.

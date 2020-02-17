@@ -15,4 +15,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.TextBoxItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> text item.
+**[constructor](MobileCRM.UI.DetailViewItems.TextBoxItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.TextBoxItem">MobileCRM.UI.DetailViewItems.TextBoxItem</see> object.

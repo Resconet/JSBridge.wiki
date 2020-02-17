@@ -11,8 +11,7 @@ This example demonstrates how to change the data source of a custom combo box it
 
 ```javascript
 function updateCustomComboboxSource(name) {
-	MobileCRM.UI.EntityForm.requestObject(
-	function (entityForm) {
+	MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 		/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
 		var detailView = entityForm.getDetailView("General");
 		var itemIndex = detailView.getItemIndex(name);

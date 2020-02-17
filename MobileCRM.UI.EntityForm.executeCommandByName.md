@@ -11,12 +11,8 @@ This example demonstrates how to execute command defined by its name. This funct
 
 ```javascript
 function onQualifyLead() {
-	MobileCRM.UI.EntityForm.executeCommandByName(
-		"Qualify",
-		function (entityForm) {
-			/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
-		},
-		MobileCRM.bridge.alert
-	);
+	MobileCRM.UI.EntityForm.executeCommandByName("Qualify", function (entityForm) {
+		/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
+	}, MobileCRM.bridge.alert);
 }
 ```

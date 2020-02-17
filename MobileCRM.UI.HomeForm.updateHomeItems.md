@@ -8,15 +8,15 @@ This example demonstrates how to update title, subtitle, badge and visibility fo
 
 ```javascript
 MobileCRM.UI.HomeForm.updateHomeItems([{
-	path: "@Dashboard",
-	title: "Sales Summary",
-	subTitle: "Monthly statistics"
-}, {
-	path: "contact",
-	isVisible: false
-}, {
-	path: "opportunity",
-	isVisible: true
-}
+		path: "@Dashboard",
+		title: "Sales Summary",
+		subTitle: "Monthly statistics"
+	}, {
+		path: "contact",
+		isVisible: false
+	}, {
+		path: "opportunity",
+		isVisible: true
+	}
 ]);
 ```

@@ -20,7 +20,6 @@ dataSource.loadNextChunk = function (page, count) {
 		// WARNING: Do not add new attributes to the fetch - they will be ignored.
 		var filter = new MobileCRM.FetchXml.Filter();
 		filter.where("parentcustomerid", "not-null");
-
 		var originalFilter = fetch.entity.filter;
 		if (originalFilter && originalFilter.conditions.length > 0) {
 			// Combine new filter with original filter which came from the view definition.

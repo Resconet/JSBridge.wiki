@@ -16,4 +16,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.NumericItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> numeric item.
+**[constructor](MobileCRM.UI.DetailViewItems.NumericItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.NumericItem">MobileCRM.UI.DetailViewItems.NumericItem</see> object.

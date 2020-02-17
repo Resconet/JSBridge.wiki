@@ -11,4 +11,4 @@
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.UI.DetailViewItems.ComboBoxItem.constructor)** | [8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> combobox item.
+**[constructor](MobileCRM.UI.DetailViewItems.ComboBoxItem.constructor)** | Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.ComboBoxItem">MobileCRM.UI.DetailViewItems.ComboBoxItem</see> object.

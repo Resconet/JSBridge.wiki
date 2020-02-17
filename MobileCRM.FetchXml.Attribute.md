@@ -15,4 +15,4 @@ Represents a FetchXml select statement (CRM field).
 
 **Method** | Description
 ---|---
-**[constructor](MobileCRM.FetchXml.Attribute.constructor)** | Represents a FetchXml select statement (CRM field).
+**[constructor](MobileCRM.FetchXml.Attribute.constructor)** | Constructs an instance of <see cref="MobileCRM.FetchXml.Attribute">MobileCRM.FetchXml.Attribute</see> object.

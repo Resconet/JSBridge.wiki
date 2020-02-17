@@ -12,22 +12,17 @@ MobileCRM.UI.EntityList.requestObject(function (entityList) {
 	var entityName = entityList.entityName;
 	var currentView = entityList.currentView;
 	// load another views for entity
-	MobileCRM.UI.ViewDefinition.loadEntityViews(
-		entityName,
-		function (views) {
-			/// <param name="views" type="Array"/>
-			if (views != undefined && views.length > 0) {
-				for (var i in views) {
-					var viewName = views[i].name;
-					if (viewName !== currentView) {
-						MobileCRM.UI.EntityList.selectView(viewName);
-						return;
-					}
+	MobileCRM.UI.ViewDefinition.loadEntityViews(entityName, function (views) {
+		/// <param name="views" type="Array"/>
+		if (views != undefined && views.length > 0) {
+			for (var i in views) {
+				var viewName = views[i].name;
+				if (viewName !== currentView) {
+					MobileCRM.UI.EntityList.selectView(viewName);
+					return;
 				}
 			}
-		}, 
-		MobileCRM.bridge.alert, 
-		null
-	);
+		}
+	}, MobileCRM.bridge.alert, null);
 }, MobileCRM.bridge.alert, null);
 ```

@@ -8,12 +8,9 @@ This example demonstrates how to get the DetailView on edit form by its name.
 
 ```javascript
 function getController() {
-	MobileCRM.UI.EntityForm.requestObject(
-		function (entityForm) {
-			/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
-			var generalView = entityForm.getDetailView("General");
-		},
-		MobileCRM.bridge.alert
-	);
+	MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
+		/// <param name='entityForm' type='MobileCRM.UI.EntityForm'/>
+		var generalView = entityForm.getDetailView("General");
+	}, MobileCRM.bridge.alert);
 }
 ```

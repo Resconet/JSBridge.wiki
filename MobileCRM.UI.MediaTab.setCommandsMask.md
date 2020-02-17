@@ -27,7 +27,6 @@ var DocumentAction = {
 	UseLastPhotoTaken: 0x0040,
 	/** Asks the user to choose file from either online or offline location and loads it into the view.*/
 	LoadFrom: 0x0080,
-
 	/** Clears the view and marks it as empty.*/
 	Clear: 0x1000,
 	/** Shows a preview of the loaded document (fullscreen, etc.).*/
@@ -63,13 +62,9 @@ var DocumentAction = {
 	/** Actions that are non-destructive.*/
 	ReadOnlyMask: 0x88AE000 // SendTo | View | OpenExternal | Print | Email | Copy | Export
 };
-
-MobileCRM.UI.EntityForm.requestObject(
-	function (entityForm) {
-		// get media tab by its name 
-		var media = entityForm.getMediaTab("DocumentAction");
-		media.setCommandsMask(DocumentAction.CapturePhoto | DocumentAction.SelectPhoto, MobileCRM.bridge.alert);
-	},
-	MobileCRM.bridge.alert, null
-);
+MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
+	// get media tab by its name 
+	var media = entityForm.getMediaTab("DocumentAction");
+	media.setCommandsMask(DocumentAction.CapturePhoto | DocumentAction.SelectPhoto, MobileCRM.bridge.alert);
+}, MobileCRM.bridge.alert, null);
 ```
