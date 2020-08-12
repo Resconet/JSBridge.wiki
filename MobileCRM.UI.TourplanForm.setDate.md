@@ -4,9 +4,3 @@
 ---|---|---
 **date** | **Date** | A date to set.
 **errorCallback** | **function(errorMsg)** | The errorCallback which is called in case of error.
-
-
-
-```javascript
-
-```

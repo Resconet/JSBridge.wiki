@@ -7,9 +7,3 @@
 **inlinePickSetup** | **MobileCRM.UI.DetailViewItems.LookupSetup** | Optional setup for inline lookup picker. Leave empty to use the same setup as modal dialog.
 **errorCallback** | **function(errorMsg)** | The errorCallback which is called in case of error.
 **scope** | **Object** | The scope for callbacks.
-
-
-
-```javascript
-
-```

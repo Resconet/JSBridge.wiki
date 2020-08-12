@@ -8,9 +8,3 @@
 **saveImmediately** | **Boolean** | Indicates whether to save entity immediately or whether to just make it dirty.
 **errorCallback** | **function(errorMsg)** | The errorCallback which is called asynchronously in case of error.
 **scope** | **Object** | The scope for callback.
-
-
-
-```javascript
-
-```

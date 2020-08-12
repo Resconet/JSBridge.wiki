@@ -25,7 +25,6 @@ Represents the Javascript equivalent of native entity form object.
 ---|---
 **[cancelValidation](MobileCRM.UI.EntityForm.cancelValidation)** | Stops the onSave validation and optionally causes an error message to be displayed.
 **[getController](MobileCRM.UI.EntityForm.getController)** | Returns the tab controller by its view name.
-**[getController](MobileCRM.UI.EntityForm.getController)** | Returns the tab controller by its view name.
 **[getDetailView](MobileCRM.UI.EntityForm.getDetailView)** | Returns the DetailView by its name.
 **[getEntityList](MobileCRM.UI.EntityForm.getEntityList)** | Returns the entity list by its view name.
 **[getMediaTab](MobileCRM.UI.EntityForm.getMediaTab)** | Gets the MediaTab object representing the media tab with given name.
@@ -42,12 +41,10 @@ Represents the Javascript equivalent of native entity form object.
 ---|---
 **[closeWithoutSaving](MobileCRM.UI.EntityForm.closeWithoutSaving)** | Closes the form ignoring all changes that have been made on it.
 **[enableCommand](MobileCRM.UI.EntityForm.enableCommand)** | Enables or disables the form command.
-**[enableCommand](MobileCRM.UI.EntityForm.enableCommand)** | Enables or disables the form command.
 **[executeCommandByName](MobileCRM.UI.EntityForm.executeCommandByName)** | [v8.1] Execute the command with the passed name. The command must exist and must be enabled.
 **[isViewMaximized](MobileCRM.UI.EntityForm.isViewMaximized)** | [v8.1] Inspects whether the passed view is maximized or restored.
 **[loadTab](MobileCRM.UI.EntityForm.loadTab)** | [v10.1] (Re)loads the tab of the passed name.
 **[maximizeView](MobileCRM.UI.EntityForm.maximizeView)** | [v8.1] Makes the passed view maximized/restored.
-**[onCanExecuteCommand](MobileCRM.UI.EntityForm.onCanExecuteCommand)** | Binds or unbinds the handler called when the EntityForm needs to find out whether the command can be executed (is enabled).
 **[onCanExecuteCommand](MobileCRM.UI.EntityForm.onCanExecuteCommand)** | Binds or unbinds the handler called when the EntityForm needs to find out whether the command can be executed (is enabled).
 **[onChange](MobileCRM.UI.EntityForm.onChange)** | Binds or unbinds the handler for onChange event on EntityForm.
 **[onCommand](MobileCRM.UI.EntityForm.onCommand)** | Binds or unbinds the handler for EntityForm command.

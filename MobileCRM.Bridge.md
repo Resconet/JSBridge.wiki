@@ -22,5 +22,4 @@ Provides the management of the Javascript/native code cross-calls. Its only inst
 **[invokeStaticMethodPromise](MobileCRM.Bridge.invokeStaticMethodPromise)** | Invokes a static method on specified type asynchronously as a Promise.
 **[log](MobileCRM.Bridge.log)** | [v8.0] Appends a message into the JSBridge log.
 **[onGlobalEvent](MobileCRM.Bridge.onGlobalEvent)** | [v9.0] Binds or unbinds the handler for global event.
-**[onGlobalEvent](MobileCRM.Bridge.onGlobalEvent)** | [v9.0] Binds or unbinds the handler for global event.
 **[raiseGlobalEvent](MobileCRM.Bridge.raiseGlobalEvent)** | [v9.0] Raises the global event which can have listeners bound by other iFrames.

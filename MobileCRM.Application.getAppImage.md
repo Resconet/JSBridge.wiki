@@ -7,9 +7,3 @@
 **success** | **function(result)** | A callback function for successful asynchronous result. The <b>result</b> will carry a String object with &quot;data:&quot; URL containing base64-encoded colorized application image.
 **failed** | **function(error)** | A callback function for command failure. The <b>error</b> argument will carry the error message.
 **scope** | |A scope for calling the callbacks; set &quot;null&quot; to call the callbacks in global scope.
-
-
-
-```javascript
-
-```

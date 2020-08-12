@@ -27,7 +27,6 @@ Represents object for querying platform specific information and executing platf
 **[makeCall](MobileCRM.Platform.makeCall)** | [v8.0] Opens the platform-specific call application with specified phone number.
 **[navigateTo](MobileCRM.Platform.navigateTo)** | Execute the navigateTo function based on the latitude and longitude.
 **[openDocument](MobileCRM.Platform.openDocument)** | [v8.1] Opens specified document in associated program.
-**[openDocument](MobileCRM.Platform.openDocument)** | [v8.1] Opens specified document in associated program.
 **[openUrl](MobileCRM.Platform.openUrl)** | Open url in external browser.
 **[preventBackButton](MobileCRM.Platform.preventBackButton)** | Prevents application to close when HW back button is pressed and installs handler which is called instead.
 **[requestObject](MobileCRM.Platform.requestObject)** | Requests the managed Platform object.

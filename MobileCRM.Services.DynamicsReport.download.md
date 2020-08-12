@@ -7,9 +7,3 @@
 **success** | **function(location)** | A callback function that is called with the full path to downloaded file.
 **failed** | **function(errorMsg)** | A callback which is called in case of error.
 **scope** | **Object** | The scope for callbacks.
-
-
-
-```javascript
-
-```

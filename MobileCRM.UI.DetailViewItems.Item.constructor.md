@@ -4,9 +4,3 @@
 ---|---|---
 **name** | **String** | Defines the item name.
 **label** | **String** | Defines the item label.
-
-
-
-```javascript
-
-```

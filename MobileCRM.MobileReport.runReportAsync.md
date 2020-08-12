@@ -8,9 +8,3 @@
 **isExportOnly** | **Boolean** | If true then ReportXml is optional. The default is false.
 **isOnline** | **Boolean** | Indicates whether the report should be run against the online data or local database. The default is current application mode.
 **outputFile** | **String** | The full path to the output file. If omitted a temp file is created.
-
-
-
-```javascript
-
-```

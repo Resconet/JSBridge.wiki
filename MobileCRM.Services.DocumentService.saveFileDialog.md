@@ -6,9 +6,3 @@
 **fileData** | **String** | Base64 encoded file data.
 **callback** | **function(result)** | A callback function for asynchronous result. In case of success <b>result</b> argument will be <b>true</b> otherwise <b>false.</b>
 **scope** | **Object** | The scope for callbacks.
-
-
-
-```javascript
-
-```

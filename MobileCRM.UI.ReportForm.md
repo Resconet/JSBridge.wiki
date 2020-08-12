@@ -14,4 +14,3 @@
 **Method** | Description
 ---|---
 **[show](MobileCRM.UI.ReportForm.show)** | Shows the Dynamics CRM report form.
-**[show](MobileCRM.UI.ReportForm.show)** | Shows the Dynamics CRM report form.

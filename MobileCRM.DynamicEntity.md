@@ -19,7 +19,6 @@ Represents a CRM entity, with only a subset of properties loaded.
 ---|---
 **[constructor](MobileCRM.DynamicEntity.constructor)** | Constructs an instance of <see cref="MobileCRM.DynamicEntity">MobileCRM.DynamicEntity</see> object.
 **[save](MobileCRM.DynamicEntity.save)** | Performs the asynchronous CRM create/modify entity command.
-**[save](MobileCRM.DynamicEntity.save)** | Performs the asynchronous CRM create/modify entity command.
 **[saveAsync](MobileCRM.DynamicEntity.saveAsync)** | Performs the asynchronous CRM create/modify entity command.
 ### Functions
 

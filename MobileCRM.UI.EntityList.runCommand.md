@@ -6,9 +6,3 @@
 **parameter** | **Number** | A command parameter (e.g. the status code value for ChangeStatus command).
 **errorCallback** | **function(errorMsg)** | The errorCallback which is called asynchronously in case of error.
 **scope** | **Object** | The scope for callback.
-
-
-
-```javascript
-
-```

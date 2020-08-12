@@ -7,9 +7,3 @@
 **row** | **Number** | Optional Row y axis parameter, default is 0.
 **colSpan** | **Number** | Optional Column width x axis width , default is 1.
 **rowSpan** | **Number** | Optional Row width y axis width, default is 1.
-
-
-
-```javascript
-
-```

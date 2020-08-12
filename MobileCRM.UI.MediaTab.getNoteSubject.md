@@ -5,9 +5,3 @@
 **callback** | **function(String)** | The callback function that is called asynchronously with the media tab note subject.
 **errorCallback** | **function(errorMsg)** | The errorCallback which is called in case of error.
 **scope** | **Object** | The scope for callbacks.
-
-
-
-```javascript
-
-```
