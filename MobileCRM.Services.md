@@ -9,6 +9,7 @@ Contains non-UI classes for accessing documents...
 **[AddressBookService](MobileCRM.Services.AddressBookService)** | [v9.1] Represents a service for accessing the address book.
 **[AudioRecorder](MobileCRM.Services.AudioRecorder)** | [v10.0] Represents a service for recording an audio.
 **[ChatService](MobileCRM.Services.ChatService)** | [v9.3] Represents a service for sending instant messages to users or shared channels.
+**[CompanyInformation](MobileCRM.Services.CompanyInformation)** | Represents CompanyInformation object.
 **[DocumentService](MobileCRM.Services.DocumentService)** | [v8.1] Represents a service for acquiring the documents.
 **[DynamicsReport](MobileCRM.Services.DynamicsReport)** | [v10.0] Represents a service for downloading MS Dynamics reports.
 **[FileInfo](MobileCRM.Services.FileInfo)** | Carries the result of a DocumentService operation.

@@ -22,8 +22,6 @@ Internal object representing the application settings.
 **createCallEntity** | **Boolean** | Gets or sets whether to create the call entity after a call has been made from MobileCRM.
 **crm2011AuthUrl** | **String** | Gets or sets the discovered CRM service authentication server url.
 **crm2011AuthType** | **String** | Gets or sets the discovered CRM service authentication type.
-**crmOnlineDeviceToken** | **String** | Gets or sets the token (cookie) issued by LiveId services identifying this device.
-**crmOnlineDeviceTokenExpires** | **Date** | Gets or sets when the "CrmOnlineDeviceToken" expires (in UTC).
 **crmOrganization** | **String** | Gets or sets the CRM organization (Absolute path in org url).
 **crmWebServiceVersion** | **Number** | Gets or sets the discovered CRM service version (4 or 5).
 **crmWebServiceMinorVersion** | **Number** | Gets or sets the the discovered CRM service minor version (13 - for CRM 2011 Rollup 13 and up).
@@ -71,7 +69,7 @@ Internal object representing the application settings.
 **onlineMode** | **Number** | Gets or sets when and how the application is switched to online mode (0=Always, 1=WifiOnly, 2=Manual, 3=Never).
 **organization** | **String** | Gets or sets the organization name. Obsolete, only for compatibility.
 **organizationId** | **String** | Gets or sets the current user&#39;s organization GUID (given by the server).
-**password** | **String** | Gets or sets the synchronization service password.
+**password** | **String** | [BLOCKED] Gets or sets the synchronization service password.
 **passwordHash** | **String** | Gets or sets the password hash.
 **phoneApplication** | **String** | Gets or sets the URL scheme of application used for making calls.
 **pushId (Android,&nbsp;iOS)** | **String** | Gets or sets the push id used for push notification send to this device.

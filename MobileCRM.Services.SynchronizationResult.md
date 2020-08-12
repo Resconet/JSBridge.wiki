@@ -15,3 +15,6 @@
 **webError** | **Boolean** | Indicates whether sync failed due to a communication error (HttpException, for example).
 **connectFailed** | **Boolean** | Indicates whether sync could not start because of a connection failure.
 **wasBackgroundSync** | **Boolean** | Indicates whether the last sync was background sync or foreground sync.
+**OAuthError** | **Boolean** | Sync failed because the OAuth access token can&apos;t be acquired or refreshed.
+**syncDownloadRestartedOnBackground** | **Boolean** | New customization was downloaded. Sync is still downloading data on background.
+**warning** | **Boolean** | Sync result contains some warnings that are not critical.

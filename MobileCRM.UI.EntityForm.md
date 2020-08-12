@@ -18,13 +18,16 @@ Represents the Javascript equivalent of native entity form object.
 **isDirty** | **Boolean** | Indicates whether the form  has unsaved data.
 **relationship** | **MobileCRM.Relationship** | Defines relationship with parent entity.
 **visible** | **Boolean** | Gets whether the underlying form is visible.
+**documentView** | **MobileCRM.UI._DocumentView** | NoteForm only. Gets the view containing the note attachment.
 ### Methods
 
 **Method** | Description
 ---|---
 **[cancelValidation](MobileCRM.UI.EntityForm.cancelValidation)** | Stops the onSave validation and optionally causes an error message to be displayed.
 **[getController](MobileCRM.UI.EntityForm.getController)** | Returns the tab controller by its view name.
+**[getController](MobileCRM.UI.EntityForm.getController)** | Returns the tab controller by its view name.
 **[getDetailView](MobileCRM.UI.EntityForm.getDetailView)** | Returns the DetailView by its name.
+**[getEntityList](MobileCRM.UI.EntityForm.getEntityList)** | Returns the entity list by its view name.
 **[getMediaTab](MobileCRM.UI.EntityForm.getMediaTab)** | Gets the MediaTab object representing the media tab with given name.
 **[reactivateEntity](MobileCRM.UI.EntityForm.reactivateEntity)** | Reactivates inactive entity and reloads the form.
 **[selectTab](MobileCRM.UI.EntityForm.selectTab)** | [v8.0] Selects the form tab by its name.

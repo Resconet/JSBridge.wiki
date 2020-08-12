@@ -4,6 +4,8 @@ Contains a set of objects implementing the Javascript equivalent of the MobileCR
 
 **Object** | Description
 ---|---
+**[ChartDataSource](MobileCRM.UI.ChartDataSource)** | The data source loading routine implementation.
+**[EntityChart](MobileCRM.UI.EntityChart)** | [13.0] Represents the Javascript equivalent of native entity chart object.
 **[EntityForm](MobileCRM.UI.EntityForm)** | Represents the Javascript equivalent of native entity form object.
 **[EntityList](MobileCRM.UI.EntityList)** | [v9.2] Represents the Javascript equivalent of native entity list object.
 **[EntityListCellAction](MobileCRM.UI.EntityListCellAction)** | Enumeration class holding constants for <see cref="MobileCRM.UI.EntityListClickEvent">MobileCRM.UI.EntityListClickEvent</see>.
@@ -29,6 +31,9 @@ Contains a set of objects implementing the Javascript equivalent of the MobileCR
 **[_Controller](MobileCRM.UI._Controller)** | Represents the Javascript equivalent of the view controller object.
 **[_DetailItem](MobileCRM.UI._DetailItem)** | Represents the Javascript equivalent of detail item which is controlling the field editing.
 **[_DetailView](MobileCRM.UI._DetailView)** | Represents the Javascript equivalent of detail view with set of items responsible for fields editing.
+**[_DocumentController](MobileCRM.UI._DocumentController)** | Represents Media tab controller containing specific kind of document.
+**[_DocumentInfo](MobileCRM.UI._DocumentInfo)** | Represents information about attached document.
+**[_DocumentView](MobileCRM.UI._DocumentView)** | Represents the document view object containing the attachment document (binary field content).
 **[_EntityList](MobileCRM.UI._EntityList)** | Represents the Javascript equivalent of the entity list controller object.
 **[_ListView](MobileCRM.UI._ListView)** | Represents the Javascript equivalent of the list view (control) object.
 **[_View](MobileCRM.UI._View)** | Represents the Javascript equivalent of the view (control) object.

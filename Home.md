@@ -1,4 +1,4 @@
-**JavascriptBridge Reference**
+*JavascriptBridge Reference*
 
 The **MobileCRM** namespace encapsulates all the functionality of the Resco MobileCRM Javascript Bridge (later JSBridge)
 
@@ -34,6 +34,7 @@ The **MobileCRM** namespace encapsulates all the functionality of the Resco Mobi
 **[MobileCRM.Metadata](MobileCRM.Metadata)** | A static object with functions for accessing the entity metadata store.
 **[MobileCRM.MobileReport](MobileCRM.MobileReport)** | Provides a functionality of mobile reporting.
 **[MobileCRM.NumberFormat](MobileCRM.NumberFormat)** | [v10.2] Provides culture-specific information for formatting and parsing numeric values.
+**[MobileCRM.OAuthSettings](MobileCRM.OAuthSettings)** | [v12.4] Represents the settings what are used to authenticate using OAuth server account.
 **[MobileCRM.ObservableObject](MobileCRM.ObservableObject)** | Represents a generic object which is monitoring the changes of its properties.
 **[MobileCRM.Platform](MobileCRM.Platform)** | Represents object for querying platform specific information and executing platform integrated actions.
 **[MobileCRM.Questionnaire](MobileCRM.Questionnaire)** | Provides a functionality for questionnaires.
