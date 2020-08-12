@@ -1,7 +1,7 @@
 Links:
-*[[Home|MobileCRM]]
-*[[FetchXml|MobileCRM.FetchXml]]
-*[[UI|MobileCRM.UI]]
-*[[UI.DetailViewItems|MobileCRM.UI.DetailViewItems]]
-*[[Services|MobileCRM.Services]]
-*[[Services.Workflow|MobileCRM.Services.Workflow]]
+*[[Home]]
+*[[MobileCRM.FetchXml]]
+*[[MobileCRM.UI]]
+*[[MobileCRM.UI.DetailViewItems]]
+*[[MobileCRM.Services]]
+*[[MobileCRM.Services.Workflow]]
