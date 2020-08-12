@@ -10,16 +10,16 @@
 This example demonstrates how to control the visibility of the custom command "Scanner". It can be used for any product entity having the field "productnumber" empty. The custom command can be added onto the form via Woodford or Resco CRM.
 
 ```javascript
-		MobileCRM.UI.EntityForm.onCanExecuteCommand("custom_Scanner", function (entityForm) {
-			var entity = entityForm.entity;
-			return !entity.properties["productnumber"];
-		}, true);
+MobileCRM.UI.EntityForm.onCanExecuteCommand("custom_Scanner", function (entityForm) {
+	var entity = entityForm.entity;
+	return !entity.properties["productnumber"];
+}, true);
 ```
 This example demonstrates how to control the visibility of the command with parameter. In our case it is standard &quot;ChangeStatus&quot; command on the Lead form. Following code disables this command for specific status &quot;Disqualified - Cannot Contact&quot;.
 
 ```javascript
-		MobileCRM.UI.EntityForm.onCanExecuteCommand("ChangeStatus/5", // The value "5" is the status code for "Disqualified - Cannot Contact" status on Lead entity
-		function (entityForm) {
-			return false;
-		}, true);
+MobileCRM.UI.EntityForm.onCanExecuteCommand("ChangeStatus/5", // The value "5" is the status code for "Disqualified - Cannot Contact" status on Lead entity
+function (entityForm) {
+	return false;
+}, true);
 ```

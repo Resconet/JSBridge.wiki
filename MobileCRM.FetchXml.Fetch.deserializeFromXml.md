@@ -10,7 +10,7 @@
 This example demonstrates how to convert a fetch XML string into MobileCRM.FetchXml.Fetch object.
 
 ```javascript
-		var xml = '<fetch>\
+var xml = '<fetch>\
 		<entity name="account">\
 		<attribute name="accountid" />\
 		<attribute name="name" />\
@@ -20,12 +20,12 @@ This example demonstrates how to convert a fetch XML string into MobileCRM.Fetch
 		</filter>\
 		</entity>\
 	</fetch>';
-		MobileCRM.FetchXml.Fetch.deserializeFromXml(xml, function (fetch) {
-			/// <param name="fetch" type="MobileCRM.FetchXml.Fetch" />
-			fetch.entity.filter.startsWith("name", "B"); // Modify deserialized fetch...
-			fetch.execute("DynamicEntities", function (res) {
-				var report = res.join("\r\n");
-				MobileCRM.bridge.alert(report);
-			}, MobileCRM.bridge.alert);
-		}, MobileCRM.bridge.alert);
+MobileCRM.FetchXml.Fetch.deserializeFromXml(xml, function (fetch) {
+	/// <param name="fetch" type="MobileCRM.FetchXml.Fetch" />
+	fetch.entity.filter.startsWith("name", "B"); // Modify deserialized fetch...
+	fetch.execute("DynamicEntities", function (res) {
+		var report = res.join("\r\n");
+		MobileCRM.bridge.alert(report);
+	}, MobileCRM.bridge.alert);
+}, MobileCRM.bridge.alert);
 ```
