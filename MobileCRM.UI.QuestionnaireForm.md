@@ -39,3 +39,4 @@
 **[repeatGroup](MobileCRM.UI.QuestionnaireForm.repeatGroup)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
 **[requestObject](MobileCRM.UI.QuestionnaireForm.requestObject)** | Requests the managed QuestionnaireForm object.
 **[trySetAnswer](MobileCRM.UI.QuestionnaireForm.trySetAnswer)** | Asynchronously sets the answer value for given question.
+**[trySetImageAnswer](MobileCRM.UI.QuestionnaireForm.trySetImageAnswer)** | Asynchronously sets the answer value for given image question.
