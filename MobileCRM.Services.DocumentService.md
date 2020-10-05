@@ -7,7 +7,7 @@
 **Property** | **Type** | Description
 ---|---|---
 **maxImageSize** | **Number** | Gets or sets the maximum captured image size. If captured image size is greater, the image is resized to specified maximum size.
-**recordQuality** | **Number** | Gets or sets the record quality for audio/video recordings.
+**recordQuality** | **String** | Gets or sets the record quality for audio/video recordings [Low, Medium, High].
 **allowChooseVideo** | **Boolean** | Indicates whether the video files should be included into the image picker when selecting the photos. The default is true.
 **allowMultipleFiles** | **Boolean** | Indicates whether to allow multiple files for DocumentActions SelectPhoto and SelectFile.[Not implemented on iOS.]
 **allowCancelHandler** | **Boolean** | Indicates whether to allow handling of cancel event. Callback will pass the null argument in this case.
