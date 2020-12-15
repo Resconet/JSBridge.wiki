@@ -21,6 +21,7 @@ Encapsulates the application-related functionality.
 **[getAppImage](MobileCRM.Application.getAppImage)** | Gets the colorized application image. It is taken either from customization package or from application bundle.
 **[getDirectories](MobileCRM.Application.getDirectories)** | Asynchronously gets the list of directories from the application local data.
 **[getFiles](MobileCRM.Application.getFiles)** | Asynchronously gets the list of files from the application local data.
+**[getLastSignificantTimeChange](MobileCRM.Application.getLastSignificantTimeChange)** | [v13.3.1] Gets the last detected time change.
 **[moveFile](MobileCRM.Application.moveFile)** | Asynchronously moves the application local file to another location.
 **[readFile](MobileCRM.Application.readFile)** | Reads the file from the application local data and asynchronously gets its content.
 **[readFileAsBase64](MobileCRM.Application.readFileAsBase64)** | Reads the file from the application local data and asynchronously gets its base64-encoded content.
