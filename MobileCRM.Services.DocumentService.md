@@ -16,6 +16,8 @@
 **Method** | Description
 ---|---
 **[capturePhoto](MobileCRM.Services.DocumentService.capturePhoto)** | Asks the user to capture a photo and calls the async callback with file info.
+**[loadFrom](MobileCRM.Services.DocumentService.loadFrom)** | [13.3.4]Asks the user to choose a file and calls the async callback with file info.
+**[loadFromMultiple](MobileCRM.Services.DocumentService.loadFromMultiple)** | [13.3.4]Asks the user to choose a multiple files and calls the async callback with file info.
 **[pasteFile](MobileCRM.Services.DocumentService.pasteFile)** | Takes the file from clipboard and calls the async callback with file info.
 **[print](MobileCRM.Services.DocumentService.print)** | [v9.1] Prints the document defined by file path.
 **[recordAudio](MobileCRM.Services.DocumentService.recordAudio)** | Asks the user to record an audio note and calls the async callback with file info.
