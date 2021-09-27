@@ -12,8 +12,9 @@ This example demonstrates how to display the parent account form by pressing the
 ```javascript
 MobileCRM.UI.EntityList.onCommand("custom_OpenAccount", function (entityList) {
 	/// <param name='entityList' type='MobileCRM.UI.EntityList'>
-	var customer = entityList.selectedEntity;
-	if (customer != undefined) {
+	var selectedEntities = entityList.context.entities;
+	if (selectedEntities.length === 1) {
+		var customer = selectedEntities[0];
 		MobileCRM.UI.FormManager.showDetailDialog(customer.entityName, customer.id);
 	}
 }, true, null);

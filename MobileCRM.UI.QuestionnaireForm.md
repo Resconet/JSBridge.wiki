@@ -31,6 +31,7 @@
 **[getQuestionnaireEntity](MobileCRM.UI.QuestionnaireForm.getQuestionnaireEntity)** | Requests the Questionnaire entity.
 **[onAnswerChanged](MobileCRM.UI.QuestionnaireForm.onAnswerChanged)** | [v11.2] Binds or unbinds the handler for specific question change event on QuestionnaireForm.
 **[onChange](MobileCRM.UI.QuestionnaireForm.onChange)** | Binds or unbinds the handler for onChange event on QuestionnaireForm.
+**[onCommand](MobileCRM.UI.QuestionnaireForm.onCommand)** | Binds or unbinds the handler for QuestionnaireForm command.
 **[onDeleteGroup](MobileCRM.UI.QuestionnaireForm.onDeleteGroup)** | Binds or unbinds the handler for onDeleteGroup event on QuestionnaireForm.
 **[onPostSave](MobileCRM.UI.QuestionnaireForm.onPostSave)** | Binds or unbinds the handler for onPostSave event on QuestionnaireForm.
 **[onRepeatGroup](MobileCRM.UI.QuestionnaireForm.onRepeatGroup)** | Binds or unbinds the handler for onRepeatGroup event on QuestionnaireForm.

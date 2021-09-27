@@ -23,6 +23,7 @@ Contains a set of objects implementing the Javascript equivalent of the MobileCR
 **[ProcessController](MobileCRM.UI.ProcessController)** | [v8.2] Represents the Javascript equivalent of view process controller.
 **[QuestionnaireForm](MobileCRM.UI.QuestionnaireForm)** | [v10.3] Represents the Javascript equivalent of native questionnaire form object.
 **[ReportForm](MobileCRM.UI.ReportForm)** | [v8.1] Represents the Dynamics CRM report form object.
+**[RoutePlan](MobileCRM.UI.RoutePlan)** | [v14.2] Represents the Javascript equivalent view of RoutePlan form object.
 **[TourplanForm](MobileCRM.UI.TourplanForm)** | Represents the Javascript equivalent tourplan form object.
 **[TourplanViewMode](MobileCRM.UI.TourplanViewMode)** | Enumeration class holding constants for <see cref="MobileCRM.UI.TourplanForm">MobileCRM.UI.TourplanForm</see>.
 **[ViewController](MobileCRM.UI.ViewController)** | Represents the Javascript equivalent of view controller (map/web content).
