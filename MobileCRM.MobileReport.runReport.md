@@ -36,7 +36,7 @@ function runMobileReport(reportXML) {
 		var filePath = config.storageDirectory + "/MyCustomReport.pdf"; // Create file in storage directory.
 		MobileCRM.MobileReport.runReport(fetchXML, reportXML, "Pdf", null, false, filePath, function (res) {
 			/// in success callback, report form with data and fetch should be displayed.
-		}, MobileCRM.bride.alert);
+		}, MobileCRM.bridge.alert);
 	}, MobileCRM.bridge.alert, null);
 }
 ```

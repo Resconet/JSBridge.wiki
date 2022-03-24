@@ -12,3 +12,5 @@
 **Method** | Description
 ---|---
 **[changeProcess](MobileCRM.UI.ProcessController.changeProcess)** | [v8.2] Changes (or clears) the business process flow for the current entity.
+**[moveToNextStage](MobileCRM.UI.ProcessController.moveToNextStage)** | [15.0] Progresses to the next stage of the active process.
+**[moveToPreviousStage](MobileCRM.UI.ProcessController.moveToPreviousStage)** | [15.0] Moves to the previous stage of the active process.
