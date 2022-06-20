@@ -50,6 +50,7 @@ Represents the Javascript equivalent of native entity form object.
 **[onCommand](MobileCRM.UI.EntityForm.onCommand)** | Binds or unbinds the handler for EntityForm command.
 **[onItemChange](MobileCRM.UI.EntityForm.onItemChange)** | [v11.2] Binds or unbinds the handler for specific item change event on EntityForm.
 **[onPostSave](MobileCRM.UI.EntityForm.onPostSave)** | [v8.2] Binds or unbinds the handler for onPostSave event on EntityForm.
+**[onProcessLoaded](MobileCRM.UI.EntityForm.onProcessLoaded)** | Binds or unbinds the handler for onProcessLoaded event on EntityForm.
 **[onSave](MobileCRM.UI.EntityForm.onSave)** | Binds or unbinds the handler for onSave event on EntityForm.
 **[onSelectedViewChanged](MobileCRM.UI.EntityForm.onSelectedViewChanged)** | [v9.3] Binds or unbinds the handler for onSelectedViewChanged event on EntityForm.
 **[openSalesEntityDetail](MobileCRM.UI.EntityForm.openSalesEntityDetail)** | [v8.2] Shows an entity edit dialog.
