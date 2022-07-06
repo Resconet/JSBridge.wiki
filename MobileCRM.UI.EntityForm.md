@@ -7,11 +7,13 @@ Represents the Javascript equivalent of native entity form object.
 **Property** | **Type** | Description
 ---|---|---
 **associatedViews** | **Array** | Gets the associated views as an array of <see cref="MobileCRM.UI._EntityList">MobileCRM.UI._EntityList</see> objects.
+**bulkUpdateItems** | **Array** | A list of entity records editted on this bulk update form.
 **canEdit** | **Boolean** | Gets whether the form can be edited.
 **canClose** | **Boolean** | Determines if form can be closed, i.e. there are no unsaved data being edited.
 **context** | **Object** | Gets the specific context object for onChange and onSave handlers. The onChange context contains single property &quot;changedItem&quot; with the name of the changed detail item and the onSave context contains property &quot;errorMessage&quot; which can be used to break the save process with certain error message.
 **controllers** | **Array** | Gets the form controllers (map, web) as an array of <see cref="MobileCRM.UI._Controller">MobileCRM.UI._Controller</see> objects.
 **detailViews** | **Array** | Gets the detailView controls  as an array of <see cref="MobileCRM.UI._DetailView">MobileCRM.UI._DetailView</see> objects.
+**isBulkUpdateForm** | **Boolean** | Indicates whether the form is bulk update form.
 **entity** | **MobileCRM.DynamicEntity** | Gets or sets the entity instance the form is showing.
 **form** | **MobileCRM.UI.Form** | Gets the top level form.
 **iFrameOptions** | **Object** | Carries the custom parameters that can be specified when opening the form using <see cref="MobileCRM.UI.FormManager">MobileCRM.UI.FormManager</see>.
