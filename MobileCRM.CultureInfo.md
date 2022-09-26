@@ -9,6 +9,7 @@
 **name** | **String** | Gets the culture name in the format languageCode/region (e.g. &quot;en-US&quot;). languageCode is a lowercase two-letter code derived from ISO 639-1. regioncode is derived from ISO 3166 and usually consists of two uppercase letters.
 **displayName** | **String** | Gets the full localized culture name.
 **nativeName** | **String** | Gets the culture name, consisting of the language, the country/region, and the optional script, that the culture is set to display.
+**localization** | **String** | Gets selected localization language.
 **ISOName** | **String** | Gets the ISO 639-1 two-letter code for the language of the current CultureInfo.
 **isRightToLeft** | **Boolean** | Gets a value indicating whether the current CultureInfo object represents a writing system where text flows from right to left.
 **dateTimeFormat** | **MobileCRM.DateTimeFormat** | Gets a DateTimeFormat that defines the culturally appropriate format of displaying dates and times.
