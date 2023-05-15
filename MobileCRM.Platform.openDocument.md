@@ -1,3 +1,7 @@
+[v8.1] Opens specified document in associated program.
+
+Apple security policy doesn&amp;t allow this functionality on iOS.
+
 ## Arguments
 
 **Argument** | **Type** | Description

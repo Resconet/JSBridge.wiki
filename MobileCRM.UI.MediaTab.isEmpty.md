@@ -1,3 +1,5 @@
+[v9.0.2] Asynchronously gets the boolean value indicating whether the media tab content is empty or not.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Asynchronously gets the list of files from the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

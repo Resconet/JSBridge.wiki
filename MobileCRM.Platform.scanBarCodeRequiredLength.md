@@ -1,3 +1,7 @@
+Activates the bar-code scanning.
+
+If the current platform does not support the bar-code scanning, the <b>failed</b> handler is called with error "Unsupported".
+
 ## Arguments
 
 **Argument** | **Type** | Description

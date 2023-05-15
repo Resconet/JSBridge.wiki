@@ -1,3 +1,5 @@
+Gets the full URL of currently loaded HTML document.
+
 ## Arguments
 
 **Argument** | **Type** | Description

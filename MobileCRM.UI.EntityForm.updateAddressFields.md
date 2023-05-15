@@ -1,3 +1,5 @@
+Sets the address fields according to the current geo-location from platform-specific location service.
+
 ## Arguments
 
 **Argument** | **Type** | Description

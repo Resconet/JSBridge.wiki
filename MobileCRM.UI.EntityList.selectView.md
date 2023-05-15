@@ -1,3 +1,5 @@
+Selects specified EntityList view.
+
 ## Arguments
 
 **Argument** | **Type** | Description

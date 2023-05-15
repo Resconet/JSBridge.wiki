@@ -1,3 +1,5 @@
+[v8.2] Binds or unbinds the handler for onPostSave event on EntityForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

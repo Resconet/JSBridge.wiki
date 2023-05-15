@@ -1,3 +1,5 @@
+[v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.
+
 ## Arguments
 
 **Argument** | **Type** | Description

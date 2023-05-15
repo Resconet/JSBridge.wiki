@@ -1,3 +1,5 @@
+Invokes a static method on specified type asynchronously as a Promise.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Asynchronously creates the directory in the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

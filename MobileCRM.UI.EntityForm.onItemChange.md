@@ -1,3 +1,5 @@
+[v11.2] Binds or unbinds the handler for specific item change event on EntityForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

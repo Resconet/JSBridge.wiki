@@ -1,3 +1,7 @@
+[v10.1] Binds or unbinds the handler for onClick event on EntityList.
+
+Bound handler is called with the EntityList object as an argument. The EntityList context property contains <see cref="MobileCRM.UI.EntityListClickContext">EntityListClickContext</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Sets the visibility of the form tab defined by its name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

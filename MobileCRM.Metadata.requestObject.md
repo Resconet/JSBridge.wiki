@@ -1,3 +1,7 @@
+Requests the Metadata object containing the list of MetaEntities which are enabled for current mobile project.
+
+Method initiates an asynchronous request which either ends with calling the <b>errorCallback</b> or with calling the <b>callback</b> with Javascript version of Metadata object. See <see cref="MobileCRM.Bridge.requestObject">MobileCRM.Bridge.requestObject</see> for further details.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Execute the navigateTo function based on the latitude and longitude.
+
 ## Arguments
 
 **Argument** | **Type** | Description

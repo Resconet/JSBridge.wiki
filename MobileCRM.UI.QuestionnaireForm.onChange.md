@@ -1,3 +1,5 @@
+Binds or unbinds the handler for onChange event on QuestionnaireForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

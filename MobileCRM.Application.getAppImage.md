@@ -1,3 +1,5 @@
+Gets the colorized application image. It is taken either from customization package or from application bundle.
+
 ## Arguments
 
 **Argument** | **Type** | Description

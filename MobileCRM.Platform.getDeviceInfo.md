@@ -1,3 +1,5 @@
+Gets the device information.
+
 ## Arguments
 
 **Argument** | **Type** | Description

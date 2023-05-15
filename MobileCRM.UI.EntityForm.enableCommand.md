@@ -1,3 +1,5 @@
+Enables or disables the form command.
+
 ## Arguments
 
 **Argument** | **Type** | Description

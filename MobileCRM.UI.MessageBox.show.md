@@ -1,3 +1,5 @@
+Shows a popup window which allows the user to choose one of the actions.
+
 ## Arguments
 
 **Argument** | **Type** | Description

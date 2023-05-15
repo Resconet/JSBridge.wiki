@@ -1,3 +1,5 @@
+Generates the real name of question from repeatable group.
+
 ## Arguments
 
 **Argument** | **Type** | Description

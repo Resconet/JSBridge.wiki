@@ -1,3 +1,5 @@
+Asynchronously deletes the empty directory from the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

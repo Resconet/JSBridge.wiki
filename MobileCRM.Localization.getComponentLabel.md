@@ -1,3 +1,5 @@
+Gets the display string for the passed entity and component (view, form) id.
+
 ## Arguments
 
 **Argument** | **Type** | Description

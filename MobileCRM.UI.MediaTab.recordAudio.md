@@ -1,3 +1,5 @@
+Executes the record audio command on this media tab.
+
 
 Example demonstrate how to execute the audio record command on media tab.
 

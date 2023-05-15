@@ -1,3 +1,5 @@
+Returns the question item with given name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

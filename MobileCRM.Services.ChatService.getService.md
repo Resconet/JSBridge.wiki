@@ -1,3 +1,5 @@
+Asynchronously creates the new instance of the ChatService.
+
 ## Arguments
 
 **Argument** | **Type** | Description

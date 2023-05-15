@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.Reference">MobileCRM.Reference</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

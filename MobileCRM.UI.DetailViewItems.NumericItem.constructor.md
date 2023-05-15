@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.NumericItem">MobileCRM.UI.DetailViewItems.NumericItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

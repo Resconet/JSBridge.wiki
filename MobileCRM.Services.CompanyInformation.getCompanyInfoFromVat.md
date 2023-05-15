@@ -1,3 +1,5 @@
+Return callback with CompanyInformation object with properties name and address
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Adds an order by statement to the fetch query.
+
 ## Arguments
 
 **Argument** | **Type** | Description

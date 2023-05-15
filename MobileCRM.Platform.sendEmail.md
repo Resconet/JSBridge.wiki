@@ -1,3 +1,5 @@
+[v15.0] Opens the platform-specific e-mail message form with pre-filled data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

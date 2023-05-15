@@ -1,3 +1,5 @@
+[v10.1] Asynchronously sets the name of the note to load (and save).
+
 ## Arguments
 
 **Argument** | **Type** | Description

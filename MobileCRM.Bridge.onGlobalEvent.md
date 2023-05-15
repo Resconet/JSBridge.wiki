@@ -1,3 +1,7 @@
+[v9.0] Binds or unbinds the handler for global event.
+
+<p>This methods binds or unbinds a handler which is called when this or other iFrame raises the specified event by calling the <see cref="MobileCRM.Bridge.raiseGlobalEvent">MobileCRM.bridge.raiseGlobalEvent</see> method.</p><p>It can also bind a handler for pre-defined events EntityFormClosed, IFrameFormClosed, SyncStarted and SyncFinished.</p>
+
 ## Arguments
 
 **Argument** | **Type** | Description

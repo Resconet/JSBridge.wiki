@@ -1,3 +1,5 @@
+Reactivates inactive entity and reloads the form.
+
 ## Arguments
 
 **Argument** | **Type** | Description

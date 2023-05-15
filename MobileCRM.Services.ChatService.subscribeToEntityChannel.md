@@ -1,3 +1,7 @@
+Subscribes current user to a channel specified by related entity.
+
+Use reference to resco_chattopic entity to specify a shared channel.
+
 ## Arguments
 
 **Argument** | **Type** | Description

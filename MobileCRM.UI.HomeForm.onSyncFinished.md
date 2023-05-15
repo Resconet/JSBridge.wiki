@@ -1,3 +1,5 @@
+[v8.1] Binds the new handler to the synchronization finish event.
+
 ## Arguments
 
 **Argument** | **Type** | Description

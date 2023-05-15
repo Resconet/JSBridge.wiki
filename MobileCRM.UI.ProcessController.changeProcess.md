@@ -1,3 +1,5 @@
+[v8.2] Changes (or clears) the business process flow for the current entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

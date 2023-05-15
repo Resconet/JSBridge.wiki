@@ -1,3 +1,5 @@
+Open url in external browser.
+
 ## Arguments
 
 **Argument** | **Type** | Description

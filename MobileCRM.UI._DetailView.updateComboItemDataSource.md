@@ -1,3 +1,5 @@
+[v9.1] Changes the data source for CombobBoxitem <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.ComboBoxItem</see>.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v10.0] Asynchronously gets the list of entities that were changed on the list.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,7 @@
+[v8.0] Requests the managed HomeForm object.
+
+Method initiates an asynchronous request which either ends with calling the <b>errorCallback</b> or with calling the <b>callback</b> with Javascript version of HomeForm object. See <see cref="MobileCRM.Bridge.requestObject">MobileCRM.Bridge.requestObject</see> for further details.
+
 ## Arguments
 
 **Argument** | **Type** | Description

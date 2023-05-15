@@ -1,3 +1,5 @@
+Executes the record video command on this media tab.
+
 
 Example demonstrate how to execute the video record command on media tab.
 

@@ -1,3 +1,5 @@
+Checks whether the current user is member of the passed roles. Role can be either the Guid (aeb33d0f-89b4-e111-9c9a-00155d0b710a) or the role Name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Shows a message asynchronously and calls the callback after it is closed by user.
+
 ## Arguments
 
 **Argument** | **Type** | Description

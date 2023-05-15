@@ -1,3 +1,5 @@
+Asynchronously gets the list of values for given CRM OptionSet.
+
 ## Arguments
 
 **Argument** | **Type** | Description

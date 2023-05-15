@@ -1,3 +1,5 @@
+[v8.0.1] Asynchronously gets the media tab view object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

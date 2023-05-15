@@ -1,3 +1,5 @@
+Executes the select file command on this media tab.
+
 
 Example demonstrate how to execute the select file command on media tab.
 

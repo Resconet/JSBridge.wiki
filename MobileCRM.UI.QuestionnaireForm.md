@@ -41,3 +41,9 @@
 **[requestObject](MobileCRM.UI.QuestionnaireForm.requestObject)** | Requests the managed QuestionnaireForm object.
 **[trySetAnswer](MobileCRM.UI.QuestionnaireForm.trySetAnswer)** | Asynchronously sets the answer value for given question.
 **[trySetImageAnswer](MobileCRM.UI.QuestionnaireForm.trySetImageAnswer)** | Asynchronously sets the answer value for given image question.
+### Objects
+
+**Objects** | Description
+---|---
+**[Group](MobileCRM.UI.QuestionnaireForm.Group)** | 
+**[Question](MobileCRM.UI.QuestionnaireForm.Question)** | 

@@ -1,3 +1,5 @@
+Shows a toast window over the app window which is dismissed after a few seconds.
+
 ## Arguments
 
 **Argument** | **Type** | Description

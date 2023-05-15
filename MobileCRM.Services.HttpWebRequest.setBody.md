@@ -1,3 +1,5 @@
+[v11.0] Set content body of http web request.
+
 ## Arguments
 
 **Argument** | **Type** | Description

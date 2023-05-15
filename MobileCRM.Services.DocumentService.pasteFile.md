@@ -1,3 +1,5 @@
+Takes the file from clipboard and calls the async callback with file info.
+
 ## Arguments
 
 **Argument** | **Type** | Description

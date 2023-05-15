@@ -1,3 +1,5 @@
+Sets the calendar view (Tourplan) mode.
+
 ## Arguments
 
 **Argument** | **Type** | Description

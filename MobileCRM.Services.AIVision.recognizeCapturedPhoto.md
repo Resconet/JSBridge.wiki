@@ -1,3 +1,5 @@
+[v12.3] Recognize captured photo using AIVison service.
+
 ## Arguments
 
 **Argument** | **Type** | Description

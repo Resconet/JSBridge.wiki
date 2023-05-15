@@ -1,3 +1,5 @@
+Adds an entity link (join) to the fetch query.
+
 ## Arguments
 
 **Argument** | **Type** | Description

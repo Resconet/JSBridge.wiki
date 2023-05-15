@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.DynamicEntity">MobileCRM.DynamicEntity</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

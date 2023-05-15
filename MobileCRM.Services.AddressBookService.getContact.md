@@ -1,3 +1,5 @@
+[v9.1] Gets an address book contact by its ID.
+
 ## Arguments
 
 **Argument** | **Type** | Description

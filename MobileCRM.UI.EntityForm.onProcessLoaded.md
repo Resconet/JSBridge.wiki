@@ -1,3 +1,5 @@
+Binds or unbinds the handler for onProcessLoaded event on EntityForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

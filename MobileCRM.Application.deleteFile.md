@@ -1,3 +1,5 @@
+Asynchronously deletes the file from the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

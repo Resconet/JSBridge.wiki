@@ -1,3 +1,5 @@
+Shows a dialog which allows the user to select an entity from a configurable list of entity types.
+
 
 This example demonstrates how to choose the parent customer from Contact form. This code opens up the Account list and sets chosen Account into the parent customer field.
 

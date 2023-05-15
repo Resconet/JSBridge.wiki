@@ -1,3 +1,7 @@
+Asynchronously loads the document body for specified entity.
+
+Function sends an asynchronous request to application, where the locally stored document body (e.g. the annotation.documentbody) is encoded to base64 and pending Javascript promise is resolved. This function supports both online data and the data stored in local database/BLOB store.
+
 ## Arguments
 
 **Argument** | **Type** | Description

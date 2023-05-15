@@ -1,3 +1,5 @@
+Creates the MobileCRM.DynamicEntity object representing new entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

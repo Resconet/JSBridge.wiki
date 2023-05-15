@@ -1,3 +1,5 @@
+Shows a new iFrame form in modal window.
+
 ## Arguments
 
 **Argument** | **Type** | Description

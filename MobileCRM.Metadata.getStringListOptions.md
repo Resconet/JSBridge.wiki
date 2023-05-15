@@ -1,3 +1,5 @@
+Gets the list of options for the string list property.
+
 ## Arguments
 
 **Argument** | **Type** | Description

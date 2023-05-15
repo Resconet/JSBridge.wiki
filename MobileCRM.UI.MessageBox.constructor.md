@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.MessageBox">MobileCRM.UI.MessageBox</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

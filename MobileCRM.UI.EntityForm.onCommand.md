@@ -1,3 +1,5 @@
+Binds or unbinds the handler for EntityForm command.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Suspends current &quot;onSave&quot; validation and allows performing another asynchronous tasks to determine the validation result
+
 
 This example demonstrates how to perform the asynchronous validation in "onSave" handler. This code suspends the validation and fetches the list of associated contacts. Then it resumes the validation and shows an error if no Contact is associated with currently edited Account.
 

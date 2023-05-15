@@ -1,3 +1,5 @@
+[15.0] Progresses to the next stage of the active process.
+
 ## Arguments
 
 **Argument** | **Type** | Description

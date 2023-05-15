@@ -1,3 +1,5 @@
+Invokes a method on exposed managed object asynchronously as a Promise.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v10.1] Asynchronously gets the subject text of the note loaded on the media tab.
+
 ## Arguments
 
 **Argument** | **Type** | Description

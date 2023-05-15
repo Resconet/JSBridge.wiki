@@ -1,3 +1,7 @@
+Creates a note (annotation) entity with the file attachment related to specified post.
+
+The file path can be either a relative path to application data or a full path to a file being attached.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v9.1] Gets an instance of AddressBookService object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

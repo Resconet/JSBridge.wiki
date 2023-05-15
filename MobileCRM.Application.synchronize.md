@@ -1,3 +1,5 @@
+Starts background/foreground sync if not synchronized or the last sync was before desired limit.
+
 ## Arguments
 
 **Argument** | **Type** | Description

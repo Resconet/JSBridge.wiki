@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.CheckBoxItem">MobileCRM.UI.DetailViewItems.CheckBoxItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

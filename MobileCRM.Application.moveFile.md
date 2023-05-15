@@ -1,3 +1,5 @@
+Asynchronously moves the application local file to another location.
+
 ## Arguments
 
 **Argument** | **Type** | Description

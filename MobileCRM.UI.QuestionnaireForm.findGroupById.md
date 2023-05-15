@@ -1,3 +1,5 @@
+Returns the question group with given id.
+
 ## Arguments
 
 **Argument** | **Type** | Description

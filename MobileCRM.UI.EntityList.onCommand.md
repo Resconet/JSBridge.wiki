@@ -1,3 +1,7 @@
+Binds or unbinds the handler for EntityList command.
+
+Bound handler is called with the EntityList object as an argument. The EntityList context object contains the &quot;cmdParam&quot; property and &quot;entities&quot; property with the list of currently selected entities.
+
 ## Arguments
 
 **Argument** | **Type** | Description

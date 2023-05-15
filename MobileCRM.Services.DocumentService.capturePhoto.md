@@ -1,3 +1,5 @@
+Asks the user to capture a photo and calls the async callback with file info.
+
 ## Arguments
 
 **Argument** | **Type** | Description

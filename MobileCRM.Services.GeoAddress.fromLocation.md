@@ -1,3 +1,5 @@
+Translates the geo position represented by latitude and longitude values into the GeoAddress object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

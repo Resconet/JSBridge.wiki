@@ -1,3 +1,5 @@
+[v9.1] Executes the mobile reporting request which produces the mobile report document of given format.
+
 ## Arguments
 
 **Argument** | **Type** | Description

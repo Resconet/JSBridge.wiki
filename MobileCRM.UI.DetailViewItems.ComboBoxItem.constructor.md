@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.ComboBoxItem">MobileCRM.UI.DetailViewItems.ComboBoxItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

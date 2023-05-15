@@ -1,3 +1,5 @@
+Shows a dialog which allows the user to select a list of entities from a configurable list of entity types.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v11.2] Sets the application colors.
+
 ## Arguments
 
 **Argument** | **Type** | Description

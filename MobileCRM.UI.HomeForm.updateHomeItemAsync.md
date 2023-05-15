@@ -1,3 +1,5 @@
+[v10.2] Updates specified HomeItem in specific group.
+
 ## Arguments
 
 **Argument** | **Type** | Description

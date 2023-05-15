@@ -1,3 +1,5 @@
+[v11.2] Gets network information.
+
 ## Arguments
 
 **Argument** | **Type** | Description

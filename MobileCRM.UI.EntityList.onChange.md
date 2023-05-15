@@ -1,3 +1,7 @@
+[v10.0] Binds or unbinds the handler for onChange event on EntityList.
+
+Bound handler is called with the EntityList object as an argument. The EntityList context object contains &quot;entities&quot; property with the list of currently changed entities (typically just one entity) and property &quot;propertyName&quot; with the field name that was changed.
+
 ## Arguments
 
 **Argument** | **Type** | Description

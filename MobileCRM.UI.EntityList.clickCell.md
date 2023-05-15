@@ -1,3 +1,5 @@
+Opens an entity form for lookup content record. Performs appropriate action for cells bound to the phone/email/web formatted fields.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Gets whether the passed entity has child entities.
+
 ## Arguments
 
 **Argument** | **Type** | Description

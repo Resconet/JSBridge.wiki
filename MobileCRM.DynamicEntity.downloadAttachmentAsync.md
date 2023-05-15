@@ -1,3 +1,7 @@
+[v9.1] Initiates the attachment download for specified entity.
+
+Function sends an asynchronous request to application, which downloads the document body (e.g. the annotation) from server and resolves pending Javascript promise.
+
 ## Arguments
 
 **Argument** | **Type** | Description

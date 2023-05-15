@@ -1,3 +1,5 @@
+Shows a popup window allowing user to choose one of actions.
+
 
 This example demonstrates how to create and display the message box with buttons "YES" and "No".
 

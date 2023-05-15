@@ -1,3 +1,5 @@
+Selects the associated entity list view by its name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

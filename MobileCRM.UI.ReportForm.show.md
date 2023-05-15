@@ -1,3 +1,5 @@
+Shows the Dynamics CRM report form.
+
 ## Arguments
 
 **Argument** | **Type** | Description

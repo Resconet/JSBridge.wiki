@@ -1,3 +1,5 @@
+Translates the civic address represented by GeoAddress object into GPS position.
+
 ## Arguments
 
 **Argument** | **Type** | Description

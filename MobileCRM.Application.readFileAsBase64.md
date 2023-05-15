@@ -1,3 +1,5 @@
+Reads the file from the application local data and asynchronously gets its base64-encoded content.
+
 ## Arguments
 
 **Argument** | **Type** | Description

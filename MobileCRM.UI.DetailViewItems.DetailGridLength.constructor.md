@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.DetailGridLength">MobileCRM.UI.DetailViewItems.DetailGridLength</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,7 @@
+Asynchronously gets currently loaded localization language.
+
+The default language is &quot;en-US&quot;.
+
 ## Arguments
 
 **Argument** | **Type** | Description

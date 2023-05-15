@@ -1,3 +1,5 @@
+Generates the real name of repeatable question group.
+
 ## Arguments
 
 **Argument** | **Type** | Description

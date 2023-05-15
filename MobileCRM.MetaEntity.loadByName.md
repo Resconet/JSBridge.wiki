@@ -1,3 +1,7 @@
+Gets the MetaEntity by its name.
+
+If you only need to know the attributes of a single entity, use this method to prevent requesting all Metadata information.
+
 ## Arguments
 
 **Argument** | **Type** | Description

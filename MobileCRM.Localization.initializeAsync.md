@@ -1,3 +1,7 @@
+[v10.0] Initializes the Localization object.
+
+<p>Method loads the string table asynchronously and resolves pending promise with initialized Localization object.</p><p>All other functions will return the default or empty string before the initialization finishes.</p>
+
 ## Arguments
 
 **Argument** | **Type** | Description

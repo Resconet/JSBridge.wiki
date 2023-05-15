@@ -1,3 +1,5 @@
+Defines a fetch XML filter for entity records.
+
 ## Arguments
 
 **Argument** | **Type** | Description

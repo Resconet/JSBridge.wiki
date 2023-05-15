@@ -1,3 +1,5 @@
+Downloads the MS Dynamics report into a file.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Shows a new entity dialog.
+
 ## Arguments
 
 **Argument** | **Type** | Description

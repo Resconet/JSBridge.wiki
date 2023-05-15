@@ -1,3 +1,5 @@
+Binds or unbinds the handler for onSave event on EntityForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Asks the user to choose a file and calls the async callback with file info.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.Relationship">MobileCRM.Relationship</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

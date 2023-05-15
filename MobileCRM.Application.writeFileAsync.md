@@ -1,3 +1,5 @@
+[v15.3] Asynchronously writes data into the file from the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

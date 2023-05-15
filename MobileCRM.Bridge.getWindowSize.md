@@ -1,3 +1,5 @@
+[v8.0] Returns the size of the window in logical pixels without any scaling and viewport calculations..
+
 ## Arguments
 
 **Argument** | **Type** | Description

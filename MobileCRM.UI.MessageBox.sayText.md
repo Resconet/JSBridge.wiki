@@ -1,3 +1,5 @@
+Shows a simple popup window with a multi-line text.
+
 ## Arguments
 
 **Argument** | **Type** | Description

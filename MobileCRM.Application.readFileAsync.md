@@ -1,3 +1,5 @@
+[v15.3] Reads the file from the application local data and asynchronously gets its content.
+
 ## Arguments
 
 **Argument** | **Type** | Description

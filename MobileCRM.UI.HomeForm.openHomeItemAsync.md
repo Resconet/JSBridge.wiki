@@ -1,3 +1,5 @@
+[v8.0] Opens the specified HomeItem.
+
 ## Arguments
 
 **Argument** | **Type** | Description

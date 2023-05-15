@@ -1,3 +1,5 @@
+[v8.0] Close all opened forms.
+
 ## Arguments
 
 **Argument** | **Type** | Description

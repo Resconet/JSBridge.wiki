@@ -1,3 +1,5 @@
+[v8.0] Appends a message into the JSBridge log.
+
 ## Arguments
 
 **Argument** | **Type** | Description

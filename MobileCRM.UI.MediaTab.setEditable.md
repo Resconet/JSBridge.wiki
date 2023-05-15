@@ -1,3 +1,5 @@
+[v11.1] Marks the MediaTab as editable.
+
 ## Arguments
 
 **Argument** | **Type** | Description

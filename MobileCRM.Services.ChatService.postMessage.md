@@ -1,3 +1,7 @@
+Submits a new post into the channel defines by related entity reference.
+
+Use reference to resco_chattopic entity to specify a shared channel or reference to a peer user to specify the private channel.
+
 ## Arguments
 
 **Argument** | **Type** | Description

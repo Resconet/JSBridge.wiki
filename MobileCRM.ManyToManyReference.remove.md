@@ -1,3 +1,7 @@
+Removes an existing N-N relationship between the two passed entities.
+
+Relationship is removed either from local database or using the online request. It depends on current application mode.
+
 ## Arguments
 
 **Argument** | **Type** | Description

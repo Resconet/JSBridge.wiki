@@ -1,3 +1,7 @@
+[v11.3] Binds or unbinds the handler for creating new appointment after long-pressing on calendar.
+
+Bound handler is called with the TourplanForm object as an argument. The context object contains &quot;start&quot;, &quot;end&quot;, &quot;entityName&quot; properties and optionally &quot;subject&quot; property.
+
 ## Arguments
 
 **Argument** | **Type** | Description

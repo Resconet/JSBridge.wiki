@@ -1,3 +1,5 @@
+Checks whether the file with given path exists in application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

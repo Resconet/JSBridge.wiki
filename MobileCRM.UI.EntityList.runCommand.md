@@ -1,3 +1,5 @@
+Executes the list/button command attached to this entity list.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v11.2.3] Asks the user to choose multiple photos and calls the async callback with linked list of file infos (see <see cref="MobileCRM.Services.FileInfo">FileInfo.nextInfo</see>).
+
 ## Arguments
 
 **Argument** | **Type** | Description

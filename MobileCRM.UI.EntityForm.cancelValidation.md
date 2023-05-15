@@ -1,3 +1,5 @@
+Stops the onSave validation and optionally causes an error message to be displayed.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Adds a condition that the passed column starts with the passed string.
+
 ## Arguments
 
 **Argument** | **Type** | Description

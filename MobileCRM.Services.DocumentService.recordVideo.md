@@ -1,3 +1,5 @@
+Asks the user to record an video and calls the async callback with file info.
+
 ## Arguments
 
 **Argument** | **Type** | Description

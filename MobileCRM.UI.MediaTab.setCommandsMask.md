@@ -1,3 +1,5 @@
+[v11.1] Sets the mask of allowed document actions.
+
 ## Arguments
 
 **Argument** | **Type** | Description

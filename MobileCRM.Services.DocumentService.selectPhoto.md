@@ -1,3 +1,5 @@
+Asks the user to choose a media (image, video, depending on the value of allowChooseVideo property) and calls the async callback with file info.
+
 ## Arguments
 
 **Argument** | **Type** | Description

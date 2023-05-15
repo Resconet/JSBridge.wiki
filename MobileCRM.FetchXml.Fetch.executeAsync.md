@@ -1,3 +1,5 @@
+Performs the asynchronous CRM Fetch request.
+
 ## Arguments
 
 **Argument** | **Type** | Description

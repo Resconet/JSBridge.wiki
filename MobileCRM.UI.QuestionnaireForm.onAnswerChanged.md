@@ -1,3 +1,5 @@
+[v11.2] Binds or unbinds the handler for specific question change event on QuestionnaireForm.
+
 ## Arguments
 
 **Argument** | **Type** | Description

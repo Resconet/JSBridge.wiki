@@ -1,3 +1,5 @@
+[v8.0] Removes all items from this detailed view.
+
 ## Arguments
 
 **Argument** | **Type** | Description

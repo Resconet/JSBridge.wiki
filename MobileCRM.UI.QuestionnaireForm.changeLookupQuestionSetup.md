@@ -1,3 +1,5 @@
+Sets the views and filters for specified lookup question.
+
 ## Arguments
 
 **Argument** | **Type** | Description

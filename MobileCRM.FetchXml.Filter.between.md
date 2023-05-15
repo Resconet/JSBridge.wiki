@@ -1,3 +1,5 @@
+Adds a condition that the passed attribute is between the passed bounds.
+
 ## Arguments
 
 **Argument** | **Type** | Description

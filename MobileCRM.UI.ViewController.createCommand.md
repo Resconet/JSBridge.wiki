@@ -1,3 +1,5 @@
+Overrides the form's primary/secondary command button.
+
 ## Arguments
 
 **Argument** | **Type** | Description

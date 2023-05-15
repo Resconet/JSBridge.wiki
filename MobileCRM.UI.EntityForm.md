@@ -62,3 +62,8 @@ Represents the Javascript equivalent of native entity form object.
 **[saveAndClose](MobileCRM.UI.EntityForm.saveAndClose)** | Saves edited entity and closes the form.
 **[selectTabEx](MobileCRM.UI.EntityForm.selectTabEx)** | [v8.0] Selects the form tab by its name.
 **[showPleaseWait](MobileCRM.UI.EntityForm.showPleaseWait)** | Shows a please wait message, disabling the form except for the close command.
+### Objects
+
+**Objects** | Description
+---|---
+**[DetailCollection](MobileCRM.UI.EntityForm.DetailCollection)** | Provides functions accessing the collection of the sales entity details (e.g. Order details)

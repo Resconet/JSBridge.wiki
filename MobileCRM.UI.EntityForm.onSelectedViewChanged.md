@@ -1,3 +1,7 @@
+[v9.3] Binds or unbinds the handler for onSelectedViewChanged event on EntityForm.
+
+Bound handler is called with the EntityForm object as an argument. The EntityForm context object contains &quot;selectedView&quot; property with the name of currently selected view.
+
 ## Arguments
 
 **Argument** | **Type** | Description

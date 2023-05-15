@@ -1,3 +1,5 @@
+Adds an entity attribute to the fetch query.
+
 ## Arguments
 
 **Argument** | **Type** | Description

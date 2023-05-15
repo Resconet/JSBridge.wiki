@@ -1,3 +1,5 @@
+[v10.0] Stops recording audio from microphone
+
 ## Arguments
 
 **Argument** | **Type** | Description

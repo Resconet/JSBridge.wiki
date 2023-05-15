@@ -1,3 +1,5 @@
+Asynchronously loads the CRM reference.
+
 ## Arguments
 
 **Argument** | **Type** | Description

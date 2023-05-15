@@ -1,3 +1,5 @@
+Asynchronously writes the base64-encoded data into the application local storage file.
+
 ## Arguments
 
 **Argument** | **Type** | Description

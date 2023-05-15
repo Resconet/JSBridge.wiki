@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.DateTimeItem">MobileCRM.UI.DetailViewItems.DateTimeItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v10.0] Returns recorded audio from microphone as base64 string
+
 ## Arguments
 
 **Argument** | **Type** | Description

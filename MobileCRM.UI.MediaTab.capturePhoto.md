@@ -1,3 +1,5 @@
+Captures photo on this media tab.
+
 
 This example demonstrates how to initiate photo capture on the media tab.
 

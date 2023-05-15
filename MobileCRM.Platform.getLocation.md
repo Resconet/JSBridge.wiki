@@ -1,3 +1,7 @@
+Gets current geo-location from platform-specific location service.
+
+If the current platform does not support the location service, the <b>failed</b> handler is called with error "Unsupported".
+
 ## Arguments
 
 **Argument** | **Type** | Description

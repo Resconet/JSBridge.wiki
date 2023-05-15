@@ -1,3 +1,5 @@
+[v10.2] Asynchronously gets the CultureInfo object for specified language/country.
+
 ## Arguments
 
 **Argument** | **Type** | Description

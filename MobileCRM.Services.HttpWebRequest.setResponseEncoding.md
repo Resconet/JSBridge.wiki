@@ -1,3 +1,5 @@
+[v11.0] Set encoding for content type of http web response.
+
 ## Arguments
 
 **Argument** | **Type** | Description

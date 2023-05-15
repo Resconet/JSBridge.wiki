@@ -1,3 +1,5 @@
+[v10.1] Changes the <see cref="MobileCRM.UI.DetailViewItems.ComboBoxItem">ComboBoxItem</see> views and/or filters.
+
 ## Arguments
 
 **Argument** | **Type** | Description

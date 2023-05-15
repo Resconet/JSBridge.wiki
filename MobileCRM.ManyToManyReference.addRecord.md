@@ -1,3 +1,5 @@
+Adds or removes an N-N relationship record between the two passed entities.
+
 ## Arguments
 
 **Argument** | **Type** | Description

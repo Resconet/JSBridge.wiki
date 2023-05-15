@@ -1,3 +1,7 @@
+[v9.1] Sends a list of files (full paths or IReferences to blobs) as email attachments.
+
+This method either open the CRM Email form or the native mail client (depending on application settings).
+
 ## Arguments
 
 **Argument** | **Type** | Description

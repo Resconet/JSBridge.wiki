@@ -1,3 +1,7 @@
+[v10.0] Binds or unbinds the handler for onSave event on EntityList.
+
+Bound handler is called with the EntityList object as an argument. The EntityList context object contains &quot;entities&quot; property with the list of all changed entities and property &quot;errorMessage&quot; that can be used to cancel save with an error.
+
 ## Arguments
 
 **Argument** | **Type** | Description

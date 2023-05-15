@@ -1,3 +1,5 @@
+Gets the permission depth.
+
 ## Arguments
 
 **Argument** | **Type** | Description

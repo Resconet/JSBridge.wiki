@@ -1,3 +1,5 @@
+[v8.0] Gets the media tab document in form of base64 string.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v12.3] Select photo and recognize it with AIVison service.
+
 ## Arguments
 
 **Argument** | **Type** | Description

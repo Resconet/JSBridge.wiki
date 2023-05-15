@@ -1,3 +1,5 @@
+[v9.1] Asynchronously unpacks the document body (assumes it's a zip file) for specified entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

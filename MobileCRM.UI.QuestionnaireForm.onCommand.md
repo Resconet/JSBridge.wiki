@@ -1,3 +1,5 @@
+Binds or unbinds the handler for QuestionnaireForm command.
+
 ## Arguments
 
 **Argument** | **Type** | Description

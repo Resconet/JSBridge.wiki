@@ -1,3 +1,5 @@
+Shows a dialog which allows the user to select a list of entities from a configurable list of entity types.
+
 
 This example demonstrates how to select products from multi-lookup form. It opens the multi-lookup form with products matching specified filter fetch.
 

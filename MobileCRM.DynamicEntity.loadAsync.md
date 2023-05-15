@@ -1,3 +1,5 @@
+Asynchronously loads the CRM entity properties.
+
 ## Arguments
 
 **Argument** | **Type** | Description

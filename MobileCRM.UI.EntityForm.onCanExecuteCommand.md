@@ -1,3 +1,5 @@
+Binds or unbinds the handler called when the EntityForm needs to find out whether the command can be executed (is enabled).
+
 ## Arguments
 
 **Argument** | **Type** | Description

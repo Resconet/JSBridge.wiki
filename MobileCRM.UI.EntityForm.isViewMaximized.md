@@ -1,3 +1,5 @@
+[v8.1] Inspects whether the passed view is maximized or restored.
+
 ## Arguments
 
 **Argument** | **Type** | Description

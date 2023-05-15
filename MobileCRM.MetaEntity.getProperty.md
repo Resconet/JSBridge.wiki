@@ -1,3 +1,5 @@
+Gets the MetaProperty object describing the CRM attribute (field) properties.
+
 ## Arguments
 
 **Argument** | **Type** | Description

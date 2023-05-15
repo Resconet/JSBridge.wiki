@@ -1,3 +1,7 @@
+[v10.0]Asynchronously saves the document body for specified entity.
+
+Function sends an asynchronous request to application, where the locally stored document body (e.g. the annotation.documentbody) is saved.
+
 ## Arguments
 
 **Argument** | **Type** | Description

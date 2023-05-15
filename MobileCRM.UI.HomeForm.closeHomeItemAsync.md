@@ -1,3 +1,5 @@
+[v8.0] Close the specified HomeItem.
+
 ## Arguments
 
 **Argument** | **Type** | Description

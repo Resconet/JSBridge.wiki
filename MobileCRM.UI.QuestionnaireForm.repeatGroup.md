@@ -1,3 +1,5 @@
+Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
+
 ## Arguments
 
 **Argument** | **Type** | Description

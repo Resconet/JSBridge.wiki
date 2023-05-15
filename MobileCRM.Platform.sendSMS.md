@@ -1,3 +1,5 @@
+[v11.2.3] Opens the platform-specific sms application with specified phone number and pre-fill text.
+
 ## Arguments
 
 **Argument** | **Type** | Description

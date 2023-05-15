@@ -1,3 +1,5 @@
+Adds a condition that the passed column value contains the passed string.
+
 ## Arguments
 
 **Argument** | **Type** | Description

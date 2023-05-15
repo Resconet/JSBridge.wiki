@@ -1,3 +1,5 @@
+Invokes callback passing this instance of ObservableObject as argument.
+
 ## Arguments
 
 **Argument** | **Type** | Description

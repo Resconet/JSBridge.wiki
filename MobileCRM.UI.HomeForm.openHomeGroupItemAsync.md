@@ -1,3 +1,5 @@
+[v10.1.1] Opens the specified HomeItem in specific group.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Checks whether the directory with given path exists in the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

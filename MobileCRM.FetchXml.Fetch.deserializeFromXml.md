@@ -1,3 +1,5 @@
+Deserializes the Fetch object from XML.
+
 ## Arguments
 
 **Argument** | **Type** | Description

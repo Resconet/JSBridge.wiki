@@ -1,6 +1,2 @@
+Prints the document.
 
-
-
-```javascript
-
-```

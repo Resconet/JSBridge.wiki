@@ -1,3 +1,7 @@
+[v10.2] Initializes the CultureInfo object.
+
+<p>Method loads the current culture information asynchronously and calls either the <b>errorCallback</b> with error message or the <b>callback</b> with initialized CultureInfo object.</p><p>All other functions will return the default or empty string before the initialization finishes.</p>
+
 ## Arguments
 
 **Argument** | **Type** | Description

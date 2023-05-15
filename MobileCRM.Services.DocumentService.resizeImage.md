@@ -1,3 +1,5 @@
+[v11.1] Resize image defined by file path.
+
 ## Arguments
 
 **Argument** | **Type** | Description

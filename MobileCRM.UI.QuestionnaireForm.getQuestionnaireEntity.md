@@ -1,3 +1,5 @@
+Requests the Questionnaire entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Asynchronously deletes the CRM entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

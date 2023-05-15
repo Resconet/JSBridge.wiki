@@ -1,3 +1,5 @@
+[v8.0] Performs the offline CRM Fetch request regardless of the app online/offline mode.
+
 ## Arguments
 
 **Argument** | **Type** | Description

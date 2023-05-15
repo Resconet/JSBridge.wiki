@@ -1,3 +1,5 @@
+[since 13.1] Add detail item to desired position in to grid.
+
 ## Arguments
 
 **Argument** | **Type** | Description

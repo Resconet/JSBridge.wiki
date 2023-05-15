@@ -1,3 +1,7 @@
+Creates a new N-N relationship between the two passed entities.
+
+New relationship is created either in local database or using the online request. It depends on current application mode.
+
 ## Arguments
 
 **Argument** | **Type** | Description

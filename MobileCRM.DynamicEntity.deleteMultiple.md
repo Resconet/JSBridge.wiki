@@ -1,3 +1,5 @@
+Saves an entity instance to storage.Where the entity is stored is determined by how it was loaded: online / offline.
+
 ## Arguments
 
 **Argument** | **Type** | Description

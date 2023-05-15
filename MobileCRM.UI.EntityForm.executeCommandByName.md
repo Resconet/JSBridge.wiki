@@ -1,3 +1,5 @@
+[v8.1] Execute the command with the passed name. The command must exist and must be enabled.
+
 ## Arguments
 
 **Argument** | **Type** | Description

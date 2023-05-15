@@ -1,3 +1,5 @@
+Appends an entity view to the list of allowed views.
+
 ## Arguments
 
 **Argument** | **Type** | Description

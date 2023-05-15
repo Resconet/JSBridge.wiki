@@ -1,3 +1,5 @@
+Shows a new iFrame form.
+
 ## Arguments
 
 **Argument** | **Type** | Description

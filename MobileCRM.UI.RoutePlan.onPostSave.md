@@ -1,3 +1,7 @@
+Binds or unbinds the handler for further actions on saved route.
+
+<p>Bound handler is called with the RoutePlan object as an argument.</p><p>Use <see cref="MobileCRM.UI.RoutePlan.suspendPostSave">suspendPostSave</see> method to suspend the post-save process if an asynchronous operation is required.</p>
+
 ## Arguments
 
 **Argument** | **Type** | Description

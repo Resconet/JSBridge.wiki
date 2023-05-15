@@ -1,3 +1,5 @@
+Gets the display string for the passed id.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v9.2] Starts editing the detail item and sets the focus on it.
+
 ## Arguments
 
 **Argument** | **Type** | Description

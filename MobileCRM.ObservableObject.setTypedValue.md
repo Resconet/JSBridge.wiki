@@ -1,3 +1,5 @@
+[v8.0] Sets the explicitly typed value for specified property.
+
 ## Arguments
 
 **Argument** | **Type** | Description

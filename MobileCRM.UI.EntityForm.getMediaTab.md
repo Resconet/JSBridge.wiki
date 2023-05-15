@@ -1,3 +1,5 @@
+Gets the MediaTab object representing the media tab with given name.
+
 
 This example demonstrates how to work with media tab if media tab exist on form.
 

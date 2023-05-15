@@ -1,3 +1,5 @@
+Gets the customized color by its name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

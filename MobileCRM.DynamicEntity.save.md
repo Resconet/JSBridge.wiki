@@ -1,3 +1,5 @@
+Performs the asynchronous CRM create/modify entity command.
+
 ## Arguments
 
 **Argument** | **Type** | Description

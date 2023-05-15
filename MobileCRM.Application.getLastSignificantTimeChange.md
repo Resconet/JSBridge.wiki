@@ -1,3 +1,5 @@
+[v13.3.1] Gets the last detected time change.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v11.0] Allow to send http web request against an HTTP server.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Gets the plural version of the display string for the passed id.
+
 ## Arguments
 
 **Argument** | **Type** | Description

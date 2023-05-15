@@ -1,3 +1,5 @@
+Asynchronously sets the focus on given question.
+
 ## Arguments
 
 **Argument** | **Type** | Description

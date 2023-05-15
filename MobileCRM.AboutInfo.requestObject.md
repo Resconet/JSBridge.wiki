@@ -1,3 +1,5 @@
+[v8.2] Asynchronously gets the AboutInfo object with branding information.
+
 ## Arguments
 
 **Argument** | **Type** | Description

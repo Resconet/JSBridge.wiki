@@ -1,3 +1,5 @@
+[v10.0] Returns absolute path to the file containing the record
+
 ## Arguments
 
 **Argument** | **Type** | Description

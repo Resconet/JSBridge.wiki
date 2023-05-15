@@ -1,3 +1,5 @@
+Returns the tab controller by its view name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

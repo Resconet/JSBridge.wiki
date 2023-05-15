@@ -1,3 +1,5 @@
+[v10.1] (Re)loads the tab of the passed name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

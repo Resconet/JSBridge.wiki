@@ -1,3 +1,7 @@
+Binds or unbinds the handler called after route is reloaded.
+
+Bound handler is called with the RoutePlan object as an argument on start or when day or filter field is changed.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Saves edited entity and closes the form.
+
 
 This example demonstrate how to call save and close command while you are on form
 

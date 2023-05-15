@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.DurationItem">MobileCRM.UI.DetailViewItems.DurationItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Clears the content of this media tab.
+
 
 This example demonstrates how to clear the media tab content.
 

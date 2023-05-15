@@ -1,3 +1,5 @@
+Returns the entity list by its view name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

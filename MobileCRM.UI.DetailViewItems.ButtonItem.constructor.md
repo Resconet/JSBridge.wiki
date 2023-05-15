@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.ButtonItem">MobileCRM.UI.DetailViewItems.ButtonItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

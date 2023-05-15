@@ -1,3 +1,5 @@
+[v8.0] Opens the platform-specific call application with specified phone number.
+
 ## Arguments
 
 **Argument** | **Type** | Description

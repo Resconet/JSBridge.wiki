@@ -1,3 +1,5 @@
+Asynchronously sets the answer value for given image question.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.FetchXml.Fetch">MobileCRM.FetchXml.Fetch</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

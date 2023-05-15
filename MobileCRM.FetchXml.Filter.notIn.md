@@ -1,3 +1,5 @@
+Adds a attribute inclusion condition to the filter.
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -1,3 +1,5 @@
+[v9.0.2] Asynchronously writes the text into the file from the application local data.
+
 ## Arguments
 
 **Argument** | **Type** | Description

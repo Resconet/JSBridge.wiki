@@ -1,3 +1,5 @@
+[v8.0] Installs the handler which has to be called when user clicks on the link item.
+
 ## Arguments
 
 **Argument** | **Type** | Description

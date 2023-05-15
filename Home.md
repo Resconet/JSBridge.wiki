@@ -21,6 +21,7 @@ The **MobileCRM** namespace encapsulates all the functionality of the Resco Mobi
 **Object** | Descripton
 ---|---
 **[MobileCRM.AboutInfo](MobileCRM.AboutInfo)** | [v8.2] Represents the branding information.
+**[MobileCRM.ActivityParty](MobileCRM.ActivityParty)** | Person or group associated with an activity. An activity can have multiple activity parties.
 **[MobileCRM.Application](MobileCRM.Application)** | Encapsulates the application-related functionality.
 **[MobileCRM.Bridge](MobileCRM.Bridge)** | Provides the management of the Javascript/native code cross-calls. Its only instance <see cref="MobileCRMbridge">MobileCRM.bridge</see> is created immediately after the &quot;JSBridge.js&quot; script is loaded.
 **[MobileCRM.Configuration](MobileCRM.Configuration)** | Provides an access to the application configuration.

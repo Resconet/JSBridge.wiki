@@ -1,3 +1,5 @@
+Sets the current date in calendar view (Tourplan).
+
 ## Arguments
 
 **Argument** | **Type** | Description

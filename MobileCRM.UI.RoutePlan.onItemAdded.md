@@ -1,3 +1,7 @@
+Binds or unbinds the handler for &quot;Item Added&quot; event.
+
+<p>Bound handler is called with the RoutePlan object as an argument.</p><p>The RoutePlan context object contains property &quot;entity&quot; carrying DynamicEntity object of the new visit record.</p>
+
 ## Arguments
 
 **Argument** | **Type** | Description

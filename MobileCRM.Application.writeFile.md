@@ -1,3 +1,7 @@
+Asynchronously writes the text into the file from the application local data.
+
+File content is encoded using UTF-8 encoding.
+
 ## Arguments
 
 **Argument** | **Type** | Description

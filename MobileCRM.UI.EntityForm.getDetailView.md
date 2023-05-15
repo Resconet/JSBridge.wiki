@@ -1,3 +1,5 @@
+Returns the DetailView by its name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

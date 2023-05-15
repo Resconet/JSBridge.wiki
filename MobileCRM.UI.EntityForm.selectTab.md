@@ -1,3 +1,5 @@
+[v8.0] Selects the form tab by its name.
+
 ## Arguments
 
 **Argument** | **Type** | Description

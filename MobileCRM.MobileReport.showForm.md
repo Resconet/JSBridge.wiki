@@ -1,3 +1,7 @@
+[v10.1] Shows new MobileReport form. Source for the report can be defined either as list of <see cref="MobileCRM.Reference">MobileCRM.Reference</see> objects or as FetchXML query.
+
+If both types of source are passed, user can select which one to use.
+
 ## Arguments
 
 **Argument** | **Type** | Description

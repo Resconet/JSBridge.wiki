@@ -1,3 +1,5 @@
+Creates a new observable property for this object
+
 ## Arguments
 
 **Argument** | **Type** | Description

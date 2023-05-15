@@ -1,3 +1,5 @@
+Asynchronously loads all view definitions for given entity.
+
 ## Arguments
 
 **Argument** | **Type** | Description

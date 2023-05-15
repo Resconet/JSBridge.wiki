@@ -1,3 +1,5 @@
+[v8.1] Makes the passed view maximized/restored.
+
 ## Arguments
 
 **Argument** | **Type** | Description

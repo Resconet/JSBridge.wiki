@@ -1,3 +1,5 @@
+Overrides the list of options for given picklist question.
+
 ## Arguments
 
 **Argument** | **Type** | Description

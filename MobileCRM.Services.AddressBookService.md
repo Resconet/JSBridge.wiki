@@ -16,3 +16,8 @@
 **Function** | Description
 ---|---
 **[getService](MobileCRM.Services.AddressBookService.getService)** | [v9.1] Gets an instance of AddressBookService object.
+### Objects
+
+**Objects** | Description
+---|---
+**[AddressBookRecord](MobileCRM.Services.AddressBookService.AddressBookRecord)** | 

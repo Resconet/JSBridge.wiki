@@ -1,3 +1,5 @@
+[v9.0] Raises the global event which can have listeners bound by other iFrames.
+
 ## Arguments
 
 **Argument** | **Type** | Description

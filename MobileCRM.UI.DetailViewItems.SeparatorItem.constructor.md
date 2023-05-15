@@ -1,3 +1,5 @@
+Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.SeparatorItem">MobileCRM.UI.DetailViewItems.SeparatorItem</see> object.
+
 ## Arguments
 
 **Argument** | **Type** | Description

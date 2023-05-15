@@ -1,3 +1,5 @@
+Overrides the entity list&apos;s primary command button.
+
 ## Arguments
 
 **Argument** | **Type** | Description
