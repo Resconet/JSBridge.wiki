@@ -10,6 +10,7 @@
 **source** | **MobileCRM.Relationship** | The entity whose property will be set to the chosen value.
 **dataSource** | **MobileCRM.Reference[]** | The list of entities that should be displayed as selected.
 **allowNull** | **Boolean** | Whether to allow selecting no entity.
+**initialTab** | **Number** | Optional index of the tab which has to be pre-selected - 0=All Items, 1=Selected Items (default).
 ### Methods
 
 **Method** | Description

@@ -10,6 +10,7 @@
 **label** | **String** | Gets or sets the item label.
 **dataMember** | **String** | Gets or sets the name of the property containing the item value in data source objects.
 **errorMessage** | **String** | Gets or sets the item error message.
+**supportingText** | **String** | Gets or sets the item supporting text (e.g. description).
 **isEnabled** | **Boolean** | Gets or sets whether the item is editable.
 **isVisible** | **Boolean** | Gets or sets whether the item is visible.
 **value** | **Object** | Gets or sets the bound item value.
