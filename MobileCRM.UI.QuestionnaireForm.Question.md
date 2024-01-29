@@ -15,6 +15,7 @@
 **type** | **Number** | Gets the value type of the question item.
 **value** | **Any** | Gets current answer value. To change it, use trySetAnswer method.
 **style** | **String** | Gets or sets the question item style name.
+**isAnswered** | **Boolean** | Indicates whether the item is answered.
 **isVisible** | **Boolean** | Indicates whether the item is visible.
 **isEnabled** | **Boolean** | Indicates whether the item is enabled.
 **focus** | **Boolean** | Set to true to focus the question item.
