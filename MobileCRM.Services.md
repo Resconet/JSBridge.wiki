@@ -14,5 +14,7 @@ Contains non-UI classes for accessing documents...
 **[DynamicsReport](MobileCRM.Services.DynamicsReport)** | [v10.0] Represents a service for downloading MS Dynamics reports.
 **[FileInfo](MobileCRM.Services.FileInfo)** | Carries the result of a DocumentService operation.
 **[GeoAddress](MobileCRM.Services.GeoAddress)** | [v9.3] Represents a service for translating geo position into the civic address and back.
+**[GeoFenceRecord](MobileCRM.Services.GeoFenceRecord)** | [v17.1] Represents geo-fence definition record.
+**[GeoFencingService](MobileCRM.Services.GeoFencingService)** | [v17.1] Represents geo-fencing service.
 **[HttpWebRequest](MobileCRM.Services.HttpWebRequest)** | [v11.0] Instance of http web request.
 **[SynchronizationResult](MobileCRM.Services.SynchronizationResult)** | [v8.1] Represents the synchronization result.

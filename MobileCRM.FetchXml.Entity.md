@@ -6,6 +6,7 @@ Represents a FetchXml query root entity.
 
 **Property** | **Type** | Description
 ---|---|---
+**allattributes** | **Boolean** | Indicates whether to fetch all attributes instead of explicitly chosen set.
 **attributes** | **Array** | An array of <see cref="MobileCRM.FetchXml.Attribute">MobileCRM.FetchXml.Attribute</see> objects.
 **filter** | **MobileCRM.FetchXml.Filter** | A query filter.
 **linkentities** | **Array** | An array of <see cref="MobileCRM.FetchXml.LinkEntity">MobileCRM.FetchXml.LinkEntity</see> objects.
