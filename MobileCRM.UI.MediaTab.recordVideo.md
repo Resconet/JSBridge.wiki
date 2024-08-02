@@ -5,7 +5,7 @@ Example demonstrate how to execute the video record command on media tab.
 
 ```javascript
 MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
-	// get media tab by its name 
+	// get media tab by its name
 	var media = entityForm.getMediaTab("DocumentAction");
 	media.recordVideo();
 }, MobileCRM.bridge.alert, null);

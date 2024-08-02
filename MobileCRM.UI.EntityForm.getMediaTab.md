@@ -5,9 +5,9 @@ This example demonstrates how to work with media tab if media tab exist on form.
 
 ```javascript
 MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
-	// get media tab by its name 
+	// get media tab by its name
 	var media = entityForm.getMediaTab("DocumentAction");
-	// bind media tab operations handlers to button onclick event. 
+	// bind media tab operations handlers to button onclick event.
 	document.getElementById("capturePhoto").onclick = function () {
 		media.capturePhoto();
 	};

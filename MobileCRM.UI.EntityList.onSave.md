@@ -10,20 +10,28 @@ Bound handler is called with the EntityList object as an argument. The EntityLis
 **bind** | **Boolean** | Determines whether to bind or unbind the handler.
 **scope** | **Object** | The scope for handler calls.
 
-This example demonstrates how to set an "onSave" handler to perform a validation before saving entities edited on the entity list. It will cancel the save process and sets the error message if the fax value is shorter than 4 characters.
+This example demonstrates how to validate and modify changed entities before saving.
 
 ```javascript
 MobileCRM.UI.EntityList.onSave(function (entityList) {
-	/// <param name='entityList' type='MobileCRM.UI.EntityList'/>
-	var editedEntities = entityList.context.entities;
-	var saveHandler = entityList.suspendSave();
-	for (var i in editedEntities) {
-		var entity = editedEntities[i];
-		if (entity.properties.fax.length < 3) {
-			saveHandler.resumeSave("record : " + entity.primaryName + " has short fax");
-			return;
+	return __awaiter(this, void 0, void 0, function* () {
+		const context = entityList.context;
+		const changedEntities = context.entities;
+		const saveHandler = entityList.suspendSave();
+		try {
+			// Validate changes and return the list of entities that must be changed before saving
+			const entitiesToModify = yield GetEntitiesToChange(changedEntities);
+			MobileCRM.UI.EntityList.requestEditedEntities(editedEntities => {
+				for (const entityToModify of entitiesToModify) {
+					const toChange = editedEntities.find(e => e.id == entityToModify.id);
+					toChange.properties.anyfield = entitiesToModify.anyfield; // Perform any SYNCHRONOUS modification here
+				}
+				saveHandler.resumeSave();
+			});
 		}
-	}
-	saveHandler.resumeSave();
-}, MobileCRM.bridge.alert, null);
+		catch (e) {
+			saveHandler.resumeSave(e.message);
+		}
+	});
+}, true);
 ```

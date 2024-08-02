@@ -9,10 +9,11 @@ return __awaiter(this, void 0, void 0, function* () {
 	// It's supported by all modern browsers including mobile version of Chrome and Safari (requires Android 5+ and iOS 10+).
 	try {
 		var orderDetails = yield MobileCRM.UI.EntityForm.DetailCollection.getAllAsync();
-		var text = orderDetails.map(function (detail) {
-			return "Product: " + detail.properties["productid"].primaryName +
-				", Quantity: " + detail.properties["quantity"];
-		}).join("\n");
+		var text = orderDetails
+			.map(function (detail) {
+			return "Product: " + detail.properties["productid"].primaryName + ", Quantity: " + detail.properties["quantity"];
+		})
+			.join("\n");
 		if (text.length > 0)
 			MobileCRM.bridge.alert(text);
 	}

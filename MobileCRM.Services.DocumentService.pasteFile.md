@@ -14,6 +14,6 @@ This example demonstrates how to retrieve file from the clipboard (if platform s
 var service = new MobileCRM.Services.DocumentService();
 service.pasteFile(function (fileInfo) {
 	/// <param name='fileInfo' type='MobileCRM.Services.FileInfo '/>
-	MobileCRM.bridge.alert("File pasted: " + fileInfo.filePath + '\n' + fileInfo.url);
+	MobileCRM.bridge.alert("File pasted: " + fileInfo.filePath + "\n" + fileInfo.url);
 }, MobileCRM.bridge.alert);
 ```

@@ -16,7 +16,8 @@ function updateGPS(accountid, latitude, longitude) {
 	var props = account.properties;
 	props.address1_latitude = latitude;
 	props.address1_longitude = longitude;
-	account.saveAsync()
+	account
+		.saveAsync()
 		.then(function (savedEntity) {
 		// Promise was fulfilled and we obtained full MobileCRM.DynamicEntity object with all its fields (including primary name)
 		logModification(savedEntity.id, savedEntity.primaryName);

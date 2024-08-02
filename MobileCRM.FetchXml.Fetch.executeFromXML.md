@@ -12,8 +12,7 @@ Performs the asynchronous CRM Fetch command.
 This example demonstrates how to fetch a list of accounts and process their names using XML fetch query.
 
 ```javascript
-var xmlData = '<fetch resultformat="Array"><entity name="account"><attribute name="accountid"/>' +
-	'<attribute name="name"/></entity></fetch>';
+var xmlData = '<fetch resultformat="Array"><entity name="account"><attribute name="accountid"/>' + '<attribute name="name"/></entity></fetch>';
 MobileCRM.FetchXml.Fetch.executeFromXML(xmlData, function (result) {
 	for (var i in result) {
 		var props = result[i];

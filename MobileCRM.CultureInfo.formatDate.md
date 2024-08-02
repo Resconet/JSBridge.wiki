@@ -24,14 +24,31 @@ MobileCRM.CultureInfo.initialize(function (currentCulture) {
 	var shortTime = MobileCRM.CultureInfo.shortTimeString(formatDate);
 	var mothDay = MobileCRM.CultureInfo.monthDayString(formatDate);
 	var yearMonth = MobileCRM.CultureInfo.yearMonthString(formatDate);
-	var result = monthDayPattern + ": " + customDate + "\n" +
-		"full date time : " + fullDateTime + "\n" +
-		"long date : " + longDate + "\n" +
-		"short date : " + shortDate + "\n" +
-		"long time : " + longTime + "\n" +
-		"short time : " + shortTime + "\n" +
-		"day of month : " + mothDay + "\n" +
-		"year of month : " + yearMonth + "\n";
+	var result = monthDayPattern +
+		": " +
+		customDate +
+		"\n" +
+		"full date time : " +
+		fullDateTime +
+		"\n" +
+		"long date : " +
+		longDate +
+		"\n" +
+		"short date : " +
+		shortDate +
+		"\n" +
+		"long time : " +
+		longTime +
+		"\n" +
+		"short time : " +
+		shortTime +
+		"\n" +
+		"day of month : " +
+		mothDay +
+		"\n" +
+		"year of month : " +
+		yearMonth +
+		"\n";
 	MobileCRM.bridge.alert(result);
 }, MobileCRM.bridge.alert, null);
 ```

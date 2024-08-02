@@ -19,7 +19,7 @@ MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 	// Set Account entity view with name "ContactParents" defining the filter for accounts
 	// that should be present in the inline lookup for this field.
 	inlineSetup.addView("account", "ContactParents", true);
-	// Alternatively, specify the explicit fetch XML filter for inline lookup 
+	// Alternatively, specify the explicit fetch XML filter for inline lookup
 	// inlineSetup.addFilter("account", '<fetch version="1.0"><entity name="account">...</entity></fetch>');
 	var dialogSetup = new MobileCRM.UI.DetailViewItems.LookupSetup();
 	// Set "Default" view for expanded lookup form

@@ -21,11 +21,15 @@ MobileCRM.UI.EntityForm.onCommand("custom_Scanner", function (entityForm) {
 		else {
 			storeBarCode(res[0]);
 		}
-	}, function (err) { sayError(err); });
+	}, function (err) {
+		sayError(err);
+	});
 }, true);
 function storeBarCode(code) {
 	MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 		entityForm.entity.properties["productnumber"] = code;
-	}, function (err) { sayError(err); });
+	}, function (err) {
+		sayError(err);
+	});
 }
 ```

@@ -13,10 +13,10 @@ This example demonstrates how to set the command buttons for a WebController. It
 
 ```javascript
 // Create primary command on form with two options
-MobileCRM.UI.ViewController.createCommand(true, ['Previous', 'Next'], function (command) {
+MobileCRM.UI.ViewController.createCommand(true, ["Previous", "Next"], function (command) {
 	MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
 		// Handle command and select previous/next tab on the form
-		if (command == 'Previous')
+		if (command == "Previous")
 			entityForm.form.selectedViewIndex--;
 		else
 			entityForm.form.selectedViewIndex++;

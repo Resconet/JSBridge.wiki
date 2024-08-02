@@ -15,6 +15,6 @@ var service = new MobileCRM.Services.DocumentService();
 service.recordQuality = "Medium";
 service.recordVideo(function (fileInfo) {
 	/// <param name='fileInfo' type='MobileCRM.Services.FileInfo '/>
-	MobileCRM.bridge.alert("Video file recorded: " + fileInfo.filePath + '\n' + fileInfo.url);
+	MobileCRM.bridge.alert("Video file recorded: " + fileInfo.filePath + "\n" + fileInfo.url);
 }, MobileCRM.bridge.alert);
 ```

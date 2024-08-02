@@ -14,7 +14,8 @@ var entity = new MobileCRM.FetchXml.Entity("account");
 entity.addAttribute("accountid");
 entity.addAttribute("name");
 var fetch = new MobileCRM.FetchXml.Fetch(entity);
-fetch.executeAsync(null) // "null" stands for default "DynamicEntities" result format
+fetch
+	.executeAsync(null) // "null" stands for default "DynamicEntities" result format
 	.then(function (result) {
 	// Promise was fulfilled and we obtained an array of DynamicEntities
 	for (var i in result) {

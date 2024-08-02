@@ -8,7 +8,7 @@ Represents a FetchXml query linked entity.
 ---|---|---
 **alias** | **String** | A link alias.
 **from** | **String** | The "from" field (if parent then target entity primary key).
-**linkType** | **String** | The link (join) type ("inner" or "outer").
+**linktype** | **String** | The link (join) type ("inner" or "outer").
 **to** | **String** | The "to" field.
 ### Methods
 

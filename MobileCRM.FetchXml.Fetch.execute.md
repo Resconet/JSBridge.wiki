@@ -18,7 +18,7 @@ entity.addAttribute("name");
 var fetch = new MobileCRM.FetchXml.Fetch(entity);
 fetch.execute("Array", // Take the results as an array of arrays with field values
 function (result) {
-	// "result" is 
+	// "result" is
 	// [["A Bike Store","52A239BD-E8F9-425C-B3A4-FD685D659215"],
 	// ["All Cycles","0FDBF212-4F72-4019-A9B6-59F0695EB646"],...];
 	for (var i in result) {

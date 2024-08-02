@@ -16,7 +16,7 @@ audioRecorder.stopRecording(function () {
 	var filePath = audioRecorder.getRecordFilePath(function (path) {
 		if (path) {
 			audioRecorder.getRecordBase64(function (base64) {
-				// requires HTML 5 
+				// requires HTML 5
 				var audioElemet = document.createElement("audio");
 				if (audioElemet) {
 					audioElemet.src = "data:audio/mp3:base64," + base64;

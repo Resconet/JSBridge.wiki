@@ -26,6 +26,7 @@ MobileCRM.FetchXml.Fetch.deserializeFromXml(xml, function (fetch) {
 	/// <param name="fetch" type="MobileCRM.FetchXml.Fetch" />
 	fetch.entity.filter.startsWith("name", "B"); // Modify deserialized fetch...
 	fetch.execute("DynamicEntities", function (res) {
+		// ... and execute it
 		var report = res.join("\r\n");
 		MobileCRM.bridge.alert(report);
 	}, MobileCRM.bridge.alert);

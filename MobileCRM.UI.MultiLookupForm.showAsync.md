@@ -13,18 +13,21 @@ function openMultiLookUp(orderRef) {
 			'<entity name="product">' +
 			'<filter type="and">' +
 			'<condition attribute="name" operator="like" value="H%" />' +
-			'</filter>' +
-			'</entity>' +
-			'</fetch>';
+			"</filter>" +
+			"</entity>" +
+			"</fetch>";
 		try {
 			var ml = new MobileCRM.UI.MultiLookupForm("product");
 			ml.source = new MobileCRM.Relationship("salesorderid", orderRef);
-			;
 			ml.addEntityFilter("product", filteredLeadXML);
 			ml.allowNull = true;
-			ml.addView("product", "Active Products", true); // requires "Active Products" view for "product" entity in your mobile project 
+			ml.addView("product", "Active Products", true); // requires "Active Products" view for "product" entity in your mobile project
 			var selected = yield ml.showAsync();
-			var reportText = selected.map(function (a) { return a.primaryName; }).join(", ");
+			var reportText = selected
+				.map(function (a) {
+				return a.primaryName;
+			})
+				.join(", ");
 			MobileCRM.bridge.alert(reportText);
 		}
 		catch (err) {

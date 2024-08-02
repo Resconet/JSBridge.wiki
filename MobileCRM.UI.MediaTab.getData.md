@@ -13,7 +13,7 @@ This example demonstrates how to retrieve data from existing media tab (in our c
 
 ```javascript
 MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
-	// get media tab by its name 
+	// get media tab by its name
 	var media = entityForm.getMediaTab("DocumentAction");
 	media.getData(function (base64String) {
 		MobileCRM.bridge.alert("base64String from media tab:\n" + base64String);

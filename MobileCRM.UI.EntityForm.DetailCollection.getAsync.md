@@ -15,7 +15,7 @@ function increaseQuantity(orderDetailIndex, increment) {
 	return __awaiter(this, void 0, void 0, function* () {
 		try {
 			var detail = yield MobileCRM.UI.EntityForm.DetailCollection.getAsync(orderDetailIndex);
-			detail.properties["quantity"] = (+detail.properties["quantity"]) + increment; // work with numbers, not strings!
+			detail.properties["quantity"] = +detail.properties["quantity"] + increment; // work with numbers, not strings!
 			// Update the SalesOrderDetail entity in order details collection
 			detail.update();
 		}

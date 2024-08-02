@@ -62,10 +62,10 @@ var DocumentAction = {
 	/** Saves to file to disk.*/
 	Export: 0x8000000,
 	/** Actions that are non-destructive.*/
-	ReadOnlyMask: 0x88AE000 // SendTo | View | OpenExternal | Print | Email | Copy | Export
+	ReadOnlyMask: 0x88ae000, // SendTo | View | OpenExternal | Print | Email | Copy | Export
 };
 MobileCRM.UI.EntityForm.requestObject(function (entityForm) {
-	// get media tab by its name 
+	// get media tab by its name
 	var media = entityForm.getMediaTab("DocumentAction");
 	media.setCommandsMask(DocumentAction.CapturePhoto | DocumentAction.SelectPhoto, MobileCRM.bridge.alert);
 }, MobileCRM.bridge.alert, null);

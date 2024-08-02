@@ -17,7 +17,9 @@ var syncNeeded = false;
 MobileCRM.UI.RoutePlan.onSave(function (routePlan) {
 	if (!syncNeeded) {
 		// Check if some of route entities isn't new
-		syncNeeded = routePlan.myRoute.some(function (e) { return e.isNew; });
+		syncNeeded = routePlan.myRoute.some(function (e) {
+			return e.isNew;
+		});
 	}
 }, true);
 MobileCRM.UI.RoutePlan.onPostSave(function (routePlan) {

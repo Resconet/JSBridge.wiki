@@ -13,6 +13,6 @@ This example demonstrates how to raise a custom global event. Other iFrame can r
 MobileCRM.bridge.raiseGlobalEvent("MyCustomEvent", {
 	testTitle: "My Title",
 	testData: { aaa: 1, bbb: 2 },
-	testDirectVal: 666
+	testDirectVal: 666,
 });
 ```
