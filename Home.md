@@ -28,6 +28,7 @@ The **MobileCRM** namespace encapsulates all the functionality of the Resco Mobi
 **[MobileCRM.CultureInfo](MobileCRM.CultureInfo)** | [v10.2] Provides information about current device culture. The information includes the names for the culture, the writing system, the calendar used, and formatting for dates.
 **[MobileCRM.DateTimeFormat](MobileCRM.DateTimeFormat)** | [v10.2] Provides culture-specific information about the format of date and time values.
 **[MobileCRM.DynamicEntity](MobileCRM.DynamicEntity)** | Represents a CRM entity, with only a subset of properties loaded.
+**[MobileCRM.GlobalConstants](MobileCRM.GlobalConstants)** | Provides access to the global constants.
 **[MobileCRM.Localization](MobileCRM.Localization)** | A static object with functions allowing to access the localized texts.
 **[MobileCRM.ManyToManyReference](MobileCRM.ManyToManyReference)** | A static object with functions managing many to many relations.
 **[MobileCRM.MetaEntity](MobileCRM.MetaEntity)** | Represents an entity metadata.
