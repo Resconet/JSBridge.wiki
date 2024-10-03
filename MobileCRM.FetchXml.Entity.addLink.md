@@ -7,7 +7,7 @@ Adds an entity link (join) to the fetch query.
 **target** | **String** | The target entity.
 **from** | **String** | The "from" field (if parent then target entity primary key).
 **to** | **String** | The "to" field.
-**linkType** | **String** | The link (join) type ("inner" or "outer").
+**linktype** | **String** | The link (join) type ("inner" or "outer").
 
 Following example creates the fetch entity for account with linked primary contact.
 
