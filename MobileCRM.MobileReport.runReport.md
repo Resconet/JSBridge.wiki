@@ -1,4 +1,4 @@
-[v9.1] Executes the mobile reporting request which produces the mobile report document of given format.
+[v9.1] Deprecated: please use MobileCRM.MobileReport.generateReportAsync instead. Executes the mobile reporting request which produces the mobile report document of given format.
 
 ## Arguments
 

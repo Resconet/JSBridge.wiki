@@ -48,7 +48,7 @@
 **[requestObject](MobileCRM.UI.EntityList.requestObject)** | Requests the EntityList object.
 **[runCommand](MobileCRM.UI.EntityList.runCommand)** | Executes the list/button command attached to this entity list.
 **[selectView](MobileCRM.UI.EntityList.selectView)** | Selects specified EntityList view.
-**[setDataSource](MobileCRM.UI.EntityList.setDataSource)** | Sets the entity list data source replacement.
+**[setDataSource](MobileCRM.UI.EntityList.setDataSource)** | Deprecated: Please use setDataSourceFactory instead. Sets the entity list data source replacement.
 **[setDataSourceFactory](MobileCRM.UI.EntityList.setDataSourceFactory)** | [v11.0.2] Sets the entity list data source replacement factory.
 **[setEntityProperty](MobileCRM.UI.EntityList.setEntityProperty)** | [v10.1] Sets the value of the entity property.
 **[setPrimaryCommand](MobileCRM.UI.EntityList.setPrimaryCommand)** | Overrides the entity list&apos;s primary command button.

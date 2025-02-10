@@ -18,3 +18,4 @@ Contains non-UI classes for accessing documents...
 **[GeoFencingService](MobileCRM.Services.GeoFencingService)** | [v17.1] Represents geo-fencing service.
 **[HttpWebRequest](MobileCRM.Services.HttpWebRequest)** | [v11.0] Instance of http web request.
 **[SynchronizationResult](MobileCRM.Services.SynchronizationResult)** | [v8.1] Represents the synchronization result.
+**[ZebraScanner](MobileCRM.Services.ZebraScanner)** | Represents a service for scanning barcodes using Zebra scanner.

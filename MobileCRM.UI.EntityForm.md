@@ -45,6 +45,7 @@ Represents the Javascript equivalent of native entity form object.
 **[enableCommand](MobileCRM.UI.EntityForm.enableCommand)** | Enables or disables the form command.
 **[executeCommandByName](MobileCRM.UI.EntityForm.executeCommandByName)** | [v8.1] Execute the command with the passed name. The command must exist and must be enabled.
 **[isViewMaximized](MobileCRM.UI.EntityForm.isViewMaximized)** | [v8.1] Inspects whether the passed view is maximized or restored.
+**[leaveUiTransaction](MobileCRM.UI.EntityForm.leaveUiTransaction)** | 
 **[loadTab](MobileCRM.UI.EntityForm.loadTab)** | [v10.1] (Re)loads the tab of the passed name.
 **[maximizeView](MobileCRM.UI.EntityForm.maximizeView)** | [v8.1] Makes the passed view maximized/restored.
 **[onCanExecuteCommand](MobileCRM.UI.EntityForm.onCanExecuteCommand)** | Binds or unbinds the handler called when the EntityForm needs to find out whether the command can be executed (is enabled).
@@ -61,7 +62,10 @@ Represents the Javascript equivalent of native entity form object.
 **[save](MobileCRM.UI.EntityForm.save)** | [v9.0]Saves the form entity and its children and refreshes the form.
 **[saveAndClose](MobileCRM.UI.EntityForm.saveAndClose)** | Saves edited entity and closes the form.
 **[selectTabEx](MobileCRM.UI.EntityForm.selectTabEx)** | [v8.0] Selects the form tab by its name.
+**[setFieldValue](MobileCRM.UI.EntityForm.setFieldValue)** | [v18.0] Sets the field value on entity record shown on this EntityForm.
+**[setFieldValues](MobileCRM.UI.EntityForm.setFieldValues)** | [v18.0] Sets several field values on entity record loaded on this EntityForm.
 **[showPleaseWait](MobileCRM.UI.EntityForm.showPleaseWait)** | Shows a please wait message, disabling the form except for the close command.
+**[tryEnterUiTransaction](MobileCRM.UI.EntityForm.tryEnterUiTransaction)** | 
 ### Objects
 
 **Objects** | Description

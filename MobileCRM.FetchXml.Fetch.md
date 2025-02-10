@@ -29,3 +29,4 @@ Represents a FetchXml query object.
 **[deserializeFromXml](MobileCRM.FetchXml.Fetch.deserializeFromXml)** | Deserializes the Fetch object from XML.
 **[deserializeFromXmlAsync](MobileCRM.FetchXml.Fetch.deserializeFromXmlAsync)** | Deserializes the Fetch object from XML.
 **[executeFromXML](MobileCRM.FetchXml.Fetch.executeFromXML)** | Performs the asynchronous CRM Fetch command.
+**[executeFromXmlAsync](MobileCRM.FetchXml.Fetch.executeFromXmlAsync)** | Executes fetch XML asynchronously.
