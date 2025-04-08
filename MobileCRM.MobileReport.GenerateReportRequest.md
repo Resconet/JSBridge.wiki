@@ -6,7 +6,7 @@
 ---|---|---
 **source** | **String | MobileCRM.Reference** | The identifier of report source record(s) as MobileCRM.Reference or fetch in its xml representation.
 **template** | **String | MobileCRM.Reference** | The identifier of report template as its string record ID, exact logical name, MobileCRM.Reference or actual xml definition of report.
-**format** | **String** | Optional code of report format. Supported values are: Pdf (default), Html, Excel, Text.
+**format** | **String** | Optional code of report format. Supported values are: Pdf (default), Html, Excel, Word.
 **customNameOrPath** | **String** | Optional custom name of report file or its full path. If not provided, default report name and path are used. When using full path, it is recommended to place it in MobileCRM.Configuration.storageDirectory.
 **languageCode** | **String** | Optional iso code (e.g. "en-US") of report language. Currently it only works for reports on localized Questionnaires.
 **waitMessage** | **String** | Optional custom message displayed to user while report is being generated. When null or empty string is provided, default message is shown. When undefined, shows no wait message.
