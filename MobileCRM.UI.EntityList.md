@@ -39,6 +39,7 @@
 **Function** | Description
 ---|---
 **[clickCell](MobileCRM.UI.EntityList.clickCell)** | 
+**[onCellClick](MobileCRM.UI.EntityList.onCellClick)** | [v18.1] Binds or unbinds the handler for onCellClick event on EntityList.
 **[onChange](MobileCRM.UI.EntityList.onChange)** | [v10.0] Binds or unbinds the handler for onChange event on EntityList.
 **[onClick](MobileCRM.UI.EntityList.onClick)** | [v10.1] Binds or unbinds the handler for onClick event on EntityList.
 **[onCommand](MobileCRM.UI.EntityList.onCommand)** | Binds or unbinds the handler for EntityList command.

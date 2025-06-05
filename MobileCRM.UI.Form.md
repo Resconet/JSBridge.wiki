@@ -8,6 +8,7 @@
 ---|---|---
 **canMaximize** | **Boolean** | Gets or sets whether form can be maximized to fullscreen (full application frame).
 **isMaximized** | **Boolean** | Gets or sets whether form is currently maximized to fullscreen (full application frame).
+**isModal** | **Boolean** | Indicates whether this form is presented as modal window.
 **caption** | **String** | Gets or sets the form caption.
 **selectedViewIndex** | **Number** | Gets or sets the selected view (tab) index.
 **showTitle** | **Boolean** | [v8.1] Determines whether the form caption bar should be visible.
