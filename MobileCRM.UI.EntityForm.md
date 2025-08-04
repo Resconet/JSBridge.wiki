@@ -45,7 +45,7 @@ Represents the Javascript equivalent of native entity form object.
 **[enableCommand](MobileCRM.UI.EntityForm.enableCommand)** | Enables or disables the form command.
 **[executeCommandByName](MobileCRM.UI.EntityForm.executeCommandByName)** | [v8.1] Execute the command with the passed name. The command must exist and must be enabled.
 **[isViewMaximized](MobileCRM.UI.EntityForm.isViewMaximized)** | [v8.1] Inspects whether the passed view is maximized or restored.
-**[leaveUiTransaction](MobileCRM.UI.EntityForm.leaveUiTransaction)** | 
+**[leaveUiTransaction](MobileCRM.UI.EntityForm.leaveUiTransaction)** | [v18.0] Provides means to control concurrent access to data by form logic and background sync. This method releases the last clearance obtained by successful call to tryEnterUiTransaction. Can be called even if all clearances are already released or were not obtained at all. See tryEnterUiTransaction for more info.
 **[loadTab](MobileCRM.UI.EntityForm.loadTab)** | [v10.1] (Re)loads the tab of the passed name.
 **[maximizeView](MobileCRM.UI.EntityForm.maximizeView)** | [v8.1] Makes the passed view maximized/restored.
 **[onCanExecuteCommand](MobileCRM.UI.EntityForm.onCanExecuteCommand)** | Binds or unbinds the handler called when the EntityForm needs to find out whether the command can be executed (is enabled).
@@ -65,7 +65,7 @@ Represents the Javascript equivalent of native entity form object.
 **[setFieldValue](MobileCRM.UI.EntityForm.setFieldValue)** | [v18.0] Sets the field value on entity record shown on this EntityForm.
 **[setFieldValues](MobileCRM.UI.EntityForm.setFieldValues)** | [v18.0] Sets several field values on entity record loaded on this EntityForm.
 **[showPleaseWait](MobileCRM.UI.EntityForm.showPleaseWait)** | Shows a please wait message, disabling the form except for the close command.
-**[tryEnterUiTransaction](MobileCRM.UI.EntityForm.tryEnterUiTransaction)** | 
+**[tryEnterUiTransaction](MobileCRM.UI.EntityForm.tryEnterUiTransaction)** | [v18.0] Provides means to control concurrent access to data by form logic and background sync. This method obtains a clearance to perform data manipulation. The clearance will be obtained when background sync is not running, or form sync behavior is configured as 'No action'. If background sync is running and form sync behavior is configured to 'Block save during sync' or 'Block save during sync and prevent sync while form is open'", the clearance is not obtained. Each obtained clearance must be dutifully released using leaveUiTransaction(). It is possible to call this method multiple times, but each call reserves its own internal clearance, so there must be the same number of calls to leaveUiTransaction to properly release clearance and allow background sync.
 ### Objects
 
 **Objects** | Description
