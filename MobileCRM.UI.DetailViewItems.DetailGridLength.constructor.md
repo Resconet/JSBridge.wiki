@@ -5,4 +5,4 @@ Constructs an instance of <see cref="MobileCRM.UI.DetailViewItems.DetailGridLeng
 **Argument** | **Type** | Description
 ---|---|---
 **value** | **String** | Grid length value.
-**gridUnitType** | **MobileCRM.UI.DetailViewItems.DetailGridUnitType** | Defines the grid <see cref="MobileCRM.UI.DetailViewItems.DetailGridUnitType"></see> unit type.
+**gridUnitType** | **MobileCRM.UI.DetailViewItems.DetailGridUnitType** | Defines the grid <see cref="MobileCRM.UI.DetailViewItems.DetailGridUnitType">MobileCRM.UI.DetailViewItems.DetailGridUnitType</see> unit type.

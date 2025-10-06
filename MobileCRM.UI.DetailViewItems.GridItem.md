@@ -1,6 +1,6 @@
 # MobileCRM.UI.DetailViewItems.GridItem Object
 
-[13.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> grid item.
+[13.0] Represents the <see cref="MobileCRM.UI._DetailView">MobileCRM.UI._DetailView</see> grid item.
 
 ### Properties
 

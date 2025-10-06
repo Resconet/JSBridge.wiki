@@ -7,7 +7,7 @@
 **index** | **Number** | Item index on the view.
 **listDataSource** | **Object** | The data source object (e.g. {&quot;label1&quot;:1, &quot;label2&quot;:2}).
 **valueType** | **String** | Type of list data source element value. Default is string, allowed int, string.
-**defaultValue** | **String** | New data source default value. If not defined, the first item from listDataSource will be used.
+**defaultValue** | **String|Number** | New data source default value. If not defined, the first item from listDataSource will be used.
 
 This example demonstrates how to change the data source of a custom combo box item. Refer to <see cref="MobileCRM.UI.DetailViewItems.ComboBoxItem.">MobileCRM.UI.DetailViewItems.ComboBoxItem</see> object to see how to create a custom combo-box item.
 

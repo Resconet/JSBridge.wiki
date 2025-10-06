@@ -16,6 +16,7 @@ Represents the Javascript equivalent of detail view with set of items responsibl
 **Method** | Description
 ---|---
 **[addItemToGrid](MobileCRM.UI._DetailView.addItemToGrid)** | [since 13.1] Add detail item to desired position in to grid.
+**[filterStringListOptions](MobileCRM.UI._DetailView.filterStringListOptions)** | [v18.1] Filters allowed StringList options in <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.LinkItem</see>.
 **[getItemByName](MobileCRM.UI._DetailView.getItemByName)** | Returns the <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or "null".
 **[getItemIndex](MobileCRM.UI._DetailView.getItemIndex)** | Returns index of <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or -1.
 **[insertItem](MobileCRM.UI._DetailView.insertItem)** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.

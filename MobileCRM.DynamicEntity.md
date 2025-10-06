@@ -34,6 +34,7 @@ Represents a CRM entity, with only a subset of properties loaded.
 **[loadById](MobileCRM.DynamicEntity.loadById)** | Asynchronously loads the CRM entity properties.
 **[loadDocumentBody](MobileCRM.DynamicEntity.loadDocumentBody)** | Asynchronously loads the document body for specified entity.
 **[loadDocumentBodyAsync](MobileCRM.DynamicEntity.loadDocumentBodyAsync)** | Asynchronously loads the document body for specified entity.
+**[loadFileFieldContent](MobileCRM.DynamicEntity.loadFileFieldContent)** | 
 **[saveDocumentBody](MobileCRM.DynamicEntity.saveDocumentBody)** | [v10.0]Asynchronously saves the document body for specified entity.
 **[saveDocumentBodyAsync](MobileCRM.DynamicEntity.saveDocumentBodyAsync)** | [v10.0]Asynchronously saves the document body for specified entity.
 **[saveMultiple](MobileCRM.DynamicEntity.saveMultiple)** | Saves an entities instances to storage.Where the entity is stored is determined by how it was loaded: online / offline.

@@ -1,6 +1,6 @@
 # MobileCRM.UI.DetailViewItems.LinkItem Object
 
-[8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> link item.
+[8.0] Represents the <see cref="MobileCRM.UI._DetailView">MobileCRM.UI._DetailView</see> link item.
 
 ### Properties
 

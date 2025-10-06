@@ -1,6 +1,6 @@
 # MobileCRM.UI.DetailViewItems.CheckBoxItem Object
 
-[8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> checkbox item.
+[8.0] Represents the <see cref="MobileCRM.UI._DetailView">MobileCRM.UI._DetailView</see> checkbox item.
 
 ### Properties
 

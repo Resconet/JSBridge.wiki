@@ -1,6 +1,6 @@
 # MobileCRM.UI.DetailViewItems.NumericItem Object
 
-[8.0] Represents the <see cref="MobileCRM.UI._DetailView"></see> numeric item.
+[8.0] Represents the <see cref="MobileCRM.UI._DetailView">MobileCRM.UI._DetailView</see> numeric item.
 
 ### Properties
 
