@@ -23,3 +23,4 @@
 ---|---
 **[deleteGroup](MobileCRM.UI.QuestionnaireForm.Group.deleteGroup)** | Deletes this instance of repeatable group with all its questions and adjusts the repeatIndex for all instances of the same template group with higher index.
 **[repeatGroup](MobileCRM.UI.QuestionnaireForm.Group.repeatGroup)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
+**[repeatGroupAsync](MobileCRM.UI.QuestionnaireForm.Group.repeatGroupAsync)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.

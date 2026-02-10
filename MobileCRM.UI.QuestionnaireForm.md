@@ -38,6 +38,7 @@
 **[onSave](MobileCRM.UI.QuestionnaireForm.onSave)** | Binds or unbinds the handler for onSave event on QuestionnaireForm.
 **[overridePicklistOptions](MobileCRM.UI.QuestionnaireForm.overridePicklistOptions)** | Overrides the list of options for given picklist question.
 **[repeatGroup](MobileCRM.UI.QuestionnaireForm.repeatGroup)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
+**[repeatGroupAsync](MobileCRM.UI.QuestionnaireForm.repeatGroupAsync)** | Duplicates repeatable group with all its questions. The name of the group will contain the lowest available repeatIndex and suffix in form #00X.
 **[requestObject](MobileCRM.UI.QuestionnaireForm.requestObject)** | Requests the managed QuestionnaireForm object.
 **[trySetAnswer](MobileCRM.UI.QuestionnaireForm.trySetAnswer)** | Asynchronously sets the answer value for given question.
 **[trySetImageAnswer](MobileCRM.UI.QuestionnaireForm.trySetImageAnswer)** | Asynchronously sets the answer value for given image question.
