@@ -21,7 +21,7 @@ Encapsulates the application-related functionality.
 **[directoryExistsAsync](MobileCRM.Application.directoryExistsAsync)** | Checks whether the directory with given path exists in the application local data.
 **[fileExists](MobileCRM.Application.fileExists)** | Checks whether the file with given path exists in application local data.
 **[fileExistsAsync](MobileCRM.Application.fileExistsAsync)** | Checks whether the file with given path exists in application local data.
-**[getAccessToken](MobileCRM.Application.getAccessToken)** | 
+**[getAccessToken](MobileCRM.Application.getAccessToken)** | [v12.3]Asynchronously gets the access token for the specified resource URL (limited to Microsoft environment without MSAL).
 **[getAppColor](MobileCRM.Application.getAppColor)** | Gets the customized color by its name.
 **[getAppImage](MobileCRM.Application.getAppImage)** | Gets the colorized application image. It is taken either from customization package or from application bundle.
 **[getDirectories](MobileCRM.Application.getDirectories)** | Asynchronously gets the list of directories from the application local data.
@@ -31,11 +31,14 @@ Encapsulates the application-related functionality.
 **[getLastSignificantTimeChange](MobileCRM.Application.getLastSignificantTimeChange)** | [v13.3.1] Gets the last detected time change.
 **[moveFile](MobileCRM.Application.moveFile)** | Asynchronously moves the application local file to another location.
 **[moveFileAsync](MobileCRM.Application.moveFileAsync)** | Asynchronously moves the application local file to another location.
+**[onSyncFinished](MobileCRM.Application.onSyncFinished)** | [v8.1] Binds the new handler to the synchronization finish event.
 **[readFile](MobileCRM.Application.readFile)** | Reads the file from the application local data and asynchronously gets its content.
 **[readFileAsBase64](MobileCRM.Application.readFileAsBase64)** | Reads the file from the application local data and asynchronously gets its base64-encoded content.
 **[readFileAsync](MobileCRM.Application.readFileAsync)** | [v15.3] Reads the file from the application local data and asynchronously gets its content.
 **[setAppColors](MobileCRM.Application.setAppColors)** | [v11.2] Sets the application colors.
 **[showAppLogin](MobileCRM.Application.showAppLogin)** | Causes that the password is forgotten and user is required to type it again to make the app running.
+**[showSetup](MobileCRM.Application.showSetup)** | Closes all forms and shows the setup screen.
+**[startSmartSync](MobileCRM.Application.startSmartSync)** | 
 **[synchronize](MobileCRM.Application.synchronize)** | Starts background/foreground sync if not synchronized or the last sync was before desired limit.
 **[synchronizeOnForeground](MobileCRM.Application.synchronizeOnForeground)** | [v8.1] Starts the synchronization on foreground (closes all form if possible and showing the standard progress).
 **[writeFile](MobileCRM.Application.writeFile)** | Asynchronously writes the text into the file from the application local data.

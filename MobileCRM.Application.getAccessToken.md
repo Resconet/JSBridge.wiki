@@ -1,3 +1,5 @@
+[v12.3]Asynchronously gets the access token for the specified resource URL (limited to Microsoft environment without MSAL).
+
 ## Arguments
 
 **Argument** | **Type** | Description

@@ -8,6 +8,7 @@ The **MobileCRM** namespace encapsulates all the functionality of the Resco Mobi
 ---|---
 **[FetchXml](MobileCRM.FetchXml)** | Contains a set of objects implementing the FetchXML request methods
 **[UI](MobileCRM.UI)** | Contains a set of objects implementing the Javascript equivalent of the MobileCRM application UI components.
+These objects are not available under Essential license.
 **[UI.DetailViewItems](MobileCRM.UI.DetailViewItems)** | Contains a set of objects representing particular detail view items.
 **[Services](MobileCRM.Services)** | Contains non-UI classes for accessing documents...
 **[Services.Workflow](MobileCRM.Services.Workflow)** | Contains objects accessing the Dynamics 365 workflow.

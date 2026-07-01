@@ -34,4 +34,6 @@ Represents object for querying platform specific information and executing platf
 **[scanBarCodeRequiredLength](MobileCRM.Platform.scanBarCodeRequiredLength)** | Activates the bar-code scanning.
 **[sendEmail](MobileCRM.Platform.sendEmail)** | [v15.0] Opens the platform-specific e-mail message form with pre-filled data.
 **[sendSMS](MobileCRM.Platform.sendSMS)** | [v11.2.3] Opens the platform-specific sms application with specified phone number and pre-fill text.
+**[showAlert](MobileCRM.Platform.showAlert)** | Shows a platform-specific alert window with specified text and buttons. Resolves to the pressed button name.
+**[showToast](MobileCRM.Platform.showToast)** | Shows a platform-specific toast window over the app window which is dismissed after a few seconds.
 **[watchLocationUpdates](MobileCRM.Platform.watchLocationUpdates)** | [v18.2] Registers or unregisters a handler for location updates.

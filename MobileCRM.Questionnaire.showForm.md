@@ -1,5 +1,7 @@
 [v10.2] Shows the questionnaire form.
 
+This method is not available under Essential license.
+
 ## Arguments
 
 **Argument** | **Type** | Description

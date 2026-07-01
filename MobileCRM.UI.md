@@ -1,6 +1,7 @@
 # MobileCRM.UI
 
 Contains a set of objects implementing the Javascript equivalent of the MobileCRM application UI components.
+These objects are not available under Essential license.
 
 **Object** | Description
 ---|---

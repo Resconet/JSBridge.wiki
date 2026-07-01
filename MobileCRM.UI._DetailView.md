@@ -16,8 +16,10 @@ Represents the Javascript equivalent of detail view with set of items responsibl
 **Method** | Description
 ---|---
 **[addItemToGrid](MobileCRM.UI._DetailView.addItemToGrid)** | [since 13.1] Add detail item to desired position in to grid.
+**[executeItemAction](MobileCRM.UI._DetailView.executeItemAction)** | [v19.1] Executes the detail item specific action, e.g. scan barcode.
 **[filterStringListOptions](MobileCRM.UI._DetailView.filterStringListOptions)** | [v18.1] Filters allowed StringList options in <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.LinkItem</see>.
 **[getItemByName](MobileCRM.UI._DetailView.getItemByName)** | Returns the <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or "null".
+**[getItemContentAsync](MobileCRM.UI._DetailView.getItemContentAsync)** | [v19.1] Gets the content of detail item as string, e.g. base64 encoded binary data of image item.
 **[getItemIndex](MobileCRM.UI._DetailView.getItemIndex)** | Returns index of <see cref="MobileCRM.UI._DetailItem">MobileCRM.UI._DetailItem</see> with specified name or -1.
 **[insertItem](MobileCRM.UI._DetailView.insertItem)** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.
 **[insertItems](MobileCRM.UI._DetailView.insertItems)** | [v8.0] Inserts the <see cref="MobileCRM.UI.DetailViewItems.Item">MobileCRM.UI.DetailViewItems.Item</see> into this detailed view.

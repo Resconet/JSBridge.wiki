@@ -27,6 +27,7 @@
 ---|---
 **[changeLookupQuestionSetup](MobileCRM.UI.QuestionnaireForm.changeLookupQuestionSetup)** | Sets the views and filters for specified lookup question.
 **[deleteGroup](MobileCRM.UI.QuestionnaireForm.deleteGroup)** | Deletes an instance of repeatable group with all its questions and adjusts the repeatIndex for all instances of the same template group with higher index.
+**[executeQuestionAction](MobileCRM.UI.QuestionnaireForm.executeQuestionAction)** | [v19.1] Asynchronously focuses the question and executes its operations, e.g. Scan Barcode, Run OCR, etc...
 **[focusQuestion](MobileCRM.UI.QuestionnaireForm.focusQuestion)** | Asynchronously sets the focus on given question.
 **[getQuestionnaireEntity](MobileCRM.UI.QuestionnaireForm.getQuestionnaireEntity)** | Requests the Questionnaire entity.
 **[onAnswerChanged](MobileCRM.UI.QuestionnaireForm.onAnswerChanged)** | [v11.2] Binds or unbinds the handler for specific question change event on QuestionnaireForm.
