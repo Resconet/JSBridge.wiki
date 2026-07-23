@@ -1,4 +1,4 @@
-Asynchronously deletes the CRM entity.
+Asynchronously deletes the CRM entity record.
 
 ## Arguments
 
@@ -6,6 +6,7 @@ Asynchronously deletes the CRM entity.
 ---|---|---
 **entityName** | **String** | The logical name of the entity, e.g. "account".
 **id** | **String** | GUID of the existing entity or null for new one.
+**forceMode** | **Boolean** | (Optional) Whether to force the online or offline deletion regardless of current app mode.
 
 This example demonstrates how to delete an account with given id.
 

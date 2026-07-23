@@ -25,7 +25,7 @@ Represents a CRM entity, with only a subset of properties loaded.
 **Function** | Description
 ---|---
 **[createNew](MobileCRM.DynamicEntity.createNew)** | Creates the MobileCRM.DynamicEntity object representing new entity.
-**[deleteAsync](MobileCRM.DynamicEntity.deleteAsync)** | Asynchronously deletes the CRM entity.
+**[deleteAsync](MobileCRM.DynamicEntity.deleteAsync)** | Asynchronously deletes the CRM entity record.
 **[deleteById](MobileCRM.DynamicEntity.deleteById)** | Asynchronously deletes the CRM entity.
 **[deleteMultiple](MobileCRM.DynamicEntity.deleteMultiple)** | Saves an entity instance to storage.Where the entity is stored is determined by how it was loaded: online / offline.
 **[downloadAttachment](MobileCRM.DynamicEntity.downloadAttachment)** | [v9.1] Initiates the attachment download for specified entity.
